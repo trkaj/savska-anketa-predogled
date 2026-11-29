@@ -4,7 +4,7 @@ PRODID:-//Savsko naselje//Razpisi//SL
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Razpisi za Savsko naselje
-X-WR-CALDESC:Roki razpisov za projekte v Savskem naselju (promet, garaže, zrak, zelenje, skupnost, šolstvo). Preverjeno 24. 11. 2026. Volilno nevtralno.
+X-WR-CALDESC:Roki razpisov za projekte v Savskem naselju (promet, garaže, zrak, zelenje, skupnost, šolstvo). Preverjeno 29. 11. 2026. Volilno nevtralno.
 X-WR-TIMEZONE:Europe/Ljubljana
 BEGIN:VTIMEZONE
 TZID:Europe/Ljubljana
@@ -1123,33 +1123,6 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:prospect-cube-peer-learning-c2@anketa.savska.org
-DTSTAMP:20261119T061500Z
-DTSTART;TZID=Europe/Brussels:20261127T090000
-DTEND;TZID=Europe/Brussels:20261127T091500
-SUMMARY:PROSPECT Cube: 2. poziv za vrstniško učenje o inovativnem financi
- ranju energetskih in podnebnih projektov
-DESCRIPTION:PROSPECT Cube – vrstniško učenje (2. poziv)\nRok: Prijave d
- o petka\, 27. 11. 2026\, ob 9.00 (bruseljski čas) prek registracije v PRO
- SPECT Academy.\nZnesek: Ni denarja: brezplačno vrstniško učenje in ment
- orstvo (teme med drugim ELENA/PDA\, revolving skladi\, spodbude za e-mobil
- nost\, energetske skupnosti\, energetske agencije).\nKdo: Lokalne in regio
- nalne oblasti in njihove energetske agencije iz držav\, upravičenih do p
- rograma LIFE.\nKorist za Savsko: MOL bi se naučil\, kako financirati son
- čno elektrarno\, polnilnice in prezračevanje zelene garaže v Savskem br
- ez celotnega bremena na proračunu.
-URL:https://eu-mayors.ec.europa.eu/en/calls/call-applications-prospect-cube
- -peer-learning-programme
-LOCATION:Savsko naselje / razpis
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Rok: PROSPECT Cube – vrstniško učenje (2. poziv)
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:erasmus-ka1-sch-2027@anketa.savska.org
 DTSTAMP:20261119T061500Z
 DTSTART;TZID=Europe/Brussels:20270218T120000
@@ -1691,6 +1664,37 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Rok: SozialMarie 2027 (nagrada za družbene inovacije)
 TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:horizon-cl2-2027-transfo-09-demenca@anketa.savska.org
+DTSTAMP:20261129T055500Z
+DTSTART;TZID=Europe/Brussels:20270504T170000
+DTEND;TZID=Europe/Brussels:20270504T171500
+SUMMARY:Obzorje Evropa: HORIZON-CL2-2027-02-TRANSFO-09 (dvofazni) – bolj
+ ši socialni in ekonomski izidi za osebe z demenco in neformalne oskrboval
+ ce
+DESCRIPTION:Obzorje Evropa: demenca in neformalni oskrbovalci 2027\nRok: Te
+ ma je na portalu Funding & Tenders označena kot napovedana (forthcoming).
+  Odprtje 2. 3. 2027\; 1. faza (kratek predlog\, slepo ocenjevanje) do 4. 5
+ . 2027\, 2. faza do 30. 9. 2027 (ura po portalu\; ob odprtju preveriti).\n
+ Znesek: Skupaj 16 mio € za temo\, okvirno 3\,2 mio € na projekt (pribl
+ ižno 5 projektov)\; pavšalno financiranje (lump sum).\nKdo: Mednarodni k
+ onzorciji po pravilih Obzorja Evropa\; ukrepi morajo biti izvedeni v najma
+ nj štirih državah članicah ali pridruženih državah. Neformalni oskrbo
+ valci morajo sodelovati pri zasnovi in izvedbi.\nKorist za Savsko: Savsko 
+ bi kot pilotna soseska preizkusilo demenci prijazne storitve (točke za po
+ govor\, podpora oskrbovalcem\, varne poti) z merjenim učinkom in evropski
+ m denarjem.
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/HORIZON-CL2-2027-02-TRANSFO-09-two-stage
+LOCATION:Savsko naselje / razpis
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rok: Obzorje Evropa: demenca in neformalni oskrbovalci 2027
+TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 END:VCALENDAR
