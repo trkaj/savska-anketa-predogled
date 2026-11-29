@@ -18,27 +18,30 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap">
 <style>
 :root { color-scheme: light; }
-html { background: #f7faf8; }
+html { background: #eef3f0; }
 body {
   font-family: "Source Sans 3", "Segoe UI", "DejaVu Sans", sans-serif;
   font-size: 17px;
-  line-height: 1.5;
-  color: #1a1a1a;
-  max-width: 46rem;
+  line-height: 1.55;
+  color: #1c2420;
+  max-width: 48rem;
   margin: 0 auto;
-  padding: 1.25rem 1rem 3rem;
-  background: #fff;
+  padding: 1.25rem 1rem 3.2rem;
+  background: #eef3f0;
 }
 .webar { font-size: 0.92rem; margin: 0 0 1rem; }
 .webar a { color: #0b3d24; }
 .cover {
   border-top: 8px solid #0b3d24;
   border-bottom: 4px solid #f5c400;
-  padding: 0.6rem 0 0.85rem;
-  margin-bottom: 0.9rem;
+  padding: 0.95rem 1.05rem 1rem;
+  margin-bottom: 1.1rem;
   display: flex;
-  gap: 0.85rem;
+  gap: 0.95rem;
   align-items: center;
+  background: #fff;
+  border-radius: 0 0 14px 14px;
+  box-shadow: 0 1px 4px rgba(11,61,36,.07);
 }
 .logo { width: 52px; height: 52px; }
 h1 { font-size: 1.55rem; color: #0b3d24; margin: 0 0 0.15rem; line-height: 1.2; }
@@ -49,8 +52,9 @@ h1 { font-size: 1.55rem; color: #0b3d24; margin: 0 0 0.15rem; line-height: 1.2; 
   color: #0b3d24;
   font-weight: 700;
   font-size: 0.82rem;
-  padding: 0.2rem 0.55rem;
-  margin-top: 0.4rem;
+  padding: 0.22rem 0.6rem;
+  margin-top: 0.45rem;
+  border-radius: 999px;
 }
 .meta { font-size: 0.95rem; color: #444; margin: 0.7rem 0 0.85rem; }
 h2 {
@@ -83,6 +87,7 @@ th, td {
   vertical-align: top;
 }
 th { background: #f4f7f5; color: #0b3d24; font-weight: 700; }
+.scroll table { background: #fff; border-radius: 10px; box-shadow: 0 1px 3px rgba(11,61,36,.05); }
 tr:target td { background: #fff8d6; }
 .stanje {
   display: inline-block;
@@ -98,9 +103,10 @@ tr:target td { background: #fff8d6; }
 .s-nic { background: #e8e8e8; color: #444; }
 details.tema {
   border: 1px solid #dce6df;
-  border-radius: 6px;
-  margin: 0.55rem 0;
+  border-radius: 10px;
+  margin: 0.65rem 0;
   background: #fff;
+  box-shadow: 0 1px 3px rgba(11,61,36,.05);
 }
 details.tema > summary {
   cursor: pointer;
@@ -213,10 +219,194 @@ details.tema .telo h3 { font-size: 0.95rem; margin-top: 0.7rem; }
 }
 .sodelovanje h2 { margin: 0 0 0.5rem; }
 .legenda-pristojnost { margin: 0.4rem 0 0.8rem; }
+
+.uvod { font-size: 1.1rem; margin: 0.2rem 0 1rem; line-height: 1.5; }
+.kpi-mreza {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.7rem;
+  margin: 0 0 1.15rem;
+}
+.kpi {
+  background: #fff;
+  border: 1px solid #dce6df;
+  border-top: 4px solid #0b3d24;
+  border-radius: 12px;
+  padding: 0.75rem 0.8rem 0.7rem;
+  box-shadow: 0 1px 3px rgba(11,61,36,.07);
+  min-width: 0;
+}
+.kpi-posta { border-top-color: #d4a017; }
+.kpi-zemljevid { border-top-color: #1e5a8a; }
+.kpi-cakaje { border-top-color: #b42318; }
+.kpi .stevilo {
+  display: block;
+  font-size: 1.7rem;
+  font-weight: 800;
+  color: #0b3d24;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+.kpi-cakaje .stevilo { color: #8a1515; }
+.kpi .opis { display: block; font-size: 0.8rem; line-height: 1.35; color: #3d4a44; margin: 0.3rem 0 0; }
+.graf-prioritet {
+  background: #fff;
+  border: 1px solid #dce6df;
+  border-radius: 12px;
+  padding: 0.95rem 1rem 1rem;
+  margin: 0.9rem 0 1.4rem;
+  box-shadow: 0 1px 3px rgba(11,61,36,.07);
+}
+.graf-prioritet h2 { margin-top: 0; }
+.graf-legenda { display: flex; flex-wrap: wrap; gap: 0.4rem 0.9rem; margin: 0.15rem 0 0.75rem; font-size: 0.85rem; color: #444; }
+.graf-legenda span { display: inline-flex; align-items: center; gap: 0.35rem; }
+.graf-legenda i {
+  display: inline-block; width: 0.75rem; height: 0.75rem; border-radius: 2px;
+}
+.bars { list-style: none; margin: 0; padding: 0; }
+.bars li {
+  display: grid;
+  grid-template-columns: 11.5rem minmax(0, 1fr) auto;
+  gap: 0.45rem 0.65rem;
+  align-items: center;
+  margin: 0;
+  padding: 0.22rem 0;
+}
+.bars a.bar-ime { color: #0b3d24; text-decoration: none; font-weight: 650; font-size: 0.9rem; line-height: 1.25; }
+.bars a.bar-ime:hover { text-decoration: underline; }
+.bar-proga { height: 0.72rem; background: #e8eee9; border-radius: 999px; overflow: hidden; }
+.bar-palica { display: block; height: 100%; border-radius: 999px; }
+.bar-palica.s-zastalo { background: #c4453c; }
+.bar-palica.s-teku { background: #e0a800; }
+.bar-palica.s-nic { background: #8b8f8c; }
+.bar-palica.s-narejeno { background: #2d7a4f; }
+.bar-val { font-size: 0.82rem; font-weight: 700; color: #333; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.bars-posta { margin-top: 0.55rem; padding-top: 0.55rem; border-top: 1px dashed #c5d9cc; }
+.graf-opomba { font-size: 0.85rem; color: #444; margin: 0.65rem 0 0.2rem; }
+.cakamo {
+  background: #fffdf8;
+  border: 1px solid #efd56a;
+  border-radius: 12px;
+  padding: 1rem 1.05rem 1.05rem;
+  margin: 1.1rem 0 1.35rem;
+  box-shadow: 0 1px 3px rgba(11,61,36,.05);
+}
+.cakamo h2 { margin: 0 0 0.65rem; font-size: 1.2rem; border-bottom: 0; }
+.cakamo-seznam { list-style: none; margin: 0; padding: 0; }
+.cakamo-seznam li { margin: 0 0 0.95rem; padding: 0; }
+.cakamo-seznam li:last-child { margin-bottom: 0; }
+.cakamo-proga { height: 0.7rem; background: #f3e6c4; border-radius: 999px; overflow: hidden; margin: 0.35rem 0 0.35rem; }
+.cakamo-palica { display: block; height: 100%; background: #b42318; border-radius: 999px; }
+.cakamo .dni { font-weight: 800; color: #8a1515; font-variant-numeric: tabular-nums; }
+.zmage {
+  background: #f4faf6;
+  border: 1px solid #9ec9ae;
+  border-radius: 12px;
+  padding: 1rem 1.05rem 1.05rem;
+  margin: 1rem 0 1.5rem;
+  box-shadow: 0 1px 3px rgba(11,61,36,.05);
+}
+.zmage h2 { margin: 0 0 0.45rem; font-size: 1.2rem; border-bottom: 0; color: #0b3d24; }
+.zmage-mreza { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin-top: 0.7rem; }
+.zmage-kartica {
+  background: #fff;
+  border: 1px solid #d5e6db;
+  border-radius: 12px;
+  padding: 0.8rem 0.85rem 0.85rem;
+  box-shadow: 0 1px 3px rgba(11,61,36,.05);
+  display: flex;
+  gap: 0.7rem;
+  align-items: flex-start;
+}
+.zmage-ikonica {
+  flex: 0 0 auto;
+  width: 2.35rem;
+  height: 2.35rem;
+  border-radius: 10px;
+  background: #e7f4eb;
+  color: #0b3d24;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.zmage-ikonica svg { width: 1.25rem; height: 1.25rem; }
+.zmage-st {
+  position: absolute;
+  top: -0.35rem; right: -0.35rem;
+  width: 1.05rem; height: 1.05rem;
+  border-radius: 999px;
+  background: #0b3d24; color: #fff;
+  font-size: 0.68rem; font-weight: 800;
+  display: flex; align-items: center; justify-content: center;
+}
+.zmage-kartica p { margin: 0.15rem 0 0; font-size: 0.95rem; }
+.timeline { list-style: none; margin: 0.6rem 0 1.3rem; padding: 0 0 0 0.3rem; }
+.timeline li {
+  position: relative;
+  padding: 0 0 1.05rem 1.35rem;
+  margin: 0;
+}
+.timeline li:last-child { padding-bottom: 0.15rem; }
+.timeline li::before {
+  content: "";
+  position: absolute;
+  left: 0.32rem; top: 0.45rem; bottom: -0.15rem;
+  width: 2px; background: #c5d9cc;
+}
+.timeline li:last-child::before { display: none; }
+.timeline li.prihodnje::before { background: repeating-linear-gradient(#c5d9cc, #c5d9cc 3px, transparent 3px, transparent 6px); }
+.timeline .tl-pika {
+  position: absolute;
+  left: 0; top: 0.35rem;
+  width: 0.7rem; height: 0.7rem;
+  border-radius: 999px;
+  background: #0b3d24;
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 2px #0b3d24;
+  z-index: 1;
+}
+.timeline li.prihodnje .tl-pika { background: #fff; }
+.timeline time, .timeline .tl-datum {
+  display: block;
+  font-weight: 800;
+  color: #0b3d24;
+  font-size: 0.9rem;
+  margin: 0 0 0.25rem;
+}
+.tl-kartica {
+  background: #fff;
+  border: 1px solid #dce6df;
+  border-radius: 10px;
+  padding: 0.65rem 0.8rem;
+  box-shadow: 0 1px 3px rgba(11,61,36,.05);
+}
+.tl-kartica p { margin: 0; }
+.pristojnost {
+  background-repeat: no-repeat;
+  background-position: 0.4rem 50%;
+  background-size: 0.78rem 0.78rem;
+  padding-left: 1.4rem;
+}
+.p-sklep { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%230b3d24' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='2' width='10' height='12' rx='1.5'/%3E%3Cpath d='M5.5 8.3l1.7 1.7 3.4-3.7'/%3E%3C/svg%3E"); }
+.p-mala { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%230a4a3c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 11h12M4 11V8h8v3M6 8V6a2 2 0 0 1 4 0v2'/%3E%3C/svg%3E"); }
+.p-mol { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%236a3b00' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 13V7l5-4 5 4v6H3z'/%3E%3Cpath d='M7 13v-3h2v3'/%3E%3C/svg%3E"); }
+.p-ogled { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%230b2a6b' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='8' cy='6.2' r='2.2'/%3E%3Cpath d='M8 8.4c2.5 0 4.5 1.3 4.5 2.4V13H3.5v-2.2C3.5 9.7 5.5 8.4 8 8.4z'/%3E%3C/svg%3E"); }
+.legenda-pristojnost .oznake { display: inline-block; margin: 0 0.35rem 0.25rem 0; }
+.koledar-ovoj, #koledar + p { }
+#koledar + p { margin-bottom: 0.4rem; }
+@media (max-width: 40rem) {
+  .kpi-mreza { grid-template-columns: 1fr 1fr; gap: 0.55rem; }
+  .kpi .stevilo { font-size: 1.45rem; }
+  .bars li { grid-template-columns: 1fr auto; }
+  .bars a.bar-ime { grid-column: 1 / -1; }
+  .zmage-mreza { grid-template-columns: 1fr; }
+}
 </style>
 </head>
 <body>
-<p class="webar"><a href="https://anketa.savska.org/">savska.org</a> · <a href="https://anketa.savska.org/pregled/">Pregled ankete</a> · <a href="https://anketa.savska.org/zapisnik/">Savski zapisnik</a> · <a href="https://anketa.savska.org/">Anketa</a></p>
+<p class="webar" style="margin-bottom:0.85rem"><a href="https://anketa.savska.org/">savska.org</a> · <a href="https://anketa.savska.org/pregled/">Pregled ankete</a> · <a href="https://anketa.savska.org/zapisnik/">Savski zapisnik</a> · <a href="https://anketa.savska.org/">Anketa</a></p>
 
 <div class="cover">
   <img class="logo" src="https://anketa.savska.org/pregled/logo.png" alt="">
@@ -228,6 +418,25 @@ details.tema .telo h3 { font-size: 0.95rem; margin-top: 0.7rem; }
 </div>
 
 <p class="uvod">Pregled zbira, kaj prebivalci Savskega naselja odpirajo in kje stvari stojijo; predlagamo, da svet ČS Bežigrad teh 8 točk obravnava na eni od prihodnjih sej. Točke so v razdelku <a href="#predlogi">Predlogi za svet</a>.</p>
+
+<div class="kpi-mreza" aria-label="Ključne številke pregleda">
+  <div class="kpi">
+    <span class="stevilo">563</span>
+    <span class="opis">veljavnih odgovorov v anketi (priložnostni / samoizbran spletni vzorec, do 24.&nbsp;11.&nbsp;2026)</span>
+  </div>
+  <div class="kpi kpi-posta">
+    <span class="stevilo">79&nbsp;%</span>
+    <span class="opis">pogreša pošto v naselju (353 od 445, ki so odgovorili, česa v naselju manjka)</span>
+  </div>
+  <div class="kpi kpi-zemljevid">
+    <span class="stevilo">97</span>
+    <span class="opis">parcel na javnem <a href="https://anketa.savska.org/dosje/zemljevid/">zemljevidu ZVEtL</a></span>
+  </div>
+  <div class="kpi kpi-cakaje">
+    <span class="stevilo">1.144</span>
+    <span class="opis">dni najdaljšega čakanja na izvedbo sklepa (sklep 7/6, do 27.&nbsp;11.&nbsp;2026)</span>
+  </div>
+</div>
 <p class="meta">Številke ankete so iz izvoza z dnem preseka <strong>24. 11. 2026</strong> (zadnja veljavna oddaja 23. 11. 2026). Veljavnih odgovorov je <strong>N = 563</strong> (560 po spletu, 3 na papirju). Gre za <strong>samoizbran spletni vzorec</strong>, ne za sliko vseh prebivalcev. Vprašanje o temah dovoljuje več izbir. Pri odstotkih je navedeno tudi število odgovorov.</p>
 
 <h2>Povzetek</h2>
@@ -239,42 +448,97 @@ details.tema .telo h3 { font-size: 0.95rem; margin-top: 0.7rem; }
   <li>Na zemljevidu je označenih <strong>97 parcel</strong>, kjer je lastništvo zemljišč (ZVEtL) pogosta ovira za parkirišča, klopi, zelenice in igrišča. Zemljevid: <a href="https://anketa.savska.org/dosje/zemljevid/">anketa.savska.org/dosje/zemljevid/</a>.</li>
 </ul>
 
+<figure class="graf-prioritet" id="graf-prioritet">
+<h2>Prioritete v anketi</h2>
+<p class="graf-opomba" style="margin-top:0">Delež tistih, ki so temo izbrali (samoizbran spletni vzorec, N = 563, presek 24.&nbsp;11.&nbsp;2026). Barva palice pomeni stanje teme. Vprašanje dovoljuje več izbir.</p>
+<p class="graf-legenda">
+  <span><i class="s-zastalo" style="background:#c4453c"></i> zastalo</span>
+  <span><i class="s-teku" style="background:#e0a800"></i> v teku</span>
+  <span><i class="s-nic" style="background:#8b8f8c"></i> še nič</span>
+  <span><i class="s-narejeno" style="background:#2d7a4f"></i> narejeno</span>
+</p>
+<ul class="bars">
+<li><a class="bar-ime" href="#parkiranje">Parkiranje</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-zastalo" style="width:75%"></span></span><span class="bar-val">75&nbsp;% (422)</span></li><li><a class="bar-ime" href="#promet">Promet skozi naselje</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-zastalo" style="width:59%"></span></span><span class="bar-val">59&nbsp;% (330)</span></li><li><a class="bar-ime" href="#varnost">Igle in droge, varnost</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-teku" style="width:36%"></span></span><span class="bar-val">36&nbsp;% (203)</span></li><li><a class="bar-ime" href="#klopi">Več klopi</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-zastalo" style="width:33%"></span></span><span class="bar-val">33&nbsp;% (183)</span></li><li><a class="bar-ime" href="#cistoca">Čistoča in pasji iztrebki</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-teku" style="width:29%"></span></span><span class="bar-val">29&nbsp;% (165)</span></li><li><a class="bar-ime" href="#drevesa">Drevesa in zelenice</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-zastalo" style="width:22%"></span></span><span class="bar-val">22&nbsp;% (125)</span></li><li><a class="bar-ime" href="#zrak">Boljši zrak</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-nic" style="width:20%"></span></span><span class="bar-val">20&nbsp;% (113)</span></li><li><a class="bar-ime" href="#dom">Dom skupnosti</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-zastalo" style="width:20%"></span></span><span class="bar-val">20&nbsp;% (112)</span></li><li><a class="bar-ime" href="#koledar">Skupen koledar</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-teku" style="width:19%"></span></span><span class="bar-val">19&nbsp;% (107)</span></li><li><a class="bar-ime" href="#igrisca">Igrišča in mladi</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-teku" style="width:18%"></span></span><span class="bar-val">18&nbsp;%</span></li><li><a class="bar-ime" href="#hrup">Hrup</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-nic" style="width:16%"></span></span><span class="bar-val">16&nbsp;% (88)</span></li><li><a class="bar-ime" href="#dvigala">Stanovanja brez dvigala</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-nic" style="width:14%"></span></span><span class="bar-val">14&nbsp;% (81)</span></li><li><a class="bar-ime" href="#starejsi">Druženje za starejše</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-nic" style="width:9%"></span></span><span class="bar-val">9&nbsp;% (48)</span></li><li><a class="bar-ime" href="#zdravstvo">Zdravstvene storitve</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-nic" style="width:7%"></span></span><span class="bar-val">7&nbsp;% (42)</span></li>
+</ul>
+<p class="graf-opomba">Pošta je prikazana ločeno, ker je imenovalec drugačen: odgovor na vprašanje, česa v naselju manjka (353 od 445).</p>
+<ul class="bars bars-posta">
+<li><a class="bar-ime" href="#posta">Pošta v naselju</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-teku" style="width:79%"></span></span><span class="bar-val">79&nbsp;% (353 od 445)</span></li>
+</ul>
+</figure>
+
 
 
 <div class="cakamo" id="najdlje">
 <h2>Najdlje čakamo</h2>
-<ol>
-<li><strong>Sklep 7/6</strong> (predstavitev ureditve na svetu ČS): od 10.&nbsp;10.&nbsp;2023, <span class="dni">1144 dni</span> do 27.&nbsp;11.&nbsp;2026. V pregledu odgovor ni potrjen; ali je predstavitev pozneje potekala, je v preverjanju. <a href="#roki">Roki</a></li>
-<li><strong>Dom skupnosti:</strong> pri Domu skupnosti pobudnik od prve zahteve 8.&nbsp;3.&nbsp;2024 čaka <span class="dni">994 dni</span>; vmesni odgovori so bili, časovnice odločitve ni. <a href="#dom">razdelek</a> · <a href="#roki">roki</a></li>
-<li><strong>Pripombe k OPPN 16</strong> (Oddelek za urejanje prostora): od 1.&nbsp;5.&nbsp;2026, če odgovora ni, <span class="dni">210 dni</span>. V pregledani pošti vsebinskega odgovora nismo odprli; ali je odgovor prispel, je v preverjanju. <a href="#roki">Roki</a></li>
-<li><strong>Meritve pretočnosti (Linhartova):</strong> od 5.&nbsp;6.&nbsp;2026 samo avtomatska povratnica, <span class="dni">175 dni</span>, predpisani rok 15 dni je prekoračen. <a href="#promet">razdelek</a></li>
+<ol class="cakamo-seznam">
+<li>
+<p><strong>Sklep 7/6</strong> (predstavitev ureditve na svetu ČS): od 10.&nbsp;10.&nbsp;2023, <span class="dni">1144 dni</span> do 27.&nbsp;11.&nbsp;2026. V pregledu odgovor ni potrjen; ali je predstavitev pozneje potekala, je v preverjanju. <a href="#roki">Roki</a></p>
+<div class="cakamo-proga" role="img" aria-label="1144 dni čakanja, najdaljši prikazani rok"><span class="cakamo-palica" style="width:100%"></span></div>
+</li>
+<li>
+<p><strong>Dom skupnosti:</strong> pri Domu skupnosti pobudnik od prve zahteve 8.&nbsp;3.&nbsp;2024 čaka <span class="dni">994 dni</span>; vmesni odgovori so bili, časovnice odločitve ni. <a href="#dom">razdelek</a> · <a href="#roki">roki</a></p>
+<div class="cakamo-proga" role="img" aria-label="994 dni čakanja"><span class="cakamo-palica" style="width:86.9%"></span></div>
+</li>
+<li>
+<p><strong>Pripombe k OPPN 16</strong> (Oddelek za urejanje prostora): od 1.&nbsp;5.&nbsp;2026, če odgovora ni, <span class="dni">210 dni</span>. V pregledani pošti vsebinskega odgovora nismo odprli; ali je odgovor prispel, je v preverjanju. <a href="#roki">Roki</a></p>
+<div class="cakamo-proga" role="img" aria-label="210 dni čakanja"><span class="cakamo-palica" style="width:18.4%"></span></div>
+</li>
+<li>
+<p><strong>Meritve pretočnosti (Linhartova):</strong> od 5.&nbsp;6.&nbsp;2026 samo avtomatska povratnica, <span class="dni">175 dni</span>, predpisani rok 15 dni je prekoračen. <a href="#promet">razdelek</a></p>
+<div class="cakamo-proga" role="img" aria-label="175 dni čakanja"><span class="cakamo-palica" style="width:15.3%"></span></div>
+</li>
 </ol>
 </div>
 
 <div class="zmage" id="zmage">
 <h2>Hitre zmage (30–90 dni)</h2>
 <p>To so konkretni, razmeroma poceni koraki, ki jih lahko svet ali odbor ČS odpre kmalu, ne da bi čakal na večje odločitve MOL. Izhajajo iz že zbranih dejstev v tem pregledu.</p>
-<ol>
-<li><span class="oznake"><span class="pristojnost p-mala">Mala dela ČS</span> <span class="pristojnost p-mol">Pobuda za MOL</span></span> Dodatne klopi na najbolj izpostavljenih mestih v Savskem naselju, prek predloga za mala dela ČS (le na zemljiščih MOL) ali pobude MOL.</li>
-<li><span class="oznake"><span class="pristojnost p-sklep">Sklep sveta ČS</span></span> Zahteva sveta ČS za pisno poročilo MOL o odprtih sklepih in vlogah, z jasnim vprašanjem za eno od prihodnjih sej (med drugim sklep 7/6, časovnica Doma in meritve o Linhartovi).</li>
-<li><span class="oznake"><span class="pristojnost p-ogled">Skupni ogled / odbor ČS</span></span> Skupni 45-minutni terenski obhod naselja s člani pristojnih odborov ČS (promet, komunala, družbene dejavnosti).</li>
-<li><span class="oznake"><span class="pristojnost p-sklep">Sklep sveta ČS</span></span> Uvrstitev kratke točke o prioritetah Savskega naselja (po anketi, samoizbran spletni vzorec, presek 24.&nbsp;11.&nbsp;2026) na dnevni red ene od prihodnjih sej sveta ali pristojnega odbora ČS.</li>
-</ol>
+<div class="zmage-mreza">
+<article class="zmage-kartica">
+  <div class="zmage-ikonica"><span class="zmage-st">1</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14h16M6 14V11h12v3M8 11V8a4 4 0 0 1 8 0v3M6 14v4M18 14v4"/></svg></div>
+  <div><span class="oznake"><span class="pristojnost p-mala">Mala dela ČS</span> <span class="pristojnost p-mol">Pobuda za MOL</span></span><p>Dodatne klopi na najbolj izpostavljenih mestih v Savskem naselju, prek predloga za mala dela ČS (le na zemljiščih MOL) ali pobude MOL.</p></div>
+</article>
+<article class="zmage-kartica">
+  <div class="zmage-ikonica"><span class="zmage-st">2</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 12l2.2 2.2L16 8.5"/><path d="M8 17h8"/></svg></div>
+  <div><span class="oznake"><span class="pristojnost p-sklep">Sklep sveta ČS</span></span><p>Zahteva sveta ČS za pisno poročilo MOL o odprtih sklepih in vlogah, z jasnim vprašanjem za eno od prihodnjih sej (med drugim sklep 7/6, časovnica Doma in meritve o Linhartovi).</p></div>
+</article>
+<article class="zmage-kartica">
+  <div class="zmage-ikonica"><span class="zmage-st">3</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3"/><path d="M6 19c.6-3.2 3-5 6-5s5.4 1.8 6 5"/><path d="M20 10.5a8 8 0 1 0-3.2 6.4"/></svg></div>
+  <div><span class="oznake"><span class="pristojnost p-ogled">Skupni ogled / odbor ČS</span></span><p>Skupni 45-minutni terenski obhod naselja s člani pristojnih odborov ČS (promet, komunala, družbene dejavnosti).</p></div>
+</article>
+<article class="zmage-kartica">
+  <div class="zmage-ikonica"><span class="zmage-st">4</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></div>
+  <div><span class="oznake"><span class="pristojnost p-sklep">Sklep sveta ČS</span></span><p>Uvrstitev kratke točke o prioritetah Savskega naselja (po anketi, samoizbran spletni vzorec, presek 24.&nbsp;11.&nbsp;2026) na dnevni red ene od prihodnjih sej sveta ali pristojnega odbora ČS.</p></div>
+</article>
+</div>
 </div>
 
 <h2 id="premiki">Kaj se je premaknilo</h2>
 <p>Tukaj javno in nevtralno beležimo vse premike naprej (uvrstitve na dnevni red, sklepe, obhode, odgovore), brez favoriziranja list.</p>
-<div class="scroll"><table class="kartice tl">
-<thead><tr><th>Datum</th><th>Kaj se je premaknilo</th></tr></thead>
-<tbody>
-<tr><td data-label="Datum">24.&nbsp;11.&nbsp;2026</td><td data-label="Kaj se je premaknilo">Zaključen zajem ankete Savskega naselja (N = 563 veljavnih odgovorov, samoizbran spletni vzorec / priložnostni vzorec).</td></tr>
-<tr><td data-label="Datum">18., 24. in 25.&nbsp;11.&nbsp;2026</td><td data-label="Kaj se je premaknilo">Poslane zahteve po ZDIJZ (za zdaj so prispela potrdila o prejemu; vsebinskega odgovora do 27.&nbsp;11.&nbsp;2026 ni bilo).</td></tr>
-<tr><td data-label="Datum">27.&nbsp;11.&nbsp;2026</td><td data-label="Kaj se je premaknilo">Objavljen javni pregled stanja za svetnike ČS Bežigrad in javni zemljevid ZVEtL (97 parcel). <a href="https://anketa.savska.org/dosje/zemljevid/">Zemljevid</a></td></tr>
-<tr><td data-label="Datum">Naslednji koraki (v pričakovanju)</td><td data-label="Kaj se je premaknilo">Posredovanje pregleda vsem izvoljenim svetnikom enako, uvrstitev tem na dnevni red odborov ali sveta ČS, sprejeti sklepi in odgovori MOL.</td></tr>
-</tbody>
-</table></div>
+<ol class="timeline">
+<li>
+  <span class="tl-pika" aria-hidden="true"></span>
+  <span class="tl-datum">24.&nbsp;11.&nbsp;2026</span>
+  <div class="tl-kartica"><p>Zaključen zajem ankete Savskega naselja (N = 563 veljavnih odgovorov, samoizbran spletni vzorec / priložnostni vzorec).</p></div>
+</li>
+<li>
+  <span class="tl-pika" aria-hidden="true"></span>
+  <span class="tl-datum">18., 24. in 25.&nbsp;11.&nbsp;2026</span>
+  <div class="tl-kartica"><p>Poslane zahteve po ZDIJZ (za zdaj so prispela potrdila o prejemu; vsebinskega odgovora do 27.&nbsp;11.&nbsp;2026 ni bilo).</p></div>
+</li>
+<li>
+  <span class="tl-pika" aria-hidden="true"></span>
+  <span class="tl-datum">27.&nbsp;11.&nbsp;2026</span>
+  <div class="tl-kartica"><p>Objavljen javni pregled stanja za svetnike ČS Bežigrad in javni zemljevid ZVEtL (97 parcel). <a href="https://anketa.savska.org/dosje/zemljevid/">Zemljevid</a></p></div>
+</li>
+<li class="prihodnje">
+  <span class="tl-pika" aria-hidden="true"></span>
+  <span class="tl-datum">Naslednji koraki (v pričakovanju)</span>
+  <div class="tl-kartica"><p>Posredovanje pregleda vsem izvoljenim svetnikom enako, uvrstitev tem na dnevni red odborov ali sveta ČS, sprejeti sklepi in odgovori MOL.</p></div>
+</li>
+</ol>
 
-<h2 id="koledar">Koledar sej in rokov ČS</h2>
+<h2 id="koledar-sej">Koledar sej in rokov ČS</h2>
 <p>Vpišemo samo datume, ki so v pregledanih virih preverjeni. Datuma konstitutivne seje novega sklica, prve redne seje in roka za mala dela 2027 v objavljenih virih, ki smo jih pregledali, nismo našli.</p>
 <div class="scroll"><table class="kartice tl">
 <thead><tr><th>Cikel</th><th>Stanje</th></tr></thead>
@@ -337,8 +601,6 @@ details.tema .telo h3 { font-size: 0.95rem; margin-top: 0.7rem; }
 <tr><td data-label="Tema">Igrišča in mladi</td><td data-label="Delež v anketi">18&nbsp;%</td><td data-label="Kaj smo naredili">Dopisi o igrišču ob Šerkovi (11/2026); sklep 5/6 (igrala, izvedeno 2025)</td><td data-label="Stanje"><span class="stanje s-teku">v teku</span></td><td data-label="Povezava"><a href="#igrisca">razdelek</a> · <a href="https://anketa.savska.org/zapisnik/#sklepi-po-sejah?q=5%2F6">zapisnik</a></td></tr>
 <tr><td data-label="Tema">Pošta (storitve)</td><td data-label="Delež v anketi">79&nbsp;% (353 od 445)</td><td data-label="Kaj smo naredili">Dopisovanje s Pošto Slovenije od 9. 10. 2026; predlog pogodbene pošte</td><td data-label="Stanje"><span class="stanje s-teku">v teku</span></td><td data-label="Povezava"><a href="#posta">razdelek</a> · <a href="https://anketa.savska.org/zapisnik/#savsko?q=po%C5%A1t">zapisnik</a></td></tr>
 <tr><td data-label="Tema">Upravniki in zemljišča</td><td data-label="Delež v anketi">glej razdelek</td><td data-label="Kaj smo naredili">Prošnja upravnikom za mrežo hišnikov (11/2026); zemljevid parcel</td><td data-label="Stanje"><span class="stanje s-teku">v teku</span></td><td data-label="Povezava"><a href="#upravniki">razdelek</a> · <a href="https://anketa.savska.org/dosje/zemljevid/">zemljevid</a></td></tr>
-</tbody>
-</table>">zemljevid</a></td></tr>
 </tbody>
 </table>
 </div>
