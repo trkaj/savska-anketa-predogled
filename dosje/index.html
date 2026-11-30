@@ -282,7 +282,33 @@ details.tema .telo h3 { font-size: 0.95rem; margin-top: 0.7rem; }
 .bar-palica.s-nic { background: #8b8f8c; }
 .bar-palica.s-narejeno { background: #2d7a4f; }
 .bar-val { font-size: 0.82rem; font-weight: 700; color: #333; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.bars-posta { margin-top: 0.55rem; padding-top: 0.55rem; border-top: 1px dashed #c5d9cc; }
+.bars-posta {
+  margin: 0 0 0.15rem;
+  padding: 0 0 0.55rem;
+  border-bottom: 1px dashed #c5d9cc;
+}
+.nacrt-os {
+  margin: 0.75rem 0 0.15rem;
+  padding: 0;
+  max-width: 560px;
+}
+.nacrt-os img {
+  display: block;
+  box-sizing: border-box;
+  max-width: 560px;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid #dce6df;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(11,61,36,.06);
+}
+.nacrt-os figcaption {
+  margin: 0.45rem 0 0;
+  font-size: 0.88rem;
+  color: #3d4a44;
+  line-height: 1.35;
+}
 .graf-opomba { font-size: 0.85rem; color: #444; margin: 0.65rem 0 0.2rem; }
 .cakamo {
   background: #fffdf8;
@@ -721,26 +747,95 @@ details.tema .telo h3 {
 
 <figure class="graf-prioritet" id="graf-prioritet">
 <h2>Prioritete v anketi</h2>
-<p class="graf-opomba" style="margin-top:0">Delež tistih, ki so temo izbrali (samoizbran spletni vzorec, N = 563, presek 24.&nbsp;11.&nbsp;2026). Barva palice pomeni stanje teme. Vprašanje dovoljuje več izbir.</p>
-<p class="graf-legenda">
+<p class="graf-legenda" style="margin-top:0">
   <span><i class="s-zastalo" style="background:#c4453c"></i> zastalo</span>
   <span><i class="s-teku" style="background:#e0a800"></i> v teku</span>
   <span><i class="s-nic" style="background:#8b8f8c"></i> še nič</span>
   <span><i class="s-narejeno" style="background:#2d7a4f"></i> narejeno</span>
 </p>
-<ul class="bars">
-<li><a class="bar-ime" href="#parkiranje">Parkiranje</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-zastalo" style="width:75%"></span></span><span class="bar-val">75&nbsp;% (422)</span></li><li><a class="bar-ime" href="#promet">Promet skozi naselje</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-zastalo" style="width:59%"></span></span><span class="bar-val">59&nbsp;% (330)</span></li><li><a class="bar-ime" href="#varnost">Igle in droge, varnost</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-teku" style="width:36%"></span></span><span class="bar-val">36&nbsp;% (203)</span></li><li><a class="bar-ime" href="#klopi">Več klopi</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-zastalo" style="width:33%"></span></span><span class="bar-val">33&nbsp;% (183)</span></li><li><a class="bar-ime" href="#cistoca">Čistoča in pasji iztrebki</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-teku" style="width:29%"></span></span><span class="bar-val">29&nbsp;% (165)</span></li><li><a class="bar-ime" href="#drevesa">Drevesa in zelenice</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-zastalo" style="width:22%"></span></span><span class="bar-val">22&nbsp;% (125)</span></li><li><a class="bar-ime" href="#zrak">Boljši zrak</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-nic" style="width:20%"></span></span><span class="bar-val">20&nbsp;% (113)</span></li><li><a class="bar-ime" href="#dom">Dom skupnosti</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-zastalo" style="width:20%"></span></span><span class="bar-val">20&nbsp;% (112)</span></li><li><a class="bar-ime" href="#koledar">Skupen koledar</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-teku" style="width:19%"></span></span><span class="bar-val">19&nbsp;% (107)</span></li><li><a class="bar-ime" href="#igrisca">Igrišča in mladi</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-teku" style="width:18%"></span></span><span class="bar-val">18&nbsp;%</span></li><li><a class="bar-ime" href="#hrup">Hrup</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-nic" style="width:16%"></span></span><span class="bar-val">16&nbsp;% (88)</span></li><li><a class="bar-ime" href="#dvigala">Stanovanja brez dvigala</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-nic" style="width:14%"></span></span><span class="bar-val">14&nbsp;% (81)</span></li><li><a class="bar-ime" href="#starejsi">Druženje za starejše</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-nic" style="width:9%"></span></span><span class="bar-val">9&nbsp;% (48)</span></li><li><a class="bar-ime" href="#zdravstvo">Zdravstvene storitve</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-nic" style="width:7%"></span></span><span class="bar-val">7&nbsp;% (42)</span></li>
-</ul>
-<p class="graf-opomba">Pošta je prikazana ločeno, ker je imenovalec drugačen: odgovor na vprašanje, česa v naselju manjka (353 od 445).</p>
 <ul class="bars bars-posta">
 <li><a class="bar-ime" href="#posta">Pošta v naselju</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-teku" style="width:79%"></span></span><span class="bar-val">79&nbsp;% (353 od 445)</span></li>
 </ul>
+<p class="graf-opomba">Pošta je prikazana na prvem mestu; imenovalec je drugačen, ker gre za odgovor na vprašanje, česa v naselju manjka (353 od 445, ki so odgovorili na to vprašanje).</p>
+<p class="graf-opomba">Spodnje palice kažejo delež tistih, ki so temo izbrali (samoizbran spletni vzorec, N = 563, presek 24.&nbsp;11.&nbsp;2026). Barva palice pomeni stanje teme. Vprašanje dovoljuje več izbir.</p>
+<ul class="bars">
+<li><a class="bar-ime" href="#parkiranje">Parkiranje</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-zastalo" style="width:75%"></span></span><span class="bar-val">75&nbsp;% (422)</span></li><li><a class="bar-ime" href="#promet">Promet skozi naselje</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-zastalo" style="width:59%"></span></span><span class="bar-val">59&nbsp;% (330)</span></li><li><a class="bar-ime" href="#varnost">Igle in droge, varnost</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-teku" style="width:36%"></span></span><span class="bar-val">36&nbsp;% (203)</span></li><li><a class="bar-ime" href="#klopi">Več klopi</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-zastalo" style="width:33%"></span></span><span class="bar-val">33&nbsp;% (183)</span></li><li><a class="bar-ime" href="#cistoca">Čistoča in pasji iztrebki</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-teku" style="width:29%"></span></span><span class="bar-val">29&nbsp;% (165)</span></li><li><a class="bar-ime" href="#drevesa">Drevesa in zelenice</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-zastalo" style="width:22%"></span></span><span class="bar-val">22&nbsp;% (125)</span></li><li><a class="bar-ime" href="#zrak">Boljši zrak</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-nic" style="width:20%"></span></span><span class="bar-val">20&nbsp;% (113)</span></li><li><a class="bar-ime" href="#dom">Dom skupnosti</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-zastalo" style="width:20%"></span></span><span class="bar-val">20&nbsp;% (112)</span></li><li><a class="bar-ime" href="#koledar">Skupen koledar</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-teku" style="width:19%"></span></span><span class="bar-val">19&nbsp;% (107)</span></li><li><a class="bar-ime" href="#igrisca">Igrišča in mladi</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-teku" style="width:18%"></span></span><span class="bar-val">18&nbsp;%</span></li><li><a class="bar-ime" href="#hrup">Hrup</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-nic" style="width:16%"></span></span><span class="bar-val">16&nbsp;% (88)</span></li><li><a class="bar-ime" href="#dvigala">Stanovanja brez dvigala</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-nic" style="width:14%"></span></span><span class="bar-val">14&nbsp;% (81)</span></li><li><a class="bar-ime" href="#starejsi">Druženje za starejše</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-nic" style="width:9%"></span></span><span class="bar-val">9&nbsp;% (48)</span></li><li><a class="bar-ime" href="#zdravstvo">Zdravstvene storitve</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-nic" style="width:7%"></span></span><span class="bar-val">7&nbsp;% (42)</span></li>
+</ul>
+
 </figure>
 
 <h2>Teme</h2>
 <p class="meta">Vsak razdelek odprete s klikom. Vrstni red: kaj kaže anketa, kaj smo naredili, pobude in odgovori MOL, sklep ČS, časovnica (kjer so znani datumi), kako so to rešili drugje (kjer imamo preverjen primer), predlog svetu ČS.</p>
 
-<details class="tema" id="parkiranje" open>
+<details class="tema" id="posta">
+<summary>Pošta v Savskem naselju — 79 % (353 od 445) <span class="stanje s-teku">v teku</span></summary>
+<div class="telo">
+<section class="oddelek od-anketa">
+<h3><span class="odi" aria-hidden="true"></span>Anketa</h3>
+
+<p>Pošto pogreša 353 od 445, ki so odgovorili, česa v naselju manjka (79 %). Banko pogreša 263 ljudi. Presek 24. 11. 2026, samoizbran spletni vzorec, N = 563 veljavnih odgovorov ankete.</p>
+</section>
+
+<section class="oddelek od-naredili">
+<h3><span class="odi" aria-hidden="true"></span>Kaj smo naredili</h3>
+
+<div class="scroll"><table class="tl kartice">
+<thead><tr><th>Kdaj</th><th>Kaj</th></tr></thead>
+<tbody>
+<tr><td data-label="Kdaj">9. 10. 2026</td><td data-label="Kaj">Pobuda Pošti Slovenije za dostopnejše storitve in sestanek; na prevzemnem mestu je mogoč prevzem, zainteresiran izvajalec je pripravljen tudi na oddajo.</td></tr>
+<tr><td data-label="Kdaj">19. 10. 2026 (10 dni)</td><td data-label="Kaj">Pošta je navedla, da bo preverila razširitev storitev pri partnerju.</td></tr>
+<tr><td data-label="Kdaj">12.–16. 11. 2026</td><td data-label="Kaj">Poslani tedanji rezultati ankete. Pošta je navedla, da anketa ni sama po sebi podlaga za novo poslovalnico.</td></tr>
+<tr><td data-label="Kdaj">24. 11. 2026</td><td data-label="Kaj">Pošta je navedla, da odločajo člani uprave in da dodatna oziroma pogodbena pošta za 2026 in 2027 trenutno ni planirana.</td></tr>
+<tr><td data-label="Kdaj">25.–27. 11. 2026</td><td data-label="Kaj">Prošnja za pisne pogoje za pogodbeno pošto; odgovor v tem pregledu še ni.</td></tr>
+</tbody>
+</table></div>
+</section>
+
+<section class="oddelek od-pobude">
+<h3><span class="odi" aria-hidden="true"></span>Pobude in odgovori MOL</h3>
+<div class="od-pills"><span class="od-pill">1 pobuda</span><span class="od-pill od-pill-meta">mediana 38 dni</span></div>
+
+<p>Na portalu je <strong>1</strong> pobuda (2021). Mediana dni do odgovora: <strong>38</strong>.</p>
+<ul>
+<li>MOL je v odgovoru navedel, da so na zemljišču dopustna vzdrževalna dela in nadomestne gradnje v enakih gabaritih ter da je namembnost območje centralnih dejavnosti brez stanovanj; o poštni storitvi se veljavni odgovor ni izrecno opredelil (1 pobuda); primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">46480</a> (usoda stavbe, oddaja 24.&nbsp;8.&nbsp;2021, odgovor 1.&nbsp;10.&nbsp;2021).</li>
+</ul>
+</section>
+
+<section class="oddelek od-sklep">
+<h3><span class="odi" aria-hidden="true"></span>Sklep ČS</h3>
+
+<p>Na 2. seji (30. 1. 2023) je bil predlog o prostorih za pošto, brez sklepa.</p>
+</section>
+
+<section class="oddelek od-casovnica">
+<h3><span class="odi" aria-hidden="true"></span>Časovnica</h3>
+<ol class="tema-tl">
+<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">24. 8. 2021</span><span class="tl-opis">Pobuda 46480 o usodi stavbe; odgovor MOL 1. 10. 2021.</span></li>
+<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">30. 1. 2023</span><span class="tl-opis">Na 2. seji predlog o prostorih za pošto, brez sklepa.</span></li>
+<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">9. 10. 2026</span><span class="tl-opis">Pobuda Pošti Slovenije za dostopnejše storitve in sestanek.</span></li>
+<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">19. 10. 2026</span><span class="tl-opis">Pošta je navedla, da bo preverila razširitev storitev pri partnerju.</span></li>
+<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">12.–16. 11. 2026</span><span class="tl-opis">Poslani tedanji rezultati ankete; Pošta je navedla, da anketa ni sama po sebi podlaga za novo poslovalnico.</span></li>
+<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">24. 11. 2026</span><span class="tl-opis">Pošta je navedla, da dodatna oziroma pogodbena pošta za 2026 in 2027 trenutno ni planirana.</span></li>
+<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">25.–27. 11. 2026</span><span class="tl-opis">Prošnja za pisne pogoje za pogodbeno pošto; odgovor v tem pregledu še ni.</span></li>
+</ol>
+</section>
+
+<section class="oddelek od-drugje">
+<h3><span class="odi" aria-hidden="true"></span>Kako so to rešili drugje</h3>
+
+<p>V Avstriji je bilo leta 2025 1.339 postpartnerjev in 347 lastnih poslovalnic; primanjkljaj provizije lahko krije občina (primer Ziersdorf 2018). Vir: <a href="https://kurier.at/chronik/oesterreich/postpartner-manche-zahlen-andere-verdienen/400126241">Kurier</a>. V Nemčiji je okoli 12.800 partnerskih poslovalnic; zakon predvideva poslovalnico v krogu 2 km za strnjena naselja nad 4.000 prebivalcev. Vir: <a href="https://www.tagesschau.de/wirtschaft/unternehmen/deutsche-post-filialen-100.html">tagesschau.de</a>.</p>
+</section>
+
+<section class="oddelek od-predlog">
+<h3><span class="odi" aria-hidden="true"></span>Predlog svetu ČS</h3>
+
+<span class="oznake"><span class="pristojnost p-sklep">Sklep sveta ČS</span> <span class="pristojnost p-mol">Pobuda za MOL</span></span>
+<p><strong>Svet ČS Bežigrad predlaga MOL, da skupaj s Pošto Slovenije preveri možnost pogodbene pošte v Savskem naselju.</strong> To vlogo (prostor, sofinanciranje ali pogodba) bi imela MOL. Svet ČS lahko pobudo poda, storitve pa ne more plačati (Statut MOL, 61. člen).</p>
+</section>
+</div>
+</details>
+
+<details class="tema" id="parkiranje">
 <summary>Parkiranje — 75 % (422 / 563) <span class="stanje s-zastalo">zastalo</span></summary>
 <div class="telo">
 <section class="oddelek od-anketa">
@@ -812,6 +907,11 @@ details.tema .telo h3 {
 <h3><span class="odi" aria-hidden="true"></span>Kaj smo naredili</h3>
 
 <p>Pobudnik je MOL in ČS v letih 2025–2026 posredoval pripombe prebivalcev in 17. 5. 2026 zahtevo za pregled ureditve (Rondo Žale / Linhartova). MOL je 5. 6. 2026, po 19 dneh, navedel, da veljavna ureditev ostaja v veljavi in da trenutni podatki kažejo ustrezno pretočnost. Pisnega odgovora na prošnjo za meritve ni bilo.</p>
+<figure class="nacrt-os">
+<img src="./varna-pot-os-savsko-naselje.png" alt="Načrt varnejše poti v šolo — OŠ Savsko naselje: šolski okoliš, varna pot, nevarna mesta, semaforji in prehodi za pešce." width="527" height="700">
+<figcaption>Načrt varnejše poti v šolo — OŠ Savsko naselje</figcaption>
+</figure>
+<p>Na OŠ Savsko naselje pripravljajo tudi novo anketo, v kateri bodo učenci povedali svoje mnenje o varni poti v šolo.</p>
 </section>
 
 <section class="oddelek od-pobude">
@@ -830,7 +930,7 @@ details.tema .telo h3 {
 <section class="oddelek od-sklep">
 <h3><span class="odi" aria-hidden="true"></span>Sklep ČS</h3>
 
-<p>Sklep <strong>7/6</strong> (10. 10. 2023): pripombe k širši prometni ureditvi in zahteva po predstavitvi na svetu ČS. Sklep <strong>5/14</strong> (21. 1. 2025): prehodi, pasovi, proučitev enosmernega prometa. Sklep <strong>3/9</strong> (12. 3. 2024): količki pri vrtcu. Pripombe prebivalcev iz novembra 2025 je svet ČS na 20. seji 3. 2. 2026 vzel na znanje, brez sklepa.</p>
+<p>Sklep <strong>7/6</strong> (10. 10. 2023): pripombe k širši prometni ureditvi in zahteva po predstavitvi na svetu ČS. Sklep <strong><a href="https://anketa.savska.org/zapisnik/#sled/5-14">5/14</a></strong> (21. 1. 2025): prehodi, pasovi, proučitev enosmernega prometa. Podrobneje na <a href="https://anketa.savska.org/zapisnik/#sled/5-14">Savskem zapisniku — sklep 5/14</a>. Sklep <strong>3/9</strong> (12. 3. 2024): količki pri vrtcu. Pripombe prebivalcev iz novembra 2025 je svet ČS na 20. seji 3. 2. 2026 vzel na znanje, brez sklepa.</p>
 </section>
 
 <section class="oddelek od-casovnica">
@@ -1440,73 +1540,7 @@ details.tema .telo h3 {
 </div>
 </details>
 
-<details class="tema" id="posta">
-<summary>Pošta v Savskem naselju — 79 % (353 od 445) <span class="stanje s-teku">v teku</span></summary>
-<div class="telo">
-<section class="oddelek od-anketa">
-<h3><span class="odi" aria-hidden="true"></span>Anketa</h3>
 
-<p>Pošto pogreša 353 od 445, ki so odgovorili, česa v naselju manjka (79 %). Banko pogreša 263 ljudi. Presek 24. 11. 2026, samoizbran spletni vzorec, N = 563 veljavnih odgovorov ankete.</p>
-</section>
-
-<section class="oddelek od-naredili">
-<h3><span class="odi" aria-hidden="true"></span>Kaj smo naredili</h3>
-
-<div class="scroll"><table class="tl kartice">
-<thead><tr><th>Kdaj</th><th>Kaj</th></tr></thead>
-<tbody>
-<tr><td data-label="Kdaj">9. 10. 2026</td><td data-label="Kaj">Pobuda Pošti Slovenije za dostopnejše storitve in sestanek; na prevzemnem mestu je mogoč prevzem, zainteresiran izvajalec je pripravljen tudi na oddajo.</td></tr>
-<tr><td data-label="Kdaj">19. 10. 2026 (10 dni)</td><td data-label="Kaj">Pošta je navedla, da bo preverila razširitev storitev pri partnerju.</td></tr>
-<tr><td data-label="Kdaj">12.–16. 11. 2026</td><td data-label="Kaj">Poslani tedanji rezultati ankete. Pošta je navedla, da anketa ni sama po sebi podlaga za novo poslovalnico.</td></tr>
-<tr><td data-label="Kdaj">24. 11. 2026</td><td data-label="Kaj">Pošta je navedla, da odločajo člani uprave in da dodatna oziroma pogodbena pošta za 2026 in 2027 trenutno ni planirana.</td></tr>
-<tr><td data-label="Kdaj">25.–27. 11. 2026</td><td data-label="Kaj">Prošnja za pisne pogoje za pogodbeno pošto; odgovor v tem pregledu še ni.</td></tr>
-</tbody>
-</table></div>
-</section>
-
-<section class="oddelek od-pobude">
-<h3><span class="odi" aria-hidden="true"></span>Pobude in odgovori MOL</h3>
-<div class="od-pills"><span class="od-pill">1 pobuda</span><span class="od-pill od-pill-meta">mediana 38 dni</span></div>
-
-<p>Na portalu je <strong>1</strong> pobuda (2021). Mediana dni do odgovora: <strong>38</strong>.</p>
-<ul>
-<li>MOL je v odgovoru navedel, da so na zemljišču dopustna vzdrževalna dela in nadomestne gradnje v enakih gabaritih ter da je namembnost območje centralnih dejavnosti brez stanovanj; o poštni storitvi se veljavni odgovor ni izrecno opredelil (1 pobuda); primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">46480</a> (usoda stavbe, oddaja 24.&nbsp;8.&nbsp;2021, odgovor 1.&nbsp;10.&nbsp;2021).</li>
-</ul>
-</section>
-
-<section class="oddelek od-sklep">
-<h3><span class="odi" aria-hidden="true"></span>Sklep ČS</h3>
-
-<p>Na 2. seji (30. 1. 2023) je bil predlog o prostorih za pošto, brez sklepa.</p>
-</section>
-
-<section class="oddelek od-casovnica">
-<h3><span class="odi" aria-hidden="true"></span>Časovnica</h3>
-<ol class="tema-tl">
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">24. 8. 2021</span><span class="tl-opis">Pobuda 46480 o usodi stavbe; odgovor MOL 1. 10. 2021.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">30. 1. 2023</span><span class="tl-opis">Na 2. seji predlog o prostorih za pošto, brez sklepa.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">9. 10. 2026</span><span class="tl-opis">Pobuda Pošti Slovenije za dostopnejše storitve in sestanek.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">19. 10. 2026</span><span class="tl-opis">Pošta je navedla, da bo preverila razširitev storitev pri partnerju.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">12.–16. 11. 2026</span><span class="tl-opis">Poslani tedanji rezultati ankete; Pošta je navedla, da anketa ni sama po sebi podlaga za novo poslovalnico.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">24. 11. 2026</span><span class="tl-opis">Pošta je navedla, da dodatna oziroma pogodbena pošta za 2026 in 2027 trenutno ni planirana.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">25.–27. 11. 2026</span><span class="tl-opis">Prošnja za pisne pogoje za pogodbeno pošto; odgovor v tem pregledu še ni.</span></li>
-</ol>
-</section>
-
-<section class="oddelek od-drugje">
-<h3><span class="odi" aria-hidden="true"></span>Kako so to rešili drugje</h3>
-
-<p>V Avstriji je bilo leta 2025 1.339 postpartnerjev in 347 lastnih poslovalnic; primanjkljaj provizije lahko krije občina (primer Ziersdorf 2018). Vir: <a href="https://kurier.at/chronik/oesterreich/postpartner-manche-zahlen-andere-verdienen/400126241">Kurier</a>. V Nemčiji je okoli 12.800 partnerskih poslovalnic; zakon predvideva poslovalnico v krogu 2 km za strnjena naselja nad 4.000 prebivalcev. Vir: <a href="https://www.tagesschau.de/wirtschaft/unternehmen/deutsche-post-filialen-100.html">tagesschau.de</a>.</p>
-</section>
-
-<section class="oddelek od-predlog">
-<h3><span class="odi" aria-hidden="true"></span>Predlog svetu ČS</h3>
-
-<span class="oznake"><span class="pristojnost p-sklep">Sklep sveta ČS</span> <span class="pristojnost p-mol">Pobuda za MOL</span></span>
-<p><strong>Svet ČS Bežigrad predlaga MOL, da skupaj s Pošto Slovenije preveri možnost pogodbene pošte v Savskem naselju.</strong> To vlogo (prostor, sofinanciranje ali pogodba) bi imela MOL. Svet ČS lahko pobudo poda, storitve pa ne more plačati (Statut MOL, 61. člen).</p>
-</section>
-</div>
-</details>
 
 <details class="tema" id="upravniki">
 <summary>Upravniki in zemljišča pod bloki <span class="stanje s-teku">v teku</span></summary>
