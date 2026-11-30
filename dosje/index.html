@@ -718,6 +718,97 @@ details.tema .telo h3 {
   .delo-vrh h2 { font-size: 1.15rem; }
 }
 
+.nacela-vrh {
+  margin: 0 0 1.45rem;
+}
+.nacela-status {
+  margin: 0 0 0.5rem;
+  padding: 0.55rem 0.85rem;
+  background: #fffdf5;
+  border: 1px solid #efd56a;
+  border-left: 4px solid #e0a800;
+  border-radius: 10px;
+  color: #3d4a44;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+.nacela-oznaka {
+  display: inline-block;
+  font-weight: 700;
+  font-size: 0.72rem;
+  letter-spacing: 0.01em;
+  padding: 0.14rem 0.5rem;
+  border-radius: 999px;
+  background: #f5c400;
+  color: #0b3d24;
+  margin: 0 0.4rem 0.15rem 0;
+  vertical-align: middle;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+.nacela-okvir {
+  background: #fff;
+  border: 1px solid #dce6df;
+  border-left: 4px solid #0b3d24;
+  border-radius: 12px;
+  padding: 0.95rem 1.05rem 0.85rem;
+  box-shadow: 0 1px 3px rgba(11,61,36,.07);
+}
+.nacela-okvir h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.2rem;
+  color: #0b3d24;
+  line-height: 1.3;
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+.nacela-seznam {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.nacela-seznam li {
+  display: flex;
+  gap: 0.7rem;
+  align-items: flex-start;
+  margin: 0;
+  padding: 0.7rem 0;
+  border-top: 1px dashed #c5d9cc;
+  color: #2c3631;
+  font-size: 0.97rem;
+  line-height: 1.5;
+}
+.nacela-seznam li:first-child {
+  border-top: 0;
+  padding-top: 0.05rem;
+}
+.nacela-seznam li:last-child {
+  padding-bottom: 0.1rem;
+}
+.nacela-st {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 1.35rem;
+  height: 1.35rem;
+  margin-top: 0.12rem;
+  border-radius: 50%;
+  background: #f5c400;
+  color: #0b3d24;
+  font-size: 0.78rem;
+  font-weight: 800;
+  line-height: 1;
+}
+.nacela-seznam strong {
+  color: #0b3d24;
+  font-weight: 700;
+}
+@media (max-width: 40rem) {
+  .nacela-okvir h2 { font-size: 1.08rem; }
+  .nacela-oznaka { white-space: normal; }
+}
+
 details.pobuda-izpis {
   display: block;
   box-sizing: border-box;
@@ -926,6 +1017,21 @@ aside.kje-zatakne p:last-child { margin-bottom: 0; }
     <h3><span class="delo-st" aria-hidden="true">5</span>Konkretni predlogi za svet ČS</h3>
     <p>Za vsako temo so pripravljeni preverjeni podatki in jasni predlogi sklepov za obravnavo na svetu ČS Bežigrad. <a href="#predlogi">Predlogi za svet ČS</a></p>
   </article>
+</div>
+</section>
+
+<section class="nacela-vrh" id="nacela" aria-labelledby="nacela-naslov">
+<p class="nacela-status"><span class="nacela-oznaka">Delovni predlog, odprt za dopolnitve</span> Delovni predlog udeležencev srečanja 26.&nbsp;11.&nbsp;2026, odprt za dopolnitve vseh svetnikov ČS Bežigrad do prihodnjega usklajevalnega srečanja svetnikov.</p>
+<div class="nacela-okvir">
+<h2 id="nacela-naslov">Predlog načelnih ciljev sodelovanja med občani in četrtnimi svetniki Bežigrad (mandat 2026–2030)</h2>
+<ol class="nacela-seznam">
+<li><span class="nacela-st" aria-hidden="true">1</span><span><strong>Transparentnost in dostopnost informacij</strong> — zvočno snemanje sej sveta ČS Bežigrad, spremljanje v živo, arhiviranje in javna dostopnost posnetkov.</span></li>
+<li><span class="nacela-st" aria-hidden="true">2</span><span><strong>Zagotovitev večjih finančnih sredstev za delovanje četrtnih skupnosti</strong> — povečanje sredstev in prenos dela pooblastil na ČS; ob napovedanem participativnem proračunu v višini 5&nbsp;% proračunskih sredstev MOL bo ČS Bežigrad v sodelovanju z MOL, aktivnimi občani in strokovnimi izvajalci pripravil projekte za črpanje teh sredstev.</span></li>
+<li><span class="nacela-st" aria-hidden="true">3</span><span><strong>Prizadevanje za dve podpredsedniški mesti</strong> — Bežigrad je ena največjih ČS z več kot petino prebivalstva Ljubljane; ureditev omogoča 58.&nbsp;člen Statuta MOL.</span></li>
+<li><span class="nacela-st" aria-hidden="true">4</span><span><strong>Povezovanje in sodelovanje z drugimi četrtnimi skupnostmi</strong> — zlasti ČS Šiška, ČS Nove Jarše in drugimi, ter z mestnimi svetniki MOL.</span></li>
+<li><span class="nacela-st" aria-hidden="true">5</span><span><strong>Nadgradnja spletne strani in vzpostavitev osrednjega mesta javnih informacij</strong> — nadgrajen prototip spletne strani ČS Bežigrad po načelu »vse na enem mestu« za pregled pobud, obravnave, projektov in obveščanje javnosti.</span></li>
+<li><span class="nacela-st" aria-hidden="true">6</span><span><strong>Spodbujanje aktivnega sodelovanja občanov in javno priznanje njihovih pobud</strong> — vključujoče sodelovanje ob spoštovanju zasebnosti in GDPR, ob soglasju javno navajanje pobudnikov, pohvale in predstavitve ter partnersko mreženje.</span></li>
+</ol>
 </div>
 </section>
 
