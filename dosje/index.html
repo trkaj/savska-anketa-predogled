@@ -512,11 +512,11 @@ details.tema .telo h3 {
   mask-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path fill='black' d='M2 8.2 6.2 12.5 14 3.8l-1.2-1.1-6.6 7.2-3-3z'/></svg>");
 }
 .od-naredili {
-  background: #f5f4fa;
-  border-color: #e0dcec;
-  border-left-color: #5b4e8a;
+  background: #ecfdf3;
+  border-color: #bbf7d0;
+  border-left: 4px solid #16a34a;
 }
-.od-naredili h3, .od-naredili .odi { color: #3a3160; }
+.od-naredili h3, .od-naredili .odi { color: #14532d; }
 .od-naredili .odi {
   -webkit-mask-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path fill='black' d='M3 2.5h10v11H3v-11zm2 3h6v1.2H5V5.5zm0 2.5h6v1.2H5V8zm0 2.5h4v1.2H5V10.5z'/></svg>");
   mask-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path fill='black' d='M3 2.5h10v11H3v-11zm2 3h6v1.2H5V5.5zm0 2.5h6v1.2H5V8zm0 2.5h4v1.2H5V10.5z'/></svg>");
@@ -639,11 +639,16 @@ details.tema .telo h3 {
 
 .delo-vrh {
   margin: 0.15rem 0 1.45rem;
+  background: #ecfdf3;
+  border: 1px solid #bbf7d0;
+  border-left: 4px solid #16a34a;
+  border-radius: 12px;
+  padding: 0.9rem 1rem 1.05rem;
 }
 .delo-vrh h2 {
   margin: 0 0 0.25rem;
   font-size: 1.28rem;
-  color: #0b3d24;
+  color: #14532d;
   line-height: 1.25;
 }
 .delo-vrh .delo-uvod {
@@ -761,6 +766,120 @@ aside.kje-zatakne {
 aside.kje-zatakne h3 { margin: 0 0 0.45rem; font-size: 1.05rem; color: #5a3d08; }
 aside.kje-zatakne p { margin: 0 0 0.55rem; }
 aside.kje-zatakne p:last-child { margin-bottom: 0; }
+
+.zaveze-vrstice .zl-da,
+.zaveze-vrstice .zl-delno,
+.zaveze-vrstice .zl-ne,
+.zaveze-vrstice .zl-ni {
+  display: inline-block;
+  padding: 0.04rem 0.45rem;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.82rem;
+}
+.zaveze-vrstice .zl-da { background: #dcfce7; color: #14532d; }
+.zaveze-vrstice .zl-delno { background: #fef3c7; color: #92400e; }
+.zaveze-vrstice .zl-ne { background: #fee2e2; color: #991b1b; }
+.zaveze-vrstice .zl-ni { background: #e8eeea; color: #3f4a45; }
+
+.tl-legenda {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.85rem;
+  margin: 0.4rem 0 0.1rem;
+  padding: 0;
+  font-size: 0.78rem;
+  line-height: 1.35;
+  color: #3d4a44;
+}
+.tl-legenda span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+.tl-legenda i {
+  display: inline-block;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  flex: 0 0 0.55rem;
+}
+.tl-legenda .tl-lg-ci { background: #16a34a; box-shadow: 0 0 0 1.5px #16a34a; }
+.tl-legenda .tl-lg-cs { background: #2563eb; box-shadow: 0 0 0 1.5px #2563eb; }
+.tl-legenda .tl-lg-org { background: #b45309; box-shadow: 0 0 0 1.5px #b45309; }
+
+.tema-tl li.tl-ci .tl-pika { background: #16a34a; box-shadow: 0 0 0 1.5px #16a34a; }
+.tema-tl li.tl-cs .tl-pika { background: #2563eb; box-shadow: 0 0 0 1.5px #2563eb; }
+.tema-tl li.tl-org .tl-pika { background: #b45309; box-shadow: 0 0 0 1.5px #b45309; }
+.tema-tl li.tl-ci .tl-datum { color: #166534; }
+.tema-tl li.tl-cs .tl-datum { color: #1d4ed8; }
+.tema-tl li.tl-org .tl-datum { color: #9a3412; }
+
+.tl-akter {
+  display: inline-block;
+  margin-left: 0.4rem;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  padding: 0.04rem 0.4rem;
+  border-radius: 999px;
+  vertical-align: 0.08rem;
+  font-style: normal;
+}
+.tl-ci .tl-akter { background: #dcfce7; color: #14532d; }
+.tl-cs .tl-akter { background: #dbeafe; color: #1e3a8a; }
+.tl-org .tl-akter { background: #ffedd5; color: #9a3412; }
+
+.cakal-vrstica {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0.55rem 0 0.15rem;
+}
+.cakal-znacka {
+  display: inline-block;
+  background: #fff7ed;
+  border: 1px solid #fdba74;
+  border-left: 4px solid #c2410c;
+  color: #7c2d12;
+  border-radius: 8px;
+  padding: 0.28rem 0.55rem 0.28rem 0.5rem;
+  font-size: 0.86rem;
+  font-weight: 650;
+  line-height: 1.35;
+  max-width: 100%;
+}
+
+.zaveze-trak-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem 0.7rem;
+  margin: 0.15rem 0 0.28rem;
+  flex-wrap: wrap;
+}
+.zaveze-trak {
+  display: flex;
+  flex: 1 1 11rem;
+  height: 0.72rem;
+  border-radius: 999px;
+  overflow: hidden;
+  background: #e5e9e6;
+  min-width: 7.5rem;
+  max-width: 22rem;
+}
+.zaveze-trak .zt-seg { display: block; height: 100%; min-width: 0; }
+.zaveze-trak .zt-da { background: #16a34a; }
+.zaveze-trak .zt-delno { background: #d97706; }
+.zaveze-trak .zt-ne { background: #dc2626; }
+.zaveze-trak .zt-ni { background: #cbd5d1; }
+.zaveze-trak-st {
+  margin: 0;
+  font-size: 0.8rem;
+  font-weight: 650;
+  color: #3d4a44;
+  line-height: 1.3;
+  white-space: nowrap;
+}
 </style>
 </head>
 <body>
@@ -793,7 +912,7 @@ aside.kje-zatakne p:last-child { margin-bottom: 0; }
   </article>
   <article class="delo-kartica delo-zdijz">
     <h3><span class="delo-st" aria-hidden="true">4</span>Snemanje sej in zahteve po ZDIJZ</h3>
-    <p>Svet ČS je 30.&nbsp;1.&nbsp;2023 s sklepom <a href="https://anketa.savska.org/zapisnik/#sklepi/2023-01-30-5-2">5/2</a> sprejel, da se seje v mandatu zvočno snemajo, kadar so za to pogoji. Poslane so uradne zahteve po ZDIJZ (18., 24. in 25.&nbsp;11.&nbsp;2026) za sezname postopkov ZVEtL in zapisnike sej Mestnega sveta ter ČS Bežigrad. Do 27.&nbsp;11.&nbsp;2026 so prispele samo avtomatske povratnice. Predpisani rok je 20 delovnih dni (23.&nbsp;člen ZDIJZ); predvidoma do 16. oziroma 22.&nbsp;12.&nbsp;2026, točen izračun je v preverjanju. Podrobnosti so v razdelku <a href="#roki">Roki odgovorov</a>.</p>
+    <p>Svet ČS je 30.&nbsp;1.&nbsp;2023 s sklepom <a href="https://anketa.savska.org/zapisnik/#sklepi/2023-01-30-5-2">5/2</a> sprejel, da se seje v mandatu zvočno snemajo, kadar so za to pogoji. Poslane so uradne zahteve po ZDIJZ (18., 24. in 25.&nbsp;11.&nbsp;2026) za sezname postopkov ZVEtL in zapisnike sej Mestnega sveta ter ČS Bežigrad. Do 27.&nbsp;11.&nbsp;2026 so prispele samo avtomatske povratnice. Predpisani rok je 20 delovnih dni (23.&nbsp;člen ZDIJZ); predvidoma do 16. oziroma 22.&nbsp;12.&nbsp;2026, točen izračun je v preverjanju.</p>
   </article>
   <article class="delo-kartica delo-predlogi">
     <h3><span class="delo-st" aria-hidden="true">5</span>Konkretni predlogi za svet ČS</h3>
@@ -837,8 +956,10 @@ aside.kje-zatakne p:last-child { margin-bottom: 0; }
 <h3><span class="odi" aria-hidden="true"></span>Kdo od izvoljenih je podprl zavezo</h3>
 <p class="zaveze-uvod">To so odgovori kandidatnih list, ne osebni odgovori posameznih kandidatov ali svetnikov. Sestava sveta ČS 2026–2030 (17 mandatov) je <strong>neuradna</strong> (izvoz 18.&nbsp;11.&nbsp;2026 ob 8.00, Europe/Ljubljana), dokler Volilna komisija MOL ne objavi uradnega poročila. Vseh sedem list z mandatom je zaveze oddalo. Celoten pregled, tudi list brez mandata: <a href="https://anketa.savska.org/zaveze/">anketa.savska.org/zaveze/</a>, izvoljene liste: <a href="https://anketa.savska.org/zaveze/izvoljeni/#p-storitve">zaveze izvoljenih</a>.</p>
 <p class="zaveze-vpr"><a href="https://anketa.savska.org/zaveze/izvoljeni/#p-storitve">Pismo Pošti in bankam</a></p>
+<div class="zaveze-trak-wrap"><div class="zaveze-trak" role="img" aria-label="12 da, 3 delno, 2 ni odgovorila od 17 mandatov"><span class="zt-seg zt-da" style="flex:12 0 0" title="12 da"></span><span class="zt-seg zt-delno" style="flex:3 0 0" title="3 delno"></span><span class="zt-seg zt-ni" style="flex:2 0 0" title="2 brez"></span></div><p class="zaveze-trak-st">12 da · 3 delno · 2 brez od 17 mandatov</p></div>
 <p class="zaveze-vrstice"><span class="zl-da">da</span> — Pirati (1), Levica (5), Cilj – Bežigrad (1), Ljubljana smo vsi (1), Lista Zorana Jankovića (4) · <span class="zl-delno">delno</span> — SDS (3) · <span class="zl-ni">ni odgovorila</span> — Gibanje Svoboda (2)</p>
 <p class="zaveze-vpr"><a href="https://anketa.savska.org/zaveze/izvoljeni/#p-storitve">Umestitev storitev v naselje</a></p>
+<div class="zaveze-trak-wrap"><div class="zaveze-trak" role="img" aria-label="12 da, 3 delno, 2 ni odgovorila od 17 mandatov"><span class="zt-seg zt-da" style="flex:12 0 0" title="12 da"></span><span class="zt-seg zt-delno" style="flex:3 0 0" title="3 delno"></span><span class="zt-seg zt-ni" style="flex:2 0 0" title="2 brez"></span></div><p class="zaveze-trak-st">12 da · 3 delno · 2 brez od 17 mandatov</p></div>
 <p class="zaveze-vrstice"><span class="zl-da">da</span> — Pirati (1), Levica (5), Cilj – Bežigrad (1), Ljubljana smo vsi (1), Lista Zorana Jankovića (4) · <span class="zl-delno">delno</span> — SDS (3) · <span class="zl-ni">ni odgovorila</span> — Gibanje Svoboda (2)</p>
 </section>
 
@@ -875,14 +996,16 @@ aside.kje-zatakne p:last-child { margin-bottom: 0; }
 
 <section class="oddelek od-casovnica">
 <h3><span class="odi" aria-hidden="true"></span>Časovnica</h3>
+<p class="tl-legenda" aria-label="Legenda časovnice"><span><i class="tl-lg-ci" aria-hidden="true"></i> Civilna iniciativa / prebivalci</span><span><i class="tl-lg-cs" aria-hidden="true"></i> ČS Bežigrad</span><span><i class="tl-lg-org" aria-hidden="true"></i> MOL / drugi organi</span></p>
+
 <ol class="tema-tl">
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">24. 8. 2021</span><span class="tl-opis">Pobuda 46480 o usodi stavbe; odgovor MOL 1. 10. 2021. <details class="pobuda-izpis" id="pobuda-46480-tl"><summary>pobuda 46480</summary><div class="pobuda-telo"><p class="pobuda-meta">Kaj se bo zgodilo s stavbo · oddano 24. 8. 2021 · odgovor 1. 10. 2021</p><h4>Pobuda</h4><div class="pobuda-besedilo">Kaj se bo v prihodnje zgodilo s stavbo, v kateri je trenutno še pošta, kaj se planira zgraditi na tem mestu?</div><h4>Odgovor MOL</h4><div class="pobuda-besedilo">Pozdravcljeni, Dopustna so vzdrževalna dela in rekonstrukcije obstoječih objektov in nadomestne gradnje objektov v enakih gabaritih na mestu odstranjenih objektov. Namembnost območja je »območja centralnih dejavnosti brez stanovanj«. Takšni pogoji veljajo za zdajšnje in bodoče lastnike zemljišča in stavb. Oddelek za urejanje prostora Mestna uprava MOL</div><p class="pobuda-vir"><a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">Izvirnik na pobude.ljubljana.si</a> (portal ne omogoča neposredne povezave na posamezno pobudo; poiščite številko 46480).</p></div></details></span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">30. 1. 2023</span><span class="tl-opis">Na <a href="https://anketa.savska.org/zapisnik/#seje/2023-01-30">2. seji</a> predlog o prostorih za pošto, brez sklepa.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">9. 10. 2026</span><span class="tl-opis">Pobuda Pošti Slovenije za dostopnejše storitve in sestanek.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">19. 10. 2026</span><span class="tl-opis">Pošta je navedla, da bo preverila razširitev storitev pri partnerju.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">12.–16. 11. 2026</span><span class="tl-opis">Poslani tedanji rezultati ankete; Pošta je navedla, da anketa ni sama po sebi podlaga za novo poslovalnico.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">24. 11. 2026</span><span class="tl-opis">Pošta je navedla, da dodatna oziroma pogodbena pošta za 2026 in 2027 trenutno ni planirana.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">25.–27. 11. 2026</span><span class="tl-opis">Prošnja za pisne pogoje za pogodbeno pošto; odgovor v tem pregledu še ni.</span></li>
+<li class="tl-ci"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">24. 8. 2021 <span class="tl-akter">Iniciativa</span></span><span class="tl-opis">Pobuda 46480 o usodi stavbe; odgovor MOL 1. 10. 2021. <details class="pobuda-izpis" id="pobuda-46480-tl"><summary>pobuda 46480</summary><div class="pobuda-telo"><p class="pobuda-meta">Kaj se bo zgodilo s stavbo · oddano 24. 8. 2021 · odgovor 1. 10. 2021</p><h4>Pobuda</h4><div class="pobuda-besedilo">Kaj se bo v prihodnje zgodilo s stavbo, v kateri je trenutno še pošta, kaj se planira zgraditi na tem mestu?</div><h4>Odgovor MOL</h4><div class="pobuda-besedilo">Pozdravcljeni, Dopustna so vzdrževalna dela in rekonstrukcije obstoječih objektov in nadomestne gradnje objektov v enakih gabaritih na mestu odstranjenih objektov. Namembnost območja je »območja centralnih dejavnosti brez stanovanj«. Takšni pogoji veljajo za zdajšnje in bodoče lastnike zemljišča in stavb. Oddelek za urejanje prostora Mestna uprava MOL</div><p class="pobuda-vir"><a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">Izvirnik na pobude.ljubljana.si</a> (portal ne omogoča neposredne povezave na posamezno pobudo; poiščite številko 46480).</p></div></details></span></li>
+<li class="tl-cs"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">30. 1. 2023 <span class="tl-akter">ČS</span></span><span class="tl-opis">Na <a href="https://anketa.savska.org/zapisnik/#seje/2023-01-30">2. seji</a> predlog o prostorih za pošto, brez sklepa.</span></li>
+<li class="tl-ci"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">9. 10. 2026 <span class="tl-akter">Iniciativa</span></span><span class="tl-opis">Pobuda Pošti Slovenije za dostopnejše storitve in sestanek.</span></li>
+<li class="tl-org"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">19. 10. 2026 <span class="tl-akter">Pošta</span></span><span class="tl-opis">Pošta je navedla, da bo preverila razširitev storitev pri partnerju.</span></li>
+<li class="tl-ci"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">12.–16. 11. 2026 <span class="tl-akter">Iniciativa</span></span><span class="tl-opis">Poslani tedanji rezultati ankete; Pošta je navedla, da anketa ni sama po sebi podlaga za novo poslovalnico.</span></li>
+<li class="tl-org"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">24. 11. 2026 <span class="tl-akter">Pošta</span></span><span class="tl-opis">Pošta je navedla, da dodatna oziroma pogodbena pošta za 2026 in 2027 trenutno ni planirana.</span></li>
+<li class="tl-ci"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">25.–27. 11. 2026 <span class="tl-akter">Iniciativa</span></span><span class="tl-opis">Prošnja za pisne pogoje za pogodbeno pošto; odgovor v tem pregledu še ni.</span></li>
 </ol>
 </section>
 
@@ -914,8 +1037,10 @@ aside.kje-zatakne p:last-child { margin-bottom: 0; }
 <h3><span class="odi" aria-hidden="true"></span>Kdo od izvoljenih je podprl zavezo</h3>
 <p class="zaveze-uvod">To so odgovori kandidatnih list, ne osebni odgovori posameznih kandidatov ali svetnikov. Sestava sveta ČS 2026–2030 (17 mandatov) je <strong>neuradna</strong> (izvoz 18.&nbsp;11.&nbsp;2026 ob 8.00, Europe/Ljubljana), dokler Volilna komisija MOL ne objavi uradnega poročila. Vseh sedem list z mandatom je zaveze oddalo. Celoten pregled, tudi list brez mandata: <a href="https://anketa.savska.org/zaveze/">anketa.savska.org/zaveze/</a>, izvoljene liste: <a href="https://anketa.savska.org/zaveze/izvoljeni/#p-parkiranje">zaveze izvoljenih</a>.</p>
 <p class="zaveze-vpr"><a href="https://anketa.savska.org/zaveze/izvoljeni/#p-parkiranje">Lastništvo parkirišč</a></p>
+<div class="zaveze-trak-wrap"><div class="zaveze-trak" role="img" aria-label="8 da, 7 delno, 2 ni odgovorila od 17 mandatov"><span class="zt-seg zt-da" style="flex:8 0 0" title="8 da"></span><span class="zt-seg zt-delno" style="flex:7 0 0" title="7 delno"></span><span class="zt-seg zt-ni" style="flex:2 0 0" title="2 brez"></span></div><p class="zaveze-trak-st">8 da · 7 delno · 2 brez od 17 mandatov</p></div>
 <p class="zaveze-vrstice"><span class="zl-da">da</span> — Pirati (1), Levica (5), Cilj – Bežigrad (1), Ljubljana smo vsi (1) · <span class="zl-delno">delno</span> — SDS (3), Lista Zorana Jankovića (4) · <span class="zl-ni">ni odgovorila</span> — Gibanje Svoboda (2)</p>
 <p class="zaveze-vpr"><a href="https://anketa.savska.org/zaveze/izvoljeni/#p-parkiranje">Ureditev parkiranja za stanovalce</a></p>
+<div class="zaveze-trak-wrap"><div class="zaveze-trak" role="img" aria-label="12 da, 3 delno, 2 ni odgovorila od 17 mandatov"><span class="zt-seg zt-da" style="flex:12 0 0" title="12 da"></span><span class="zt-seg zt-delno" style="flex:3 0 0" title="3 delno"></span><span class="zt-seg zt-ni" style="flex:2 0 0" title="2 brez"></span></div><p class="zaveze-trak-st">12 da · 3 delno · 2 brez od 17 mandatov</p></div>
 <p class="zaveze-vrstice"><span class="zl-da">da</span> — Pirati (1), Levica (5), Cilj – Bežigrad (1), Ljubljana smo vsi (1), Lista Zorana Jankovića (4) · <span class="zl-delno">delno</span> — SDS (3) · <span class="zl-ni">ni odgovorila</span> — Gibanje Svoboda (2)</p>
 </section>
 
@@ -946,11 +1071,13 @@ aside.kje-zatakne p:last-child { margin-bottom: 0; }
 
 <section class="oddelek od-casovnica">
 <h3><span class="odi" aria-hidden="true"></span>Časovnica</h3>
+<p class="tl-legenda" aria-label="Legenda časovnice"><span><i class="tl-lg-ci" aria-hidden="true"></i> Civilna iniciativa / prebivalci</span><span><i class="tl-lg-cs" aria-hidden="true"></i> ČS Bežigrad</span><span><i class="tl-lg-org" aria-hidden="true"></i> MOL / drugi organi</span></p>
+
 <ol class="tema-tl">
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">2023</span><span class="tl-opis">Razprave na <a href="https://anketa.savska.org/zapisnik/#seje/2023-01-30">2.</a>, <a href="https://anketa.savska.org/zapisnik/#seje/2023-02-28">3.</a> in <a href="https://anketa.savska.org/zapisnik/#seje/2023-06-06">5. seji ČS</a>.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">11. 2. 2025</span><span class="tl-opis">Sklep <a href="https://anketa.savska.org/zapisnik/#sklepi/2025-02-11-2-15">2/15</a>: podzemna garaža v Soči J tudi za prebivalce.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">9. 6. 2026</span><span class="tl-opis">Sklep <a href="https://anketa.savska.org/zapisnik/#sklepi/2026-06-09-3-22">3/22</a>: dodatna kletna etaža.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">24. 11. 2026</span><span class="tl-opis">Presek ankete (samoizbran spletni vzorec).</span></li>
+<li class="tl-cs"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">2023 <span class="tl-akter">ČS</span></span><span class="tl-opis">Razprave na <a href="https://anketa.savska.org/zapisnik/#seje/2023-01-30">2.</a>, <a href="https://anketa.savska.org/zapisnik/#seje/2023-02-28">3.</a> in <a href="https://anketa.savska.org/zapisnik/#seje/2023-06-06">5. seji ČS</a>.</span></li>
+<li class="tl-cs"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">11. 2. 2025 <span class="tl-akter">ČS</span></span><span class="tl-opis">Sklep <a href="https://anketa.savska.org/zapisnik/#sklepi/2025-02-11-2-15">2/15</a>: podzemna garaža v Soči J tudi za prebivalce.</span></li>
+<li class="tl-cs"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">9. 6. 2026 <span class="tl-akter">ČS</span></span><span class="tl-opis">Sklep <a href="https://anketa.savska.org/zapisnik/#sklepi/2026-06-09-3-22">3/22</a>: dodatna kletna etaža.</span></li>
+<li class="tl-ci"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">24. 11. 2026 <span class="tl-akter">Iniciativa</span></span><span class="tl-opis">Presek ankete (samoizbran spletni vzorec).</span></li>
 </ol>
 </section>
 
@@ -982,10 +1109,13 @@ aside.kje-zatakne p:last-child { margin-bottom: 0; }
 <h3><span class="odi" aria-hidden="true"></span>Kdo od izvoljenih je podprl zavezo</h3>
 <p class="zaveze-uvod">To so odgovori kandidatnih list, ne osebni odgovori posameznih kandidatov ali svetnikov. Sestava sveta ČS 2026–2030 (17 mandatov) je <strong>neuradna</strong> (izvoz 18.&nbsp;11.&nbsp;2026 ob 8.00, Europe/Ljubljana), dokler Volilna komisija MOL ne objavi uradnega poročila. Vseh sedem list z mandatom je zaveze oddalo. Celoten pregled, tudi list brez mandata: <a href="https://anketa.savska.org/zaveze/">anketa.savska.org/zaveze/</a>, izvoljene liste: <a href="https://anketa.savska.org/zaveze/izvoljeni/#p-promet">zaveze izvoljenih</a>.</p>
 <p class="zaveze-vpr"><a href="https://anketa.savska.org/zaveze/izvoljeni/#p-promet">Strokovna prometna presoja</a></p>
+<div class="zaveze-trak-wrap"><div class="zaveze-trak" role="img" aria-label="12 da, 5 delno od 17 mandatov"><span class="zt-seg zt-da" style="flex:12 0 0" title="12 da"></span><span class="zt-seg zt-delno" style="flex:5 0 0" title="5 delno"></span></div><p class="zaveze-trak-st">12 da · 5 delno od 17 mandatov</p></div>
 <p class="zaveze-vrstice"><span class="zl-da">da</span> — Pirati (1), Levica (5), Cilj – Bežigrad (1), Ljubljana smo vsi (1), Lista Zorana Jankovića (4) · <span class="zl-delno">delno</span> — Gibanje Svoboda (2), SDS (3)</p>
 <p class="zaveze-vpr"><a href="https://anketa.savska.org/zaveze/izvoljeni/#p-promet">Varne poti ob šoli in vrtcu</a></p>
+<div class="zaveze-trak-wrap"><div class="zaveze-trak" role="img" aria-label="14 da, 3 delno od 17 mandatov"><span class="zt-seg zt-da" style="flex:14 0 0" title="14 da"></span><span class="zt-seg zt-delno" style="flex:3 0 0" title="3 delno"></span></div><p class="zaveze-trak-st">14 da · 3 delno od 17 mandatov</p></div>
 <p class="zaveze-vrstice"><span class="zl-da">da</span> — Gibanje Svoboda (2), Pirati (1), Levica (5), Cilj – Bežigrad (1), Ljubljana smo vsi (1), Lista Zorana Jankovića (4) · <span class="zl-delno">delno</span> — SDS (3)</p>
 <p class="zaveze-vpr"><a href="https://anketa.savska.org/zaveze/izvoljeni/#p-promet">Preverjanje motenj s prebivalci</a></p>
+<div class="zaveze-trak-wrap"><div class="zaveze-trak" role="img" aria-label="14 da, 3 delno od 17 mandatov"><span class="zt-seg zt-da" style="flex:14 0 0" title="14 da"></span><span class="zt-seg zt-delno" style="flex:3 0 0" title="3 delno"></span></div><p class="zaveze-trak-st">14 da · 3 delno od 17 mandatov</p></div>
 <p class="zaveze-vrstice"><span class="zl-da">da</span> — Gibanje Svoboda (2), Pirati (1), Levica (5), Cilj – Bežigrad (1), Ljubljana smo vsi (1), Lista Zorana Jankovića (4) · <span class="zl-delno">delno</span> — SDS (3)</p>
 </section>
 
@@ -993,6 +1123,11 @@ aside.kje-zatakne p:last-child { margin-bottom: 0; }
 <h3><span class="odi" aria-hidden="true"></span>Kaj smo naredili</h3>
 
 <p>Pobudnik je MOL in ČS v letih 2025–2026 posredoval pripombe prebivalcev in 17. 5. 2026 zahtevo za pregled ureditve (Rondo Žale / Linhartova). MOL je 5. 6. 2026, po 19 dneh, navedel, da veljavna ureditev ostaja v veljavi in da trenutni podatki kažejo ustrezno pretočnost. Pisnega odgovora na prošnjo za meritve ni bilo.</p>
+<p class="cakal-vrstica">
+<span class="cakal-znacka">Sklep 7/6: 1.144 dni brez potrjenega odgovora (do 27.&nbsp;11.&nbsp;2026)</span>
+<span class="cakal-znacka">Meritve pretočnosti: 175 dni brez vsebinskega odgovora (do 27.&nbsp;11.&nbsp;2026)</span>
+</p>
+
 <p>8.&nbsp;11.&nbsp;2025 je bila ČS Bežigrad posredovana <a href="https://docs.google.com/document/d/1MnRXcF1-Y7GOTsQWfgJ4aoPct0skwvo3-dQ0Gk7DsNE/edit?usp=sharing">analiza pripomb prebivalcev o ureditvi Linhartove ceste</a>. Na <a href="https://anketa.savska.org/zapisnik/#seje/2026-02-03">20. redni seji sveta ČS (3.&nbsp;2.&nbsp;2026)</a> so bili člani s pripombami seznanjeni, v zvezi z njimi pa ni bil sprejet noben sklep. V dopisu št. 092-502/2026-4 z dne 24.&nbsp;4.&nbsp;2026 je ČS Bežigrad navedla, da bo <a href="https://docs.google.com/document/d/1QjZ7Unjjxh2Xhjeq6reSSQQoGEJcYNf5-ICSCHAlMmY/edit?usp=sharing">dokument z dne 10.&nbsp;4.&nbsp;2026</a> posredovala članicam in članom sveta ČS v odziv oziroma mnenje in da bo prejete odgovore posredovala pobudniku; odgovorov do 30.&nbsp;11.&nbsp;2026 še ni.</p>
 <figure class="nacrt-os">
 <img src="./varna-pot-os-savsko-naselje.png" alt="Načrt varnejše poti v šolo — OŠ Savsko naselje: šolski okoliš, varna pot, nevarna mesta, semaforji in prehodi za pešce." width="527" height="700">
@@ -1054,14 +1189,16 @@ Trg mladinskih delovnih brigad 7, 1000 Ljubljana</div><p class="pobuda-vir"><a h
 
 <section class="oddelek od-casovnica">
 <h3><span class="odi" aria-hidden="true"></span>Časovnica</h3>
+<p class="tl-legenda" aria-label="Legenda časovnice"><span><i class="tl-lg-ci" aria-hidden="true"></i> Civilna iniciativa / prebivalci</span><span><i class="tl-lg-cs" aria-hidden="true"></i> ČS Bežigrad</span><span><i class="tl-lg-org" aria-hidden="true"></i> MOL / drugi organi</span></p>
+
 <ol class="tema-tl">
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">junij 2023</span><span class="tl-opis">Od junija 2023 v ožjem območju Linhartove 39 pobud.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">10. 10. 2023</span><span class="tl-opis">Sklep <a href="https://anketa.savska.org/zapisnik/#sklepi/2023-10-10-7-6">7/6</a>: pripombe k širši prometni ureditvi in zahteva po predstavitvi na svetu ČS.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">12. 3. 2024</span><span class="tl-opis">Sklep <a href="https://anketa.savska.org/zapisnik/#sklepi/2024-03-12-3-9">3/9</a>: količki pri vrtcu.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">21. 1. 2025</span><span class="tl-opis">Sklep <a href="https://anketa.savska.org/zapisnik/#sled/5-14">5/14</a>: prehodi, pasovi, proučitev enosmernega prometa.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">november 2025</span><span class="tl-opis">Pripombe prebivalcev; svet ČS jih je na <a href="https://anketa.savska.org/zapisnik/#seje/2026-02-03">20. seji 3. 2. 2026</a> vzel na znanje, brez sklepa.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">17. 5. 2026</span><span class="tl-opis">Zahteva za pregled ureditve (Rondo Žale / Linhartova).</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">5. 6. 2026</span><span class="tl-opis">MOL je v odgovoru navedel, da veljavna ureditev ostaja; pisnega odgovora na prošnjo za meritve ni bilo.</span></li>
+<li class="tl-ci"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">junij 2023 <span class="tl-akter">Prebivalci</span></span><span class="tl-opis">Od junija 2023 v ožjem območju Linhartove 39 pobud.</span></li>
+<li class="tl-cs"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">10. 10. 2023 <span class="tl-akter">ČS</span></span><span class="tl-opis">Sklep <a href="https://anketa.savska.org/zapisnik/#sklepi/2023-10-10-7-6">7/6</a>: pripombe k širši prometni ureditvi in zahteva po predstavitvi na svetu ČS.</span></li>
+<li class="tl-cs"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">12. 3. 2024 <span class="tl-akter">ČS</span></span><span class="tl-opis">Sklep <a href="https://anketa.savska.org/zapisnik/#sklepi/2024-03-12-3-9">3/9</a>: količki pri vrtcu.</span></li>
+<li class="tl-cs"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">21. 1. 2025 <span class="tl-akter">ČS</span></span><span class="tl-opis">Sklep <a href="https://anketa.savska.org/zapisnik/#sled/5-14">5/14</a>: prehodi, pasovi, proučitev enosmernega prometa.</span></li>
+<li class="tl-ci"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">november 2025 <span class="tl-akter">Prebivalci</span></span><span class="tl-opis">Pripombe prebivalcev; svet ČS jih je na <a href="https://anketa.savska.org/zapisnik/#seje/2026-02-03">20. seji 3. 2. 2026</a> vzel na znanje, brez sklepa.</span></li>
+<li class="tl-ci"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">17. 5. 2026 <span class="tl-akter">Iniciativa</span></span><span class="tl-opis">Zahteva za pregled ureditve (Rondo Žale / Linhartova).</span></li>
+<li class="tl-org"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">5. 6. 2026 <span class="tl-akter">MOL</span></span><span class="tl-opis">MOL je v odgovoru navedel, da veljavna ureditev ostaja; pisnega odgovora na prošnjo za meritve ni bilo.</span></li>
 </ol>
 </section>
 
@@ -1087,8 +1224,10 @@ Trg mladinskih delovnih brigad 7, 1000 Ljubljana</div><p class="pobuda-vir"><a h
 <h3><span class="odi" aria-hidden="true"></span>Kdo od izvoljenih je podprl zavezo</h3>
 <p class="zaveze-uvod">To so odgovori kandidatnih list, ne osebni odgovori posameznih kandidatov ali svetnikov. Sestava sveta ČS 2026–2030 (17 mandatov) je <strong>neuradna</strong> (izvoz 18.&nbsp;11.&nbsp;2026 ob 8.00, Europe/Ljubljana), dokler Volilna komisija MOL ne objavi uradnega poročila. Vseh sedem list z mandatom je zaveze oddalo. Celoten pregled, tudi list brez mandata: <a href="https://anketa.savska.org/zaveze/">anketa.savska.org/zaveze/</a>, izvoljene liste: <a href="https://anketa.savska.org/zaveze/izvoljeni/#p-varnost">zaveze izvoljenih</a>.</p>
 <p class="zaveze-vpr"><a href="https://anketa.savska.org/zaveze/izvoljeni/#p-varnost">Srečanja s policijo in redarstvom</a></p>
+<div class="zaveze-trak-wrap"><div class="zaveze-trak" role="img" aria-label="14 da, 3 delno od 17 mandatov"><span class="zt-seg zt-da" style="flex:14 0 0" title="14 da"></span><span class="zt-seg zt-delno" style="flex:3 0 0" title="3 delno"></span></div><p class="zaveze-trak-st">14 da · 3 delno od 17 mandatov</p></div>
 <p class="zaveze-vrstice"><span class="zl-da">da</span> — Gibanje Svoboda (2), Pirati (1), Levica (5), Cilj – Bežigrad (1), Ljubljana smo vsi (1), Lista Zorana Jankovića (4) · <span class="zl-delno">delno</span> — SDS (3)</p>
 <p class="zaveze-vpr"><a href="https://anketa.savska.org/zaveze/izvoljeni/#p-varnost">Odstranjevanje igel</a></p>
+<div class="zaveze-trak-wrap"><div class="zaveze-trak" role="img" aria-label="14 da, 3 delno od 17 mandatov"><span class="zt-seg zt-da" style="flex:14 0 0" title="14 da"></span><span class="zt-seg zt-delno" style="flex:3 0 0" title="3 delno"></span></div><p class="zaveze-trak-st">14 da · 3 delno od 17 mandatov</p></div>
 <p class="zaveze-vrstice"><span class="zl-da">da</span> — Gibanje Svoboda (2), Pirati (1), Levica (5), Cilj – Bežigrad (1), Ljubljana smo vsi (1), Lista Zorana Jankovića (4) · <span class="zl-delno">delno</span> — SDS (3)</p>
 </section>
 
@@ -1118,10 +1257,12 @@ Trg mladinskih delovnih brigad 7, 1000 Ljubljana</div><p class="pobuda-vir"><a h
 
 <section class="oddelek od-casovnica">
 <h3><span class="odi" aria-hidden="true"></span>Časovnica</h3>
+<p class="tl-legenda" aria-label="Legenda časovnice"><span><i class="tl-lg-ci" aria-hidden="true"></i> Civilna iniciativa / prebivalci</span><span><i class="tl-lg-cs" aria-hidden="true"></i> ČS Bežigrad</span><span><i class="tl-lg-org" aria-hidden="true"></i> MOL / drugi organi</span></p>
+
 <ol class="tema-tl">
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">2023</span><span class="tl-opis">Varnostne prioritete za policijo z omembo Savskega naselja (sklep <a href="https://anketa.savska.org/zapisnik/#sklepi/2023-11-28-1-3-izr">1/3-izr.</a>).</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">2024</span><span class="tl-opis">Ponovitev prioritet (sklep <a href="https://anketa.savska.org/zapisnik/#sklepi/2024-12-03-1-8-izr">1/8-izr.</a>).</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">2. 12. 2025</span><span class="tl-opis">Ponovitev prioritet (sklep <a href="https://anketa.savska.org/zapisnik/#sklepi/2025-12-02-3-10-izr">3/10-izr.</a>). Odgovora policije v zapisnikih ni.</span></li>
+<li class="tl-cs"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">2023 <span class="tl-akter">ČS</span></span><span class="tl-opis">Varnostne prioritete za policijo z omembo Savskega naselja (sklep <a href="https://anketa.savska.org/zapisnik/#sklepi/2023-11-28-1-3-izr">1/3-izr.</a>).</span></li>
+<li class="tl-cs"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">2024 <span class="tl-akter">ČS</span></span><span class="tl-opis">Ponovitev prioritet (sklep <a href="https://anketa.savska.org/zapisnik/#sklepi/2024-12-03-1-8-izr">1/8-izr.</a>).</span></li>
+<li class="tl-cs"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">2. 12. 2025 <span class="tl-akter">ČS</span></span><span class="tl-opis">Ponovitev prioritet (sklep <a href="https://anketa.savska.org/zapisnik/#sklepi/2025-12-02-3-10-izr">3/10-izr.</a>). Odgovora policije v zapisnikih ni.</span></li>
 </ol>
 </section>
 
@@ -1147,8 +1288,10 @@ Trg mladinskih delovnih brigad 7, 1000 Ljubljana</div><p class="pobuda-vir"><a h
 <h3><span class="odi" aria-hidden="true"></span>Kdo od izvoljenih je podprl zavezo</h3>
 <p class="zaveze-uvod">To so odgovori kandidatnih list, ne osebni odgovori posameznih kandidatov ali svetnikov. Sestava sveta ČS 2026–2030 (17 mandatov) je <strong>neuradna</strong> (izvoz 18.&nbsp;11.&nbsp;2026 ob 8.00, Europe/Ljubljana), dokler Volilna komisija MOL ne objavi uradnega poročila. Vseh sedem list z mandatom je zaveze oddalo. Celoten pregled, tudi list brez mandata: <a href="https://anketa.savska.org/zaveze/">anketa.savska.org/zaveze/</a>, izvoljene liste: <a href="https://anketa.savska.org/zaveze/izvoljeni/#p-klopi">zaveze izvoljenih</a>.</p>
 <p class="zaveze-vpr"><a href="https://anketa.savska.org/zaveze/izvoljeni/#p-klopi">Predlogi mest za klopi</a></p>
+<div class="zaveze-trak-wrap"><div class="zaveze-trak" role="img" aria-label="14 da, 3 delno od 17 mandatov"><span class="zt-seg zt-da" style="flex:14 0 0" title="14 da"></span><span class="zt-seg zt-delno" style="flex:3 0 0" title="3 delno"></span></div><p class="zaveze-trak-st">14 da · 3 delno od 17 mandatov</p></div>
 <p class="zaveze-vrstice"><span class="zl-da">da</span> — Gibanje Svoboda (2), Pirati (1), Levica (5), Cilj – Bežigrad (1), Ljubljana smo vsi (1), Lista Zorana Jankovića (4) · <span class="zl-delno">delno</span> — SDS (3)</p>
 <p class="zaveze-vpr"><a href="https://anketa.savska.org/zaveze/izvoljeni/#p-klopi">Pomoč lastnikom pri klopeh</a></p>
+<div class="zaveze-trak-wrap"><div class="zaveze-trak" role="img" aria-label="14 da, 3 delno od 17 mandatov"><span class="zt-seg zt-da" style="flex:14 0 0" title="14 da"></span><span class="zt-seg zt-delno" style="flex:3 0 0" title="3 delno"></span></div><p class="zaveze-trak-st">14 da · 3 delno od 17 mandatov</p></div>
 <p class="zaveze-vrstice"><span class="zl-da">da</span> — Gibanje Svoboda (2), Pirati (1), Levica (5), Cilj – Bežigrad (1), Ljubljana smo vsi (1), Lista Zorana Jankovića (4) · <span class="zl-delno">delno</span> — SDS (3)</p>
 </section>
 
@@ -1198,8 +1341,10 @@ Trg mladinskih delovnih brigad 7, 1000 Ljubljana</div><p class="pobuda-vir"><a h
 <h3><span class="odi" aria-hidden="true"></span>Kdo od izvoljenih je podprl zavezo</h3>
 <p class="zaveze-uvod">To so odgovori kandidatnih list, ne osebni odgovori posameznih kandidatov ali svetnikov. Sestava sveta ČS 2026–2030 (17 mandatov) je <strong>neuradna</strong> (izvoz 18.&nbsp;11.&nbsp;2026 ob 8.00, Europe/Ljubljana), dokler Volilna komisija MOL ne objavi uradnega poročila. Vseh sedem list z mandatom je zaveze oddalo. Celoten pregled, tudi list brez mandata: <a href="https://anketa.savska.org/zaveze/">anketa.savska.org/zaveze/</a>, izvoljene liste: <a href="https://anketa.savska.org/zaveze/izvoljeni/#p-cistoca">zaveze izvoljenih</a>.</p>
 <p class="zaveze-vpr"><a href="https://anketa.savska.org/zaveze/izvoljeni/#p-cistoca">Čistilne akcije</a></p>
+<div class="zaveze-trak-wrap"><div class="zaveze-trak" role="img" aria-label="7 da, 8 delno, 2 ni odgovorila od 17 mandatov"><span class="zt-seg zt-da" style="flex:7 0 0" title="7 da"></span><span class="zt-seg zt-delno" style="flex:8 0 0" title="8 delno"></span><span class="zt-seg zt-ni" style="flex:2 0 0" title="2 brez"></span></div><p class="zaveze-trak-st">7 da · 8 delno · 2 brez od 17 mandatov</p></div>
 <p class="zaveze-vrstice"><span class="zl-da">da</span> — Pirati (1), Cilj – Bežigrad (1), Ljubljana smo vsi (1), Lista Zorana Jankovića (4) · <span class="zl-delno">delno</span> — Levica (5), SDS (3) · <span class="zl-ni">ni odgovorila</span> — Gibanje Svoboda (2)</p>
 <p class="zaveze-vpr"><a href="https://anketa.savska.org/zaveze/izvoljeni/#p-cistoca">Koši za pasje iztrebke</a></p>
+<div class="zaveze-trak-wrap"><div class="zaveze-trak" role="img" aria-label="8 da, 7 delno, 2 ni odgovorila od 17 mandatov"><span class="zt-seg zt-da" style="flex:8 0 0" title="8 da"></span><span class="zt-seg zt-delno" style="flex:7 0 0" title="7 delno"></span><span class="zt-seg zt-ni" style="flex:2 0 0" title="2 brez"></span></div><p class="zaveze-trak-st">8 da · 7 delno · 2 brez od 17 mandatov</p></div>
 <p class="zaveze-vrstice"><span class="zl-da">da</span> — Pirati (1), Levica (5), Cilj – Bežigrad (1), Ljubljana smo vsi (1) · <span class="zl-delno">delno</span> — SDS (3), Lista Zorana Jankovića (4) · <span class="zl-ni">ni odgovorila</span> — Gibanje Svoboda (2)</p>
 </section>
 
@@ -1237,10 +1382,12 @@ Trg mladinskih delovnih brigad 7, 1000 Ljubljana</div><p class="pobuda-vir"><a h
 
 <section class="oddelek od-casovnica">
 <h3><span class="odi" aria-hidden="true"></span>Časovnica</h3>
+<p class="tl-legenda" aria-label="Legenda časovnice"><span><i class="tl-lg-ci" aria-hidden="true"></i> Civilna iniciativa / prebivalci</span><span><i class="tl-lg-cs" aria-hidden="true"></i> ČS Bežigrad</span><span><i class="tl-lg-org" aria-hidden="true"></i> MOL / drugi organi</span></p>
+
 <ol class="tema-tl">
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">6. 2. 2024</span><span class="tl-opis">Sklep <a href="https://anketa.savska.org/zapisnik/#sklepi/2024-02-06-9-8">9/8</a>: podpora čistilni akciji.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">18. 11. 2026</span><span class="tl-opis">Upravnikom poslana prošnja za mrežo hišnikov ob ekoloških otokih.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">26. 11. 2026</span><span class="tl-opis">Čistilna akcija (pripravljena za 29. 11. 2026, program Zunaj!) odpovedana zaradi vremena.</span></li>
+<li class="tl-cs"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">6. 2. 2024 <span class="tl-akter">ČS</span></span><span class="tl-opis">Sklep <a href="https://anketa.savska.org/zapisnik/#sklepi/2024-02-06-9-8">9/8</a>: podpora čistilni akciji.</span></li>
+<li class="tl-ci"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">18. 11. 2026 <span class="tl-akter">Iniciativa</span></span><span class="tl-opis">Upravnikom poslana prošnja za mrežo hišnikov ob ekoloških otokih.</span></li>
+<li class="tl-ci"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">26. 11. 2026 <span class="tl-akter">Iniciativa</span></span><span class="tl-opis">Čistilna akcija (pripravljena za 29. 11. 2026, program Zunaj!) odpovedana zaradi vremena.</span></li>
 </ol>
 </section>
 
@@ -1266,8 +1413,10 @@ Trg mladinskih delovnih brigad 7, 1000 Ljubljana</div><p class="pobuda-vir"><a h
 <h3><span class="odi" aria-hidden="true"></span>Kdo od izvoljenih je podprl zavezo</h3>
 <p class="zaveze-uvod">To so odgovori kandidatnih list, ne osebni odgovori posameznih kandidatov ali svetnikov. Sestava sveta ČS 2026–2030 (17 mandatov) je <strong>neuradna</strong> (izvoz 18.&nbsp;11.&nbsp;2026 ob 8.00, Europe/Ljubljana), dokler Volilna komisija MOL ne objavi uradnega poročila. Vseh sedem list z mandatom je zaveze oddalo. Celoten pregled, tudi list brez mandata: <a href="https://anketa.savska.org/zaveze/">anketa.savska.org/zaveze/</a>, izvoljene liste: <a href="https://anketa.savska.org/zaveze/izvoljeni/#p-zelenje">zaveze izvoljenih</a>.</p>
 <p class="zaveze-vpr"><a href="https://anketa.savska.org/zaveze/izvoljeni/#p-zelenje">Pregled dreves in zasaditve</a></p>
+<div class="zaveze-trak-wrap"><div class="zaveze-trak" role="img" aria-label="14 da, 3 delno od 17 mandatov"><span class="zt-seg zt-da" style="flex:14 0 0" title="14 da"></span><span class="zt-seg zt-delno" style="flex:3 0 0" title="3 delno"></span></div><p class="zaveze-trak-st">14 da · 3 delno od 17 mandatov</p></div>
 <p class="zaveze-vrstice"><span class="zl-da">da</span> — Gibanje Svoboda (2), Pirati (1), Levica (5), Cilj – Bežigrad (1), Ljubljana smo vsi (1), Lista Zorana Jankovića (4) · <span class="zl-delno">delno</span> — SDS (3)</p>
 <p class="zaveze-vpr"><a href="https://anketa.savska.org/zaveze/izvoljeni/#p-zelenje">Izbira mest z prebivalci</a></p>
+<div class="zaveze-trak-wrap"><div class="zaveze-trak" role="img" aria-label="14 da, 3 delno od 17 mandatov"><span class="zt-seg zt-da" style="flex:14 0 0" title="14 da"></span><span class="zt-seg zt-delno" style="flex:3 0 0" title="3 delno"></span></div><p class="zaveze-trak-st">14 da · 3 delno od 17 mandatov</p></div>
 <p class="zaveze-vrstice"><span class="zl-da">da</span> — Gibanje Svoboda (2), Pirati (1), Levica (5), Cilj – Bežigrad (1), Ljubljana smo vsi (1), Lista Zorana Jankovića (4) · <span class="zl-delno">delno</span> — SDS (3)</p>
 </section>
 
@@ -1297,10 +1446,12 @@ Trg mladinskih delovnih brigad 7, 1000 Ljubljana</div><p class="pobuda-vir"><a h
 
 <section class="oddelek od-casovnica">
 <h3><span class="odi" aria-hidden="true"></span>Časovnica</h3>
+<p class="tl-legenda" aria-label="Legenda časovnice"><span><i class="tl-lg-ci" aria-hidden="true"></i> Civilna iniciativa / prebivalci</span><span><i class="tl-lg-cs" aria-hidden="true"></i> ČS Bežigrad</span><span><i class="tl-lg-org" aria-hidden="true"></i> MOL / drugi organi</span></p>
+
 <ol class="tema-tl">
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">2022</span><span class="tl-opis">Sadike ČS so bile izvedene.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">7. 11. 2023</span><span class="tl-opis">Sklep <a href="https://anketa.savska.org/zapisnik/#sklepi/2023-11-07-2-7">2/7</a>: podpora pobudi za Matjažev park; sadike ČS 2023 izvedene; na <a href="https://anketa.savska.org/zapisnik/#seje/2023-06-06">5. seji 2023</a> opozorilo na drevesa ob Linhartovi.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">24. 11. 2026</span><span class="tl-opis">Predlagana tudi tema Kolinske.</span></li>
+<li class="tl-cs"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">2022 <span class="tl-akter">ČS</span></span><span class="tl-opis">Sadike ČS so bile izvedene.</span></li>
+<li class="tl-cs"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">7. 11. 2023 <span class="tl-akter">ČS</span></span><span class="tl-opis">Sklep <a href="https://anketa.savska.org/zapisnik/#sklepi/2023-11-07-2-7">2/7</a>: podpora pobudi za Matjažev park; sadike ČS 2023 izvedene; na <a href="https://anketa.savska.org/zapisnik/#seje/2023-06-06">5. seji 2023</a> opozorilo na drevesa ob Linhartovi.</span></li>
+<li class="tl-ci"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">24. 11. 2026 <span class="tl-akter">Iniciativa</span></span><span class="tl-opis">Predlagana tudi tema Kolinske.</span></li>
 </ol>
 </section>
 
@@ -1326,6 +1477,7 @@ Trg mladinskih delovnih brigad 7, 1000 Ljubljana</div><p class="pobuda-vir"><a h
 <h3><span class="odi" aria-hidden="true"></span>Kdo od izvoljenih je podprl zavezo</h3>
 <p class="zaveze-uvod">To so odgovori kandidatnih list, ne osebni odgovori posameznih kandidatov ali svetnikov. Sestava sveta ČS 2026–2030 (17 mandatov) je <strong>neuradna</strong> (izvoz 18.&nbsp;11.&nbsp;2026 ob 8.00, Europe/Ljubljana), dokler Volilna komisija MOL ne objavi uradnega poročila. Vseh sedem list z mandatom je zaveze oddalo. Celoten pregled, tudi list brez mandata: <a href="https://anketa.savska.org/zaveze/">anketa.savska.org/zaveze/</a>, izvoljene liste: <a href="https://anketa.savska.org/zaveze/izvoljeni/#p-zrak">zaveze izvoljenih</a>.</p>
 <p class="zaveze-vpr"><a href="https://anketa.savska.org/zaveze/izvoljeni/#p-zrak">Meritve zraka in hrupa</a></p>
+<div class="zaveze-trak-wrap"><div class="zaveze-trak" role="img" aria-label="12 da, 3 delno, 2 ni odgovorila od 17 mandatov"><span class="zt-seg zt-da" style="flex:12 0 0" title="12 da"></span><span class="zt-seg zt-delno" style="flex:3 0 0" title="3 delno"></span><span class="zt-seg zt-ni" style="flex:2 0 0" title="2 brez"></span></div><p class="zaveze-trak-st">12 da · 3 delno · 2 brez od 17 mandatov</p></div>
 <p class="zaveze-vrstice"><span class="zl-da">da</span> — Pirati (1), Levica (5), Cilj – Bežigrad (1), Ljubljana smo vsi (1), Lista Zorana Jankovića (4) · <span class="zl-delno">delno</span> — SDS (3) · <span class="zl-ni">ni odgovorila</span> — Gibanje Svoboda (2)</p>
 </section>
 
@@ -1368,8 +1520,10 @@ Trg mladinskih delovnih brigad 7, 1000 Ljubljana</div><p class="pobuda-vir"><a h
 <h3><span class="odi" aria-hidden="true"></span>Kdo od izvoljenih je podprl zavezo</h3>
 <p class="zaveze-uvod">To so odgovori kandidatnih list, ne osebni odgovori posameznih kandidatov ali svetnikov. Sestava sveta ČS 2026–2030 (17 mandatov) je <strong>neuradna</strong> (izvoz 18.&nbsp;11.&nbsp;2026 ob 8.00, Europe/Ljubljana), dokler Volilna komisija MOL ne objavi uradnega poročila. Vseh sedem list z mandatom je zaveze oddalo. Celoten pregled, tudi list brez mandata: <a href="https://anketa.savska.org/zaveze/">anketa.savska.org/zaveze/</a>, izvoljene liste: <a href="https://anketa.savska.org/zaveze/izvoljeni/#p-dom">zaveze izvoljenih</a>.</p>
 <p class="zaveze-vpr"><a href="https://anketa.savska.org/zaveze/izvoljeni/#p-dom">Prostori za skupne dejavnosti</a></p>
+<div class="zaveze-trak-wrap"><div class="zaveze-trak" role="img" aria-label="12 da, 3 delno, 2 ni odgovorila od 17 mandatov"><span class="zt-seg zt-da" style="flex:12 0 0" title="12 da"></span><span class="zt-seg zt-delno" style="flex:3 0 0" title="3 delno"></span><span class="zt-seg zt-ni" style="flex:2 0 0" title="2 brez"></span></div><p class="zaveze-trak-st">12 da · 3 delno · 2 brez od 17 mandatov</p></div>
 <p class="zaveze-vrstice"><span class="zl-da">da</span> — Pirati (1), Levica (5), Cilj – Bežigrad (1), Ljubljana smo vsi (1), Lista Zorana Jankovića (4) · <span class="zl-delno">delno</span> — SDS (3) · <span class="zl-ni">ni odgovorila</span> — Gibanje Svoboda (2)</p>
 <p class="zaveze-vpr"><a href="https://anketa.savska.org/zaveze/izvoljeni/#p-dom">Obnova Belokranjske 6</a></p>
+<div class="zaveze-trak-wrap"><div class="zaveze-trak" role="img" aria-label="12 da, 3 delno, 2 ni odgovorila od 17 mandatov"><span class="zt-seg zt-da" style="flex:12 0 0" title="12 da"></span><span class="zt-seg zt-delno" style="flex:3 0 0" title="3 delno"></span><span class="zt-seg zt-ni" style="flex:2 0 0" title="2 brez"></span></div><p class="zaveze-trak-st">12 da · 3 delno · 2 brez od 17 mandatov</p></div>
 <p class="zaveze-vrstice"><span class="zl-da">da</span> — Pirati (1), Levica (5), Cilj – Bežigrad (1), Ljubljana smo vsi (1), Lista Zorana Jankovića (4) · <span class="zl-delno">delno</span> — SDS (3) · <span class="zl-ni">ni odgovorila</span> — Gibanje Svoboda (2)</p>
 </section>
 
@@ -1386,6 +1540,7 @@ Trg mladinskih delovnih brigad 7, 1000 Ljubljana</div><p class="pobuda-vir"><a h
 <tr><td data-label="Kdaj">21. 8.–9. 9. 2026</td><td data-label="Kaj">Drugi krog pojasnil iste službe: tudi pri t. i. brezplačnem najemu se plačajo obratovalni stroški; cenik z DDV 22 %; predlog srečanja s svetom ČS po oblikovanju ožje skupine prebivalcev.</td></tr>
 </tbody>
 </table></div>
+<p class="cakal-vrstica"><span class="cakal-znacka">Časovnica odločitve o Domu: 994 dni (od 8.&nbsp;3.&nbsp;2024 do 27.&nbsp;11.&nbsp;2026), časovnice še ni</span></p>
 <p>V zadnjih 12 mesecih ni nove uradne odločitve MOL o prihodnji rabi ali celoviti obnovi Doma.</p>
 <p>Po opažanjih prebivalcev bi bil smiseln del ureditve tudi izpraznitev prostorov v prvem nadstropju (med drugim ostankov zavržene klimatske naprave).</p>
 </section>
@@ -1415,13 +1570,15 @@ Služba za lokalno samoupravo</div><p class="pobuda-vir"><a href="https://pobude
 
 <section class="oddelek od-casovnica">
 <h3><span class="odi" aria-hidden="true"></span>Časovnica</h3>
+<p class="tl-legenda" aria-label="Legenda časovnice"><span><i class="tl-lg-ci" aria-hidden="true"></i> Civilna iniciativa / prebivalci</span><span><i class="tl-lg-cs" aria-hidden="true"></i> ČS Bežigrad</span><span><i class="tl-lg-org" aria-hidden="true"></i> MOL / drugi organi</span></p>
+
 <ol class="tema-tl">
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">8. 3. 2024</span><span class="tl-opis">Pisna zahteva Kabinetu župana za skupnostni prostor.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">28. 3. 2024</span><span class="tl-opis">Sestanek s Službo za lokalno samoupravo in predsednikom Sveta ČS.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">5. 2. 2025</span><span class="tl-opis">Stopnice zaprte; nove postavljene konec maja 2025 (Dnevnik, 3. 6. 2025).</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">24. 4. 2026</span><span class="tl-opis">MOL je v odgovoru navedel, da ustreznega prostora ni na voljo in da časovnica prenove še ni predvidena.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">18. 5. 2026</span><span class="tl-opis">MOL je v odgovoru navedel, da povsem brezplačna raba prostorov ni dovoljena.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">21. 8.–9. 9. 2026</span><span class="tl-opis">Drugi krog pojasnil iste službe, med drugim predlog srečanja s svetom ČS.</span></li>
+<li class="tl-ci"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">8. 3. 2024 <span class="tl-akter">Iniciativa</span></span><span class="tl-opis">Pisna zahteva Kabinetu župana za skupnostni prostor.</span></li>
+<li class="tl-org"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">28. 3. 2024 <span class="tl-akter">MOL</span></span><span class="tl-opis">Sestanek s Službo za lokalno samoupravo in predsednikom Sveta ČS.</span></li>
+<li class="tl-org"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">5. 2. 2025 <span class="tl-akter">MOL</span></span><span class="tl-opis">Stopnice zaprte; nove postavljene konec maja 2025 (Dnevnik, 3. 6. 2025).</span></li>
+<li class="tl-org"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">24. 4. 2026 <span class="tl-akter">MOL</span></span><span class="tl-opis">MOL je v odgovoru navedel, da ustreznega prostora ni na voljo in da časovnica prenove še ni predvidena.</span></li>
+<li class="tl-org"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">18. 5. 2026 <span class="tl-akter">MOL</span></span><span class="tl-opis">MOL je v odgovoru navedel, da povsem brezplačna raba prostorov ni dovoljena.</span></li>
+<li class="tl-org"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">21. 8.–9. 9. 2026 <span class="tl-akter">MOL</span></span><span class="tl-opis">Drugi krog pojasnil iste službe, med drugim predlog srečanja s svetom ČS.</span></li>
 </ol>
 </section>
 
@@ -1453,16 +1610,22 @@ Služba za lokalno samoupravo</div><p class="pobuda-vir"><a href="https://pobude
 <h3><span class="odi" aria-hidden="true"></span>Kdo od izvoljenih je podprl zavezo</h3>
 <p class="zaveze-uvod">To so odgovori kandidatnih list, ne osebni odgovori posameznih kandidatov ali svetnikov. Sestava sveta ČS 2026–2030 (17 mandatov) je <strong>neuradna</strong> (izvoz 18.&nbsp;11.&nbsp;2026 ob 8.00, Europe/Ljubljana), dokler Volilna komisija MOL ne objavi uradnega poročila. Vseh sedem list z mandatom je zaveze oddalo. Celoten pregled, tudi list brez mandata: <a href="https://anketa.savska.org/zaveze/">anketa.savska.org/zaveze/</a>, izvoljene liste: <a href="https://anketa.savska.org/zaveze/izvoljeni/#komunikacija">zaveze izvoljenih</a>.</p>
 <p class="zaveze-vpr"><a href="https://anketa.savska.org/zaveze/izvoljeni/#komunikacija">Prenos in posnetki sej</a></p>
+<div class="zaveze-trak-wrap"><div class="zaveze-trak" role="img" aria-label="10 da, 3 delno, 4 ne od 17 mandatov"><span class="zt-seg zt-da" style="flex:10 0 0" title="10 da"></span><span class="zt-seg zt-delno" style="flex:3 0 0" title="3 delno"></span><span class="zt-seg zt-ne" style="flex:4 0 0" title="4 ne"></span></div><p class="zaveze-trak-st">10 da · 3 delno · 4 ne od 17 mandatov</p></div>
 <p class="zaveze-vrstice"><span class="zl-da">da</span> — Gibanje Svoboda (2), Pirati (1), Levica (5), Cilj – Bežigrad (1), Ljubljana smo vsi (1) · <span class="zl-delno">delno</span> — SDS (3) · <span class="zl-ne">ne</span> — Lista Zorana Jankovića (4)</p>
 <p class="zaveze-vpr"><a href="https://anketa.savska.org/zaveze/izvoljeni/#komunikacija">Jasni zapisniki in povzetki</a></p>
+<div class="zaveze-trak-wrap"><div class="zaveze-trak" role="img" aria-label="10 da, 7 delno od 17 mandatov"><span class="zt-seg zt-da" style="flex:10 0 0" title="10 da"></span><span class="zt-seg zt-delno" style="flex:7 0 0" title="7 delno"></span></div><p class="zaveze-trak-st">10 da · 7 delno od 17 mandatov</p></div>
 <p class="zaveze-vrstice"><span class="zl-da">da</span> — Gibanje Svoboda (2), Pirati (1), Levica (5), Cilj – Bežigrad (1), Ljubljana smo vsi (1) · <span class="zl-delno">delno</span> — SDS (3), Lista Zorana Jankovića (4)</p>
 <p class="zaveze-vpr"><a href="https://anketa.savska.org/zaveze/izvoljeni/#komunikacija">Sprotno obveščanje</a></p>
+<div class="zaveze-trak-wrap"><div class="zaveze-trak" role="img" aria-label="14 da, 3 delno od 17 mandatov"><span class="zt-seg zt-da" style="flex:14 0 0" title="14 da"></span><span class="zt-seg zt-delno" style="flex:3 0 0" title="3 delno"></span></div><p class="zaveze-trak-st">14 da · 3 delno od 17 mandatov</p></div>
 <p class="zaveze-vrstice"><span class="zl-da">da</span> — Gibanje Svoboda (2), Pirati (1), Levica (5), Cilj – Bežigrad (1), Ljubljana smo vsi (1), Lista Zorana Jankovića (4) · <span class="zl-delno">delno</span> — SDS (3)</p>
 <p class="zaveze-vpr"><a href="https://anketa.savska.org/zaveze/izvoljeni/#komunikacija">Vključevanje pred sejo</a></p>
+<div class="zaveze-trak-wrap"><div class="zaveze-trak" role="img" aria-label="14 da, 3 delno od 17 mandatov"><span class="zt-seg zt-da" style="flex:14 0 0" title="14 da"></span><span class="zt-seg zt-delno" style="flex:3 0 0" title="3 delno"></span></div><p class="zaveze-trak-st">14 da · 3 delno od 17 mandatov</p></div>
 <p class="zaveze-vrstice"><span class="zl-da">da</span> — Gibanje Svoboda (2), Pirati (1), Levica (5), Cilj – Bežigrad (1), Ljubljana smo vsi (1), Lista Zorana Jankovića (4) · <span class="zl-delno">delno</span> — SDS (3)</p>
 <p class="zaveze-vpr"><a href="https://anketa.savska.org/zaveze/izvoljeni/#komunikacija">Odgovor na pobude in OPPN</a></p>
+<div class="zaveze-trak-wrap"><div class="zaveze-trak" role="img" aria-label="10 da, 7 delno od 17 mandatov"><span class="zt-seg zt-da" style="flex:10 0 0" title="10 da"></span><span class="zt-seg zt-delno" style="flex:7 0 0" title="7 delno"></span></div><p class="zaveze-trak-st">10 da · 7 delno od 17 mandatov</p></div>
 <p class="zaveze-vrstice"><span class="zl-da">da</span> — Gibanje Svoboda (2), Pirati (1), Levica (5), Cilj – Bežigrad (1), Ljubljana smo vsi (1) · <span class="zl-delno">delno</span> — SDS (3), Lista Zorana Jankovića (4)</p>
 <p class="zaveze-vpr"><a href="https://anketa.savska.org/zaveze/izvoljeni/#komunikacija">Oseba za stik s prebivalci</a></p>
+<div class="zaveze-trak-wrap"><div class="zaveze-trak" role="img" aria-label="10 da, 7 delno od 17 mandatov"><span class="zt-seg zt-da" style="flex:10 0 0" title="10 da"></span><span class="zt-seg zt-delno" style="flex:7 0 0" title="7 delno"></span></div><p class="zaveze-trak-st">10 da · 7 delno od 17 mandatov</p></div>
 <p class="zaveze-vrstice"><span class="zl-da">da</span> — Gibanje Svoboda (2), Pirati (1), Levica (5), Cilj – Bežigrad (1), Ljubljana smo vsi (1) · <span class="zl-delno">delno</span> — SDS (3), Lista Zorana Jankovića (4)</p>
 </section>
 
@@ -1513,8 +1676,10 @@ Služba za lokalno samoupravo</div><p class="pobuda-vir"><a href="https://pobude
 <h3><span class="odi" aria-hidden="true"></span>Kdo od izvoljenih je podprl zavezo</h3>
 <p class="zaveze-uvod">To so odgovori kandidatnih list, ne osebni odgovori posameznih kandidatov ali svetnikov. Sestava sveta ČS 2026–2030 (17 mandatov) je <strong>neuradna</strong> (izvoz 18.&nbsp;11.&nbsp;2026 ob 8.00, Europe/Ljubljana), dokler Volilna komisija MOL ne objavi uradnega poročila. Vseh sedem list z mandatom je zaveze oddalo. Celoten pregled, tudi list brez mandata: <a href="https://anketa.savska.org/zaveze/">anketa.savska.org/zaveze/</a>, izvoljene liste: <a href="https://anketa.savska.org/zaveze/izvoljeni/#p-mladi">zaveze izvoljenih</a>.</p>
 <p class="zaveze-vpr"><a href="https://anketa.savska.org/zaveze/izvoljeni/#p-mladi">Odprtost šolskega igrišča</a></p>
+<div class="zaveze-trak-wrap"><div class="zaveze-trak" role="img" aria-label="14 da, 3 delno od 17 mandatov"><span class="zt-seg zt-da" style="flex:14 0 0" title="14 da"></span><span class="zt-seg zt-delno" style="flex:3 0 0" title="3 delno"></span></div><p class="zaveze-trak-st">14 da · 3 delno od 17 mandatov</p></div>
 <p class="zaveze-vrstice"><span class="zl-da">da</span> — Gibanje Svoboda (2), Pirati (1), Levica (5), Cilj – Bežigrad (1), Ljubljana smo vsi (1), Lista Zorana Jankovića (4) · <span class="zl-delno">delno</span> — SDS (3)</p>
 <p class="zaveze-vpr"><a href="https://anketa.savska.org/zaveze/izvoljeni/#p-mladi">Pregled igrišč z mladimi</a></p>
+<div class="zaveze-trak-wrap"><div class="zaveze-trak" role="img" aria-label="14 da, 3 delno od 17 mandatov"><span class="zt-seg zt-da" style="flex:14 0 0" title="14 da"></span><span class="zt-seg zt-delno" style="flex:3 0 0" title="3 delno"></span></div><p class="zaveze-trak-st">14 da · 3 delno od 17 mandatov</p></div>
 <p class="zaveze-vrstice"><span class="zl-da">da</span> — Gibanje Svoboda (2), Pirati (1), Levica (5), Cilj – Bežigrad (1), Ljubljana smo vsi (1), Lista Zorana Jankovića (4) · <span class="zl-delno">delno</span> — SDS (3)</p>
 </section>
 
@@ -1553,13 +1718,15 @@ T: 01/306-16-20, www.ljubljana.si</div><p class="pobuda-vir"><a href="https://po
 
 <section class="oddelek od-casovnica">
 <h3><span class="odi" aria-hidden="true"></span>Časovnica</h3>
+<p class="tl-legenda" aria-label="Legenda časovnice"><span><i class="tl-lg-ci" aria-hidden="true"></i> Civilna iniciativa / prebivalci</span><span><i class="tl-lg-cs" aria-hidden="true"></i> ČS Bežigrad</span><span><i class="tl-lg-org" aria-hidden="true"></i> MOL / drugi organi</span></p>
+
 <ol class="tema-tl">
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">2023</span><span class="tl-opis">Predlog preplastitve igrišča ob Šerkovi na <a href="https://anketa.savska.org/zapisnik/#seje/2023-02-28">3. seji</a>, brez sklepa.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">10. 10. 2023</span><span class="tl-opis">Sklep <a href="https://anketa.savska.org/zapisnik/#sklepi/2023-10-10-5-6">5/6</a>: 10.000 € za igrala (Savska / Linhartova / Mislejeva).</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">2025</span><span class="tl-opis">Igrala iz sklepa <a href="https://anketa.savska.org/zapisnik/#sklepi/2023-10-10-5-6">5/6</a> izvedena.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">18. 5. 2026</span><span class="tl-opis">Odprt Športni park Savsko naselje.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">24. 11. 2026</span><span class="tl-opis">MOL za Dnevnik o obnovi igrišča ob Šerkovi; prošnja OGDP za časovnico.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">30. 11. 2026</span><span class="tl-opis">Vsebinski odgovor OGDP; podrobneje v razdelku Šerkec.</span></li>
+<li class="tl-cs"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">2023 <span class="tl-akter">ČS</span></span><span class="tl-opis">Predlog preplastitve igrišča ob Šerkovi na <a href="https://anketa.savska.org/zapisnik/#seje/2023-02-28">3. seji</a>, brez sklepa.</span></li>
+<li class="tl-cs"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">10. 10. 2023 <span class="tl-akter">ČS</span></span><span class="tl-opis">Sklep <a href="https://anketa.savska.org/zapisnik/#sklepi/2023-10-10-5-6">5/6</a>: 10.000 € za igrala (Savska / Linhartova / Mislejeva).</span></li>
+<li class="tl-cs"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">2025 <span class="tl-akter">ČS</span></span><span class="tl-opis">Igrala iz sklepa <a href="https://anketa.savska.org/zapisnik/#sklepi/2023-10-10-5-6">5/6</a> izvedena.</span></li>
+<li class="tl-org"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">18. 5. 2026 <span class="tl-akter">MOL</span></span><span class="tl-opis">Odprt Športni park Savsko naselje.</span></li>
+<li class="tl-ci"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">24. 11. 2026 <span class="tl-akter">Iniciativa</span></span><span class="tl-opis">MOL za Dnevnik o obnovi igrišča ob Šerkovi; prošnja OGDP za časovnico.</span></li>
+<li class="tl-org"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">30. 11. 2026 <span class="tl-akter">MOL</span></span><span class="tl-opis">Vsebinski odgovor OGDP; podrobneje v razdelku Šerkec.</span></li>
 </ol>
 </section>
 
@@ -1588,8 +1755,10 @@ T: 01/306-16-20, www.ljubljana.si</div><p class="pobuda-vir"><a href="https://po
 <p class="zaveze-uvod">To so odgovori kandidatnih list, ne osebni odgovori posameznih kandidatov ali svetnikov. Sestava sveta ČS 2026–2030 (17 mandatov) je <strong>neuradna</strong> (izvoz 18.&nbsp;11.&nbsp;2026 ob 8.00, Europe/Ljubljana), dokler Volilna komisija MOL ne objavi uradnega poročila. Vseh sedem list z mandatom je zaveze oddalo. Celoten pregled, tudi list brez mandata: <a href="https://anketa.savska.org/zaveze/">anketa.savska.org/zaveze/</a>, izvoljene liste: <a href="https://anketa.savska.org/zaveze/izvoljeni/#p-mladi">zaveze izvoljenih</a>.</p>
 <p class="zaveze-opomba">Zaveze se nanašajo na igrišča na splošno, ne posebej na igrišče Šerkova–Majaronova.</p>
 <p class="zaveze-vpr"><a href="https://anketa.savska.org/zaveze/izvoljeni/#p-mladi">Odprtost šolskega igrišča</a></p>
+<div class="zaveze-trak-wrap"><div class="zaveze-trak" role="img" aria-label="14 da, 3 delno od 17 mandatov"><span class="zt-seg zt-da" style="flex:14 0 0" title="14 da"></span><span class="zt-seg zt-delno" style="flex:3 0 0" title="3 delno"></span></div><p class="zaveze-trak-st">14 da · 3 delno od 17 mandatov</p></div>
 <p class="zaveze-vrstice"><span class="zl-da">da</span> — Gibanje Svoboda (2), Pirati (1), Levica (5), Cilj – Bežigrad (1), Ljubljana smo vsi (1), Lista Zorana Jankovića (4) · <span class="zl-delno">delno</span> — SDS (3)</p>
 <p class="zaveze-vpr"><a href="https://anketa.savska.org/zaveze/izvoljeni/#p-mladi">Pregled igrišč z mladimi</a></p>
+<div class="zaveze-trak-wrap"><div class="zaveze-trak" role="img" aria-label="14 da, 3 delno od 17 mandatov"><span class="zt-seg zt-da" style="flex:14 0 0" title="14 da"></span><span class="zt-seg zt-delno" style="flex:3 0 0" title="3 delno"></span></div><p class="zaveze-trak-st">14 da · 3 delno od 17 mandatov</p></div>
 <p class="zaveze-vrstice"><span class="zl-da">da</span> — Gibanje Svoboda (2), Pirati (1), Levica (5), Cilj – Bežigrad (1), Ljubljana smo vsi (1), Lista Zorana Jankovića (4) · <span class="zl-delno">delno</span> — SDS (3)</p>
 </section>
 
@@ -1618,13 +1787,15 @@ T: 01/306-16-20, www.ljubljana.si</div><p class="pobuda-vir"><a href="https://po
 
 <section class="oddelek od-casovnica">
 <h3><span class="odi" aria-hidden="true"></span>Časovnica</h3>
+<p class="tl-legenda" aria-label="Legenda časovnice"><span><i class="tl-lg-ci" aria-hidden="true"></i> Civilna iniciativa / prebivalci</span><span><i class="tl-lg-cs" aria-hidden="true"></i> ČS Bežigrad</span><span><i class="tl-lg-org" aria-hidden="true"></i> MOL / drugi organi</span></p>
+
 <ol class="tema-tl">
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">2023</span><span class="tl-opis">Predlog preplastitve igrišča ob Šerkovi na <a href="https://anketa.savska.org/zapisnik/#seje/2023-02-28">3. seji ČS</a>, brez sklepa.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">8. 9. 2026</span><span class="tl-opis">Sodišče je s sklepom zavrnilo postopek ZVEtL za stavbe Šerkova 9–11–13; podatka o pravnomočnosti OGDP ni navedel.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">24. 11. 2026</span><span class="tl-opis">Presek ankete; na OGDP je šla prošnja za časovnico obnove. Istega dne je bila prošnja poslana tudi upravniku stavb Šerkova 9–11–13. Dnevnik je objavil članek <a href="https://www.dnevnik.si/novice/ljubljana/stanovalci-so-opozarjali-na-nevarno-igrisce-zdaj-je-znano-kdaj-ga-bodo-obnovili-2842779/">o obnovi igrišča</a>.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">25. 11. 2026</span><span class="tl-opis">Odgovor upravnika (1 dan).</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">27. 11. 2026</span><span class="tl-opis">Upravnik je navedel, da je sodišče 8.&nbsp;9.&nbsp;2026 izdalo sklep; podatka o pravnomočnosti v tem pregledu nismo potrdili.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">30. 11. 2026</span><span class="tl-opis">Vsebinski odgovor OGDP (6 dni): nujna vzdrževalna dela, celostne prenove še brez časovnice, zaprosilo ČS za predloge.</span></li>
+<li class="tl-cs"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">2023 <span class="tl-akter">ČS</span></span><span class="tl-opis">Predlog preplastitve igrišča ob Šerkovi na <a href="https://anketa.savska.org/zapisnik/#seje/2023-02-28">3. seji ČS</a>, brez sklepa.</span></li>
+<li class="tl-org"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">8. 9. 2026 <span class="tl-akter">Sodišče</span></span><span class="tl-opis">Sodišče je s sklepom zavrnilo postopek ZVEtL za stavbe Šerkova 9–11–13; podatka o pravnomočnosti OGDP ni navedel.</span></li>
+<li class="tl-ci"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">24. 11. 2026 <span class="tl-akter">Iniciativa</span></span><span class="tl-opis">Presek ankete; na OGDP je šla prošnja za časovnico obnove. Istega dne je bila prošnja poslana tudi upravniku stavb Šerkova 9–11–13. Dnevnik je objavil članek <a href="https://www.dnevnik.si/novice/ljubljana/stanovalci-so-opozarjali-na-nevarno-igrisce-zdaj-je-znano-kdaj-ga-bodo-obnovili-2842779/">o obnovi igrišča</a>.</span></li>
+<li class="tl-org"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">25. 11. 2026 <span class="tl-akter">Upravnik</span></span><span class="tl-opis">Odgovor upravnika (1 dan).</span></li>
+<li class="tl-org"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">27. 11. 2026 <span class="tl-akter">Upravnik</span></span><span class="tl-opis">Upravnik je navedel, da je sodišče 8.&nbsp;9.&nbsp;2026 izdalo sklep; podatka o pravnomočnosti v tem pregledu nismo potrdili.</span></li>
+<li class="tl-org"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">30. 11. 2026 <span class="tl-akter">MOL</span></span><span class="tl-opis">Vsebinski odgovor OGDP (6 dni): nujna vzdrževalna dela, celostne prenove še brez časovnice, zaprosilo ČS za predloge.</span></li>
 </ol>
 </section>
 
@@ -1651,8 +1822,10 @@ T: 01/306-16-20, www.ljubljana.si</div><p class="pobuda-vir"><a href="https://po
 <p class="zaveze-uvod">To so odgovori kandidatnih list, ne osebni odgovori posameznih kandidatov ali svetnikov. Sestava sveta ČS 2026–2030 (17 mandatov) je <strong>neuradna</strong> (izvoz 18.&nbsp;11.&nbsp;2026 ob 8.00, Europe/Ljubljana), dokler Volilna komisija MOL ne objavi uradnega poročila. Vseh sedem list z mandatom je zaveze oddalo. Celoten pregled, tudi list brez mandata: <a href="https://anketa.savska.org/zaveze/">anketa.savska.org/zaveze/</a>, izvoljene liste: <a href="https://anketa.savska.org/zaveze/izvoljeni/#p-zrak">zaveze izvoljenih</a>.</p>
 <p class="zaveze-opomba">Pri tej temi sta relevantni zavezi o meritvah zraka in hrupa ter o hrupu ob železnici in cestah.</p>
 <p class="zaveze-vpr"><a href="https://anketa.savska.org/zaveze/izvoljeni/#p-zrak">Meritve zraka in hrupa</a></p>
+<div class="zaveze-trak-wrap"><div class="zaveze-trak" role="img" aria-label="12 da, 3 delno, 2 ni odgovorila od 17 mandatov"><span class="zt-seg zt-da" style="flex:12 0 0" title="12 da"></span><span class="zt-seg zt-delno" style="flex:3 0 0" title="3 delno"></span><span class="zt-seg zt-ni" style="flex:2 0 0" title="2 brez"></span></div><p class="zaveze-trak-st">12 da · 3 delno · 2 brez od 17 mandatov</p></div>
 <p class="zaveze-vrstice"><span class="zl-da">da</span> — Pirati (1), Levica (5), Cilj – Bežigrad (1), Ljubljana smo vsi (1), Lista Zorana Jankovića (4) · <span class="zl-delno">delno</span> — SDS (3) · <span class="zl-ni">ni odgovorila</span> — Gibanje Svoboda (2)</p>
 <p class="zaveze-vpr"><a href="https://anketa.savska.org/zaveze/izvoljeni/#p-zrak">Hrup ob železnici in cestah</a></p>
+<div class="zaveze-trak-wrap"><div class="zaveze-trak" role="img" aria-label="12 da, 3 delno, 2 ni odgovorila od 17 mandatov"><span class="zt-seg zt-da" style="flex:12 0 0" title="12 da"></span><span class="zt-seg zt-delno" style="flex:3 0 0" title="3 delno"></span><span class="zt-seg zt-ni" style="flex:2 0 0" title="2 brez"></span></div><p class="zaveze-trak-st">12 da · 3 delno · 2 brez od 17 mandatov</p></div>
 <p class="zaveze-vrstice"><span class="zl-da">da</span> — Pirati (1), Levica (5), Cilj – Bežigrad (1), Ljubljana smo vsi (1), Lista Zorana Jankovića (4) · <span class="zl-delno">delno</span> — SDS (3) · <span class="zl-ni">ni odgovorila</span> — Gibanje Svoboda (2)</p>
 </section>
 
@@ -1689,9 +1862,11 @@ T: 01/306-16-20, www.ljubljana.si</div><p class="pobuda-vir"><a href="https://po
 
 <section class="oddelek od-casovnica">
 <h3><span class="odi" aria-hidden="true"></span>Časovnica</h3>
+<p class="tl-legenda" aria-label="Legenda časovnice"><span><i class="tl-lg-ci" aria-hidden="true"></i> Civilna iniciativa / prebivalci</span><span><i class="tl-lg-cs" aria-hidden="true"></i> ČS Bežigrad</span><span><i class="tl-lg-org" aria-hidden="true"></i> MOL / drugi organi</span></p>
+
 <ol class="tema-tl">
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">2024</span><span class="tl-opis">Na <a href="https://anketa.savska.org/zapisnik/#seje/2024-10-08">13. seji</a> razprava o hrupu pri mizi za namizni tenis.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">2025</span><span class="tl-opis">Miza zamenjana. Posebnega sklepa o hrupu v naselju ni.</span></li>
+<li class="tl-cs"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">2024 <span class="tl-akter">ČS</span></span><span class="tl-opis">Na <a href="https://anketa.savska.org/zapisnik/#seje/2024-10-08">13. seji</a> razprava o hrupu pri mizi za namizni tenis.</span></li>
+<li class="tl-org"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">2025 <span class="tl-akter">Drugo</span></span><span class="tl-opis">Miza zamenjana. Posebnega sklepa o hrupu v naselju ni.</span></li>
 </ol>
 </section>
 
@@ -1830,6 +2005,7 @@ T: 01/306-16-20, www.ljubljana.si</div><p class="pobuda-vir"><a href="https://po
 <p class="zaveze-uvod">To so odgovori kandidatnih list, ne osebni odgovori posameznih kandidatov ali svetnikov. Sestava sveta ČS 2026–2030 (17 mandatov) je <strong>neuradna</strong> (izvoz 18.&nbsp;11.&nbsp;2026 ob 8.00, Europe/Ljubljana), dokler Volilna komisija MOL ne objavi uradnega poročila. Vseh sedem list z mandatom je zaveze oddalo. Celoten pregled, tudi list brez mandata: <a href="https://anketa.savska.org/zaveze/">anketa.savska.org/zaveze/</a>, izvoljene liste: <a href="https://anketa.savska.org/zaveze/izvoljeni/#p-maladela">zaveze izvoljenih</a>.</p>
 <p class="zaveze-opomba">Posebnega vprašanja o upravnikih na strani zavez ni bilo. Najbližja zaveza zadeva zemljišča, ki niso v lasti MOL.</p>
 <p class="zaveze-vpr"><a href="https://anketa.savska.org/zaveze/izvoljeni/#p-maladela">Zemljišča, ki niso MOL</a></p>
+<div class="zaveze-trak-wrap"><div class="zaveze-trak" role="img" aria-label="10 da, 7 delno od 17 mandatov"><span class="zt-seg zt-da" style="flex:10 0 0" title="10 da"></span><span class="zt-seg zt-delno" style="flex:7 0 0" title="7 delno"></span></div><p class="zaveze-trak-st">10 da · 7 delno od 17 mandatov</p></div>
 <p class="zaveze-vrstice"><span class="zl-da">da</span> — Gibanje Svoboda (2), Pirati (1), Levica (5), Cilj – Bežigrad (1), Ljubljana smo vsi (1) · <span class="zl-delno">delno</span> — SDS (3), Lista Zorana Jankovića (4)</p>
 </section>
 
@@ -1878,11 +2054,13 @@ T: 01/306-16-20, www.ljubljana.si</div><p class="pobuda-vir"><a href="https://po
 
 <section class="oddelek od-casovnica">
 <h3><span class="odi" aria-hidden="true"></span>Časovnica</h3>
+<p class="tl-legenda" aria-label="Legenda časovnice"><span><i class="tl-lg-ci" aria-hidden="true"></i> Civilna iniciativa / prebivalci</span><span><i class="tl-lg-cs" aria-hidden="true"></i> ČS Bežigrad</span><span><i class="tl-lg-org" aria-hidden="true"></i> MOL / drugi organi</span></p>
+
 <ol class="tema-tl">
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">7.–22. 8. 2026</span><span class="tl-opis">Javna razgrnitev elaborata.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">28. 9. 2026</span><span class="tl-opis">Mestni svet MOL je sprejel sklep o lokacijski preveritvi za del območja OPPN 225 in 230.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">2. 10. 2026</span><span class="tl-opis">Objava v Uradnem listu RS, št. 1560/2026.</span></li>
-<li><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">17. 10. 2026</span><span class="tl-opis">Sklep velja. Površine za javno rabo se po sklepu zmanjšajo z 11.967 na 5.945 m².</span></li>
+<li class="tl-org"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">7.–22. 8. 2026 <span class="tl-akter">MOL</span></span><span class="tl-opis">Javna razgrnitev elaborata.</span></li>
+<li class="tl-org"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">28. 9. 2026 <span class="tl-akter">Mestni svet</span></span><span class="tl-opis">Mestni svet MOL je sprejel sklep o lokacijski preveritvi za del območja OPPN 225 in 230.</span></li>
+<li class="tl-org"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">2. 10. 2026 <span class="tl-akter">Uradni list</span></span><span class="tl-opis">Objava v Uradnem listu RS, št. 1560/2026.</span></li>
+<li class="tl-org"><span class="tl-pika" aria-hidden="true"></span><span class="tl-datum">17. 10. 2026 <span class="tl-akter">MOL</span></span><span class="tl-opis">Sklep velja. Površine za javno rabo se po sklepu zmanjšajo z 11.967 na 5.945 m².</span></li>
 </ol>
 </section>
 
@@ -1894,76 +2072,6 @@ T: 01/306-16-20, www.ljubljana.si</div><p class="pobuda-vir"><a href="https://po
 </section>
 </div>
 </details>
-
-
-<h2 id="roki">Roki odgovorov in pravni vidiki</h2>
-<p>Stanje na dan 27.&nbsp;11.&nbsp;2026 (Europe/Ljubljana), z dopolnilom vsebinskega odgovora OGDP z dne 30.&nbsp;11.&nbsp;2026 pri igrišču Šerkova–Majaronova. Štetje je v koledarskih dneh od datuma oddaje do datuma vsebinskega odgovora oziroma do 27.&nbsp;11.&nbsp;2026, razen kjer je naveden poznejši odgovor. Avtomatska povratnica ni vsebinski odgovor. Točen datum prejema, če se razlikuje od oddaje, je v preverjanju. Uradniki so navedeni samo po funkciji oziroma službi. Sodnih opravilnih številk ni.</p>
-
-<aside class="kje-zatakne">
-<h3>Kje se zatakne</h3>
-<p>Na portalu pobud MOL so odgovori pogosto hitri: pri parkiranju je mediana 3 dni (202 pobud), pri prometu 5 dni (225), pri ožjem območju Linhartove pa 13 dni (39 pobud). Pisni dopisi in sklepi se zataknejo drugje. Sklep <a href="https://anketa.savska.org/zapisnik/#sklepi/2023-10-10-7-6">7/6</a> (10.&nbsp;10.&nbsp;2023) v tem pregledu nima potrjenega odgovora — od sprejetja do 27.&nbsp;11.&nbsp;2026 je minilo 1.144 dni. Za časovnico odločitve o Domu skupnosti od 8.&nbsp;3.&nbsp;2024 do 27.&nbsp;11.&nbsp;2026 je minilo 994 dni, časovnice še ni. Prošnja za metodologijo meritev pretočnosti (5.&nbsp;6.&nbsp;2026) do 27.&nbsp;11.&nbsp;2026 nima vsebinskega odgovora (175 dni; rok 15 dni po 17.&nbsp;členu UUP se je iztekel 20.&nbsp;6.&nbsp;2026). Tudi kjer odgovor pride, pogosto prekorači 15-dnevni rok: zahteva za pregled Linhartove / rondo Žale 19 dni, vprašanje o statusu prostorov Doma 52 dni. Zahteve po ZDIJZ z 18., 24. in 25.&nbsp;11.&nbsp;2026 do 27.&nbsp;11.&nbsp;2026 še nimajo vsebinskega odgovora.</p>
-<p>Ko svet ČS ali prebivalec pošlje pobudo MOL in jo ČS posreduje naprej, odgovor pogosto ne pride nazaj v evidenco ČS — ali ga dobi le pošiljatelj, ali pa zadeva ostane odprta brez spremljanja zaključka. Portal pobud zavezujočega roka nima. To otežuje pregled, kaj je bilo izvedeno in kje se je ustavilo.</p>
-</aside>
-
-<h3>Pravna podlaga (preverjeno na uradnih virih, 27.&nbsp;11.&nbsp;2026)</h3>
-<p><strong>Zahteva po ZDIJZ.</strong> 23. člen Zakona o dostopu do informacij javnega značaja: organ je dolžan odločiti nemudoma, najkasneje pa v roku 20 delovnih dni od dneva prejema popolne zahteve. Rok je mogoče podaljšati za največ 30 delovnih dni, a le s sklepom. Vir: <a href="https://pisrs.si/pregledNpb?idPredpisa=ZAKO3336&idPredpisaChng=ZAKO3336">ZDIJZ, PISRS</a>.</p>
-<p><strong>Odgovor na dopis.</strong> 17. člen Uredbe o upravnem poslovanju: organ odgovori najpozneje v 15 dneh po prejemu dokumenta. Za zahtevnejše zadeve mora v tem roku vsaj sporočiti nadaljnji postopek in pričakovani rok odgovora. Uredba velja tudi za organe samoupravnih lokalnih skupnosti (1. člen); izjeme v 1. členu se ne nanašajo na 17. člen. Vir: <a href="https://pisrs.si/pregledPredpisa?sop=2018-01-0353">Uredba o upravnem poslovanju, PISRS</a>.</p>
-<p><strong>Pobude meščanov MOL.</strong> Na portalu in v pravnem obvestilu zavezujočega roka za odgovor ni. MOL navaja, da vse pobude prebere in nanje odgovori, a da lahko odgovor traja dlje. Storitev po navedbi portala ne nadomešča upravnih postopkov. Vir: <a href="https://pobude.ljubljana.si/PravnoObvestilo.aspx">pravno obvestilo portala</a> in <a href="https://www.ljubljana.si/sl">ljubljana.si</a>. Če je ista vsebina poslana MOL kot dopis z zahtevo po odgovoru, velja 15 dni po 17. členu uredbe.</p>
-<p><strong>Sklepi ČS do MOL.</strong> V Statutu MOL in Poslovniku Mestnega sveta MOL v objavljenih virih nismo našli posebnega roka, v katerem mora mestna uprava odgovoriti na sklep sveta ČS ali predložiti zahtevano predstavitev. Vira: <a href="https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2021-01-0669/statut-mestne-obcine-ljubljana-uradno-precisceno-besedilo">Statut MOL</a> in <a href="https://pisrs.si/pregledPredpisa?id=MP_POSL1687">Poslovnik MS MOL</a>. Če je sklep poslan MOL kot dopis z zahtevo po odgovoru, velja 15 dni po 17. členu uredbe.</p>
-<p><strong>Pošta Slovenije</strong> ni organ MOL. Istega 15-dnevnega roka za njen odgovor v tem pregledu nismo potrdili.</p>
-
-<h3>Skrajni primeri (od najdaljšega čakanja)</h3>
-<div class="scroll"><table class="tl kartice">
-<thead><tr><th>Zadeva</th><th>Oddano</th><th>Odgovor</th><th>Čakanje</th><th>Predpisani rok</th><th>Stanje</th></tr></thead>
-<tbody>
-<tr><td data-label="Zadeva">Sklep <a href="https://anketa.savska.org/zapisnik/#sklepi/2023-10-10-7-6">7/6</a>: odgovori, sestanek in predstavitev ureditve na svetu ČS</td><td data-label="Oddano">10.&nbsp;10.&nbsp;2023</td><td data-label="Odgovor">v pregledu ni potrjeno</td><td data-label="Čakanje">brez odgovora, od 10.&nbsp;10.&nbsp;2023 do 27.&nbsp;11.&nbsp;2026 je minilo 1.144 dni</td><td data-label="Predpisani rok">posebnega roka za izvedbo sklepa ČS ni; za dopis 15 dni (UUP 17)</td><td data-label="Stanje">v preverjanju, ali je predstavitev pozneje potekala</td></tr>
-<tr><td data-label="Zadeva">Dom skupnosti: časovnica odločitve o prenovi ali novogradnji in skupnostni prostor</td><td data-label="Oddano">8.&nbsp;3.&nbsp;2024</td><td data-label="Odgovor">vmesni odgovori so bili, časovnice odločitve ni</td><td data-label="Čakanje">994 dni do 27.&nbsp;11.&nbsp;2026</td><td data-label="Predpisani rok">15 dni velja za odgovor na dopis, ne za samo odločitev</td><td data-label="Stanje">odprto; glej <a href="#dom">razdelek o Domu</a></td></tr>
-<tr><td data-label="Zadeva">Pripombe k OPPN 16, Oddelek za urejanje prostora</td><td data-label="Oddano">1.&nbsp;5.&nbsp;2026</td><td data-label="Odgovor">v pregledani pošti vsebinskega odgovora nismo odprli</td><td data-label="Čakanje">če odgovora ni, 210 dni do 27.&nbsp;11.&nbsp;2026</td><td data-label="Predpisani rok">15 dni (UUP 17), če gre za dopis</td><td data-label="Stanje">v preverjanju, ali je odgovor prispel</td></tr>
-<tr><td data-label="Zadeva">Prošnja za metodologijo in vire meritev pretočnosti (Linhartova)</td><td data-label="Oddano">5.&nbsp;6.&nbsp;2026</td><td data-label="Odgovor">samo avtomatska povratnica</td><td data-label="Čakanje">brez vsebinskega odgovora, 175 dni do 27.&nbsp;11.&nbsp;2026</td><td data-label="Predpisani rok">15 dni (UUP 17); rok se je iztekel 20.&nbsp;6.&nbsp;2026</td><td data-label="Stanje">prekoračen rok</td></tr>
-<tr><td data-label="Zadeva">Dom: vprašanje o statusu preveritve prostorov</td><td data-label="Oddano">27.&nbsp;3.&nbsp;2026</td><td data-label="Odgovor">18.&nbsp;5.&nbsp;2026</td><td data-label="Čakanje">52 dni</td><td data-label="Predpisani rok">15 dni (UUP 17); rok se je iztekel 11.&nbsp;4.&nbsp;2026</td><td data-label="Stanje">prekoračen rok; odgovor je pozneje prispel</td></tr>
-<tr><td data-label="Zadeva">Dom: prva zahteva za skupnostni prostor, pisna potrditev</td><td data-label="Oddano">8.&nbsp;3.&nbsp;2024</td><td data-label="Odgovor">sestanek 28.&nbsp;3.&nbsp;2024 (20 dni), pisna potrditev 4.&nbsp;4.&nbsp;2024</td><td data-label="Čakanje">27 dni do pisnega odgovora</td><td data-label="Predpisani rok">15 dni (UUP 17); rok se je iztekel 23.&nbsp;3.&nbsp;2024</td><td data-label="Stanje">prekoračen rok; odgovor je prispel</td></tr>
-<tr><td data-label="Zadeva">Vprašanje ministrstvu, pristojnemu za javno upravo, o nestrankarski tribuni</td><td data-label="Oddano">6.&nbsp;10.&nbsp;2026</td><td data-label="Odgovor">26.&nbsp;10.&nbsp;2026</td><td data-label="Čakanje">20 dni</td><td data-label="Predpisani rok">15 dni (UUP 17), ker gre za organ državne uprave</td><td data-label="Stanje">prekoračen rok; odgovor je prispel</td></tr>
-<tr><td data-label="Zadeva">Zahteva za pregled ureditve Linhartove / rondo Žale</td><td data-label="Oddano">17.&nbsp;5.&nbsp;2026</td><td data-label="Odgovor">5.&nbsp;6.&nbsp;2026</td><td data-label="Čakanje">19 dni</td><td data-label="Predpisani rok">15 dni (UUP 17); rok se je iztekel 1.&nbsp;6.&nbsp;2026</td><td data-label="Stanje">prekoračen rok; odgovor je prispel</td></tr>
-</tbody>
-</table></div>
-
-<h3>Koliko časa je pobudnik čakal glede Doma skupnosti</h3>
-<p>Glede Doma skupnosti pobudnik od prve zahteve 8.&nbsp;3.&nbsp;2024 čaka 994 dni; vmesni odgovori so bili, časovnice odločitve ni.</p>
-<p>Od prve pisne zahteve za skupnostni prostor (8.&nbsp;3.&nbsp;2024) do 27.&nbsp;11.&nbsp;2026 je minilo <strong>994 dni</strong>. MOL je vmes odgovarjal, a časovnice odločitve o prenovi ali novogradnji ni dal.</p>
-<p>Posamezni odgovori o Domu:</p>
-<ul>
-<li>8.&nbsp;3.&nbsp;2024: zahteva za prostor. Sestanek 28.&nbsp;3.&nbsp;2024 (20 dni), pisna potrditev 4.&nbsp;4.&nbsp;2024 (27 dni). Rok 15 dni je bil prekoračen.</li>
-<li>27.&nbsp;3.&nbsp;2026: vprašanje o statusu zabeležke in preveritve prostorov. Prvi odgovor 10.&nbsp;4.&nbsp;2026 (14 dni, v roku). Nadaljnji odgovor 24.&nbsp;4.&nbsp;2026 (14 dni od ponovnega dopisa 10.&nbsp;4., v roku). Vsebinski odgovor službe z oddelkom za nepremičnine 18.&nbsp;5.&nbsp;2026 (<strong>52 dni</strong> od 27.&nbsp;3., prekoračen rok). MOL je navedel, da prostora ni bilo na voljo, da povsem brezplačna raba ni dovoljena in da časovnica prenove še ni predvidena.</li>
-<li>21.&nbsp;8.&nbsp;2026: vprašanje o najemnini. Odgovor 24.&nbsp;8.&nbsp;2026 (3 dni, v roku).</li>
-<li>26.&nbsp;8.&nbsp;2026: vprašanje o javnem koledarju. Odgovor 28.&nbsp;8.&nbsp;2026 (2 dni, v roku).</li>
-<li>Dodatna vprašanja o ceniku, odgovor 1.&nbsp;9.&nbsp;2026 (približno 3 dni, v roku); točen datum vprašanja je v preverjanju.</li>
-<li>8.&nbsp;9.&nbsp;2026: prosti termini. Odgovor 9.&nbsp;9.&nbsp;2026 (1 dan, v roku).</li>
-</ul>
-
-<h3>Druge vloge MOL, še v teku na dan 27.&nbsp;11.&nbsp;2026</h3>
-<p>Te vloge na presečni dan še niso prekoračile predpisanega roka.</p>
-<div class="scroll"><table class="tl kartice">
-<thead><tr><th>Zadeva</th><th>Oddano</th><th>Stanje do 27.&nbsp;11.&nbsp;2026</th><th>Predpisani rok</th></tr></thead>
-<tbody>
-<tr><td data-label="Zadeva">ZDIJZ: seznam postopkov ZVEtL</td><td data-label="Oddano">18.&nbsp;11.&nbsp;2026</td><td data-label="Stanje do 27. 11. 2026">brez vsebinskega odgovora, 9 dni</td><td data-label="Predpisani rok">20 delovnih dni (ZDIJZ 23); predvidoma do 16.&nbsp;12.&nbsp;2026, točen izračun je v preverjanju (prazniki, ali rok teče od dneva prejema ali od naslednjega dne)</td></tr>
-<tr><td data-label="Zadeva">ZDIJZ: zapisniki sej Mestnega sveta in sveta ČS; dopolnitev 25.&nbsp;11.</td><td data-label="Oddano">24.&nbsp;11.&nbsp;2026</td><td data-label="Stanje do 27. 11. 2026">brez vsebinskega odgovora, 3 dni</td><td data-label="Predpisani rok">20 delovnih dni (ZDIJZ 23); predvidoma do 22.&nbsp;12.&nbsp;2026, točen izračun je v preverjanju</td></tr>
-<tr><td data-label="Zadeva">Časovnica obnove igrišča na Šerkovi</td><td data-label="Oddano">24.&nbsp;11.&nbsp;2026</td><td data-label="Stanje do 27. 11. 2026">vsebinski odgovor OGDP 30.&nbsp;11.&nbsp;2026, 6 dni</td><td data-label="Predpisani rok">15 dni (UUP 17); odgovor je prispel v roku</td></tr>
-<tr><td data-label="Zadeva">Pogoji za pogodbeno pošto (Pošta Slovenije, ni MOL)</td><td data-label="Oddano">25.&nbsp;11.&nbsp;2026, dopolnitev 27.&nbsp;11.&nbsp;2026</td><td data-label="Stanje do 27. 11. 2026">brez odgovora, 2 dni</td><td data-label="Predpisani rok">istega zakonskega roka v tem pregledu nismo potrdili</td></tr>
-</tbody>
-</table></div>
-
-<h3>Odgovori, ki so prispeli v roku 15 dni (izbor)</h3>
-<ul>
-<li>27.&nbsp;3.&nbsp;2026, vprašanje, ali so bili predlogi predstavljeni svetu ČS: odgovor 10.&nbsp;4.&nbsp;2026 (14 dni).</li>
-<li>10.&nbsp;4.&nbsp;2026, prošnja za pisni zapis obravnave: odgovor 24.&nbsp;4.&nbsp;2026 (14 dni).</li>
-<li>24.&nbsp;11.&nbsp;2026, časovnica obnove igrišča Šerkova–Majaronova: odgovor OGDP 30.&nbsp;11.&nbsp;2026 (6 dni).</li>
-<li>27.&nbsp;7.&nbsp;2026, predlogi za mrežo na igrišču na Mislejevi: odgovor Oddelka za šport 30.&nbsp;7.&nbsp;2026 (3 dni).</li>
-<li>8.&nbsp;9.&nbsp;2026, vprašanje o obsegu del na Mislejevi: odgovor 9.&nbsp;9.&nbsp;2026 (1 dan).</li>
-<li>31.&nbsp;10.&nbsp;2026, prošnja Javnemu stanovanjskemu skladu MOL za posredovanje ankete: odgovor 3.&nbsp;11.&nbsp;2026 (3 dni).</li>
-<li>Avgust in september 2026, vprašanja o Domu: 1 do 3 dni, glej zgoraj.</li>
-</ul>
-<p>Na portalu Pobude meščanov je mediana dni do odgovora v letu 2026 znašala 22 dni (pregled 914 pobud, stanje september 2026). To je nad 15 dnevi iz uredbe, vendar portal sam zavezujočega roka ne določa. Izvedbe na terenu nismo preverjali.</p>
-<p><strong>Predlog za svet ČS.</strong> <span class="oznake"><span class="pristojnost p-sklep">Sklep sveta ČS</span> <span class="pristojnost p-mol">Pobuda za MOL</span></span> Svet ČS lahko predlaga, da MOL na pobude, ki jih posreduje svet ČS, odgovori v določenem roku, na primer 30 dni, in naj odziv spremlja. Za dopise organov že velja 15 dni po 17. členu uredbe; za sklepe ČS v statutu in poslovniku posebnega roka v objavljenih virih nismo našli.</p>
 
 <h2 id="predlogi">Predlogi za svet ČS (na kratko)</h2>
 <p>Pri vsakem predlogu je označena pristojnost. Tako ločimo, kaj lahko svet ČS Bežigrad premakne sam že na naslednji seji (sklep sveta ČS, mala dela, delo odbora ali skupni ogled) in kje je za premik potreben odziv MOL.</p>
