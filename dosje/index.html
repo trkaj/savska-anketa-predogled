@@ -5,1065 +5,323 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Pregled stanja za svetnike ČS Bežigrad, stanje 27. 11. 2026</title>
-<meta name="description" content="Pregled stanja za svetnice in svetnike ČS Bežigrad: anketa prebivalcev Savskega naselja (presek 24. 11. 2026, N = 563, samoizbran spletni vzorec), sklepi sveta, opravljeno delo in predlogi.">
+<meta name="description" content="Kratek pregled stanja za svetnice in svetnike ČS Bežigrad: anketa prebivalcev Savskega naselja (presek 24. 11. 2026, N = 563, samoizbran spletni vzorec), predlogi in odprte zadeve.">
 <meta name="theme-color" content="#0b3d24">
-<meta property="og:title" content="Pregled stanja za svetnike ČS Bežigrad, stanje 27. 11. 2026">
-<meta property="og:description" content="Anketa prebivalcev Savskega naselja (N = 563, samoizbran spletni vzorec), sklepi ČS in predlogi za svet.">
-<meta property="og:type" content="article">
-<meta property="og:locale" content="sl_SI">
-<meta property="og:url" content="https://anketa.savska.org/dosje/">
 <link rel="icon" href="https://anketa.savska.org/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap">
 <style>
-:root { color-scheme: light; }
-html { background: #eef3f0; }
+:root { color-scheme: light; --tinte: #0b3d24; --besedilo: #1c1c1c; --tiho: #5a615c; --crta: #e6ebe8; --zastalo: #b42318; --teku: #c49200; --nic: #8a8e8b; --narejeno: #2d7a4f; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #fff; }
 body {
   font-family: "Source Sans 3", "Segoe UI", "DejaVu Sans", sans-serif;
-  font-size: 17px;
+  font-size: 18px;
   line-height: 1.55;
-  color: #1c2420;
-  max-width: 48rem;
+  color: var(--besedilo);
+  max-width: 40rem;
   margin: 0 auto;
-  padding: 1.25rem 1rem 3.2rem;
-  background: #eef3f0;
+  padding: 1.75rem 1.25rem 3.5rem;
 }
-.webar { font-size: 0.92rem; margin: 0 0 1rem; }
-.webar a { color: #0b3d24; }
-.cover {
-  border-top: 8px solid #0b3d24;
-  border-bottom: 4px solid #f5c400;
-  padding: 0.95rem 1.05rem 1rem;
-  margin-bottom: 1.1rem;
-  display: flex;
-  gap: 0.95rem;
-  align-items: center;
-  background: #fff;
-  border-radius: 0 0 14px 14px;
-  box-shadow: 0 1px 4px rgba(11,61,36,.07);
-}
-.logo { width: 52px; height: 52px; }
-h1 { font-size: 1.55rem; color: #0b3d24; margin: 0 0 0.15rem; line-height: 1.2; }
-.h1sub { font-size: 1.05rem; color: #333; margin: 0; }
-.badge {
-  display: inline-block;
-  background: #f5c400;
-  color: #0b3d24;
-  font-weight: 700;
-  font-size: 0.82rem;
-  padding: 0.22rem 0.6rem;
-  margin-top: 0.45rem;
-  border-radius: 999px;
-}
-.meta { font-size: 0.95rem; color: #444; margin: 0.7rem 0 0.85rem; }
-h2 {
-  font-size: 1.25rem;
-  color: #0b3d24;
-  margin: 1.5rem 0 0.45rem;
-  border-bottom: 2px solid #f5c400;
-  padding-bottom: 0.15rem;
-}
-h3 { font-size: 1.05rem; color: #0b3d24; margin: 0.85rem 0 0.3rem; }
-p { margin: 0.35rem 0 0.55rem; }
-a { color: #0b3d24; }
-ul, ol { margin: 0.35rem 0 0.7rem; padding-left: 1.3rem; }
-li { margin: 0.28rem 0; }
-.scroll {
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
-  margin: 0.6rem 0 1rem;
-}
-table {
-  border-collapse: collapse;
-  width: 100%;
-  min-width: 36rem;
-  font-size: 0.95rem;
-}
-th, td {
-  border-bottom: 1px solid #dce6df;
-  padding: 0.45rem 0.5rem;
-  text-align: left;
-  vertical-align: top;
-}
-th { background: #f4f7f5; color: #0b3d24; font-weight: 700; }
-.scroll table { background: #fff; border-radius: 10px; box-shadow: 0 1px 3px rgba(11,61,36,.05); }
-tr:target td { background: #fff8d6; }
-.stanje {
-  display: inline-block;
-  font-weight: 700;
-  font-size: 0.78rem;
-  padding: 0.12rem 0.45rem;
-  border-radius: 999px;
-  white-space: nowrap;
-}
-.s-narejeno { background: #c9e8cf; color: #0b3d24; }
-.s-teku { background: #ffe9a6; color: #5c4500; }
-.s-zastalo { background: #f7c9c9; color: #8a1515; }
-.s-nic { background: #e8e8e8; color: #444; }
-details.tema {
-  border: 1px solid #dce6df;
-  border-radius: 10px;
-  margin: 0.65rem 0;
-  background: #fff;
-  box-shadow: 0 1px 3px rgba(11,61,36,.05);
-}
-details.tema > summary {
-  cursor: pointer;
-  list-style: none;
-  padding: 0.65rem 0.75rem;
-  font-weight: 700;
-  color: #0b3d24;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem 0.7rem;
-  align-items: center;
-}
-details.tema > summary::-webkit-details-marker { display: none; }
-details.tema > summary::before { content: "▸ "; color: #0b3d24; }
-details.tema[open] > summary::before { content: "▾ "; }
-details.tema .telo { padding: 0 0.85rem 0.85rem; }
-details.tema .telo h3 { font-size: 0.95rem; margin-top: 0.7rem; }
-.tl { width: 100%; min-width: 0; font-size: 0.92rem; }
-.foot { font-size: 0.9rem; color: #444; margin-top: 1.6rem; border-top: 2px solid #f5c400; padding-top: 0.7rem; }
-@media (max-width: 40rem) {
-  body { font-size: 16px; padding: 1rem 0.75rem 2.5rem; }
-  h1 { font-size: 1.35rem; }
-  table { font-size: 0.88rem; }
-}
-
-.uvod { font-size: 1.08rem; margin: 0.85rem 0 1rem; line-height: 1.45; }
-.cakamo {
-  background: #fffdf5;
-  border: 2px solid #f5c400;
-  border-radius: 8px;
-  padding: 0.85rem 1rem 0.95rem;
-  margin: 1rem 0 1.5rem;
-}
-.cakamo h2 { margin: 0 0 0.45rem; font-size: 1.15rem; }
-.cakamo ol { margin: 0.2rem 0 0; padding-left: 1.25rem; }
-.cakamo li { margin: 0.35rem 0; }
-.cakamo .dni { font-weight: 800; color: #8a1515; }
-@media (max-width: 40rem) {
-  .scroll { overflow: visible; }
-  table.kartice { display: block; width: 100%; min-width: 0; }
-  .kartice thead { display: none; }
-  .kartice tbody { display: block; width: 100%; }
-  .kartice tr {
-    display: block;
-    width: 100%;
-    box-sizing: border-box;
-    margin: 0 0 0.8rem;
-    padding: 0.55rem 0.75rem 0.35rem;
-    border: 1px solid #dce6df;
-    border-radius: 8px;
-    background: #fff;
-    box-shadow: 0 1px 2px rgba(11,61,36,.06);
-  }
-  .kartice td {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    gap: 0.75rem;
-    border: 0;
-    border-bottom: 1px solid #eef2ef;
-    padding: 0.38rem 0;
-    text-align: right;
-  }
-  .kartice td:last-child { border-bottom: 0; }
-  .kartice td::before {
-    content: attr(data-label);
-    font-weight: 650;
-    color: #0b3d24;
-    text-align: left;
-    flex: 0 0 38%;
-  }
-}
-
-.pristojnost {
-  display: inline-block;
-  font-weight: 700;
-  font-size: 0.72rem;
-  letter-spacing: 0.01em;
-  padding: 0.14rem 0.5rem;
-  border-radius: 999px;
-  white-space: nowrap;
-  line-height: 1.3;
-  margin: 0 0.15rem 0.2rem 0;
-  vertical-align: middle;
-}
-.p-sklep { background: #c9e8cf; color: #0b3d24; }
-.p-mala { background: #cfeae3; color: #0a4a3c; }
-.p-mol { background: #fde8c8; color: #6a3b00; }
-.p-ogled { background: #d9e4fb; color: #0b2a6b; }
-.oznake { display: block; margin: 0 0 0.28rem; }
-.predlogi { padding-left: 1.3rem; }
-.predlogi li { margin: 0.7rem 0; }
-.zmage {
-  background: #f3faf7;
-  border: 2px solid #7eb892;
-  border-radius: 8px;
-  padding: 0.85rem 1rem 0.95rem;
-  margin: 1rem 0 1.5rem;
-}
-.zmage h2 { margin: 0 0 0.45rem; font-size: 1.15rem; color: #0b3d24; }
-.zmage ol { margin: 0.25rem 0 0; padding-left: 1.25rem; }
-.zmage li { margin: 0.45rem 0; }
-.sodelovanje {
-  background: #f6faf8;
-  border: 1px solid #c5d9cc;
-  border-left: 4px solid #0b3d24;
-  border-radius: 8px;
-  padding: 0.85rem 1rem 0.2rem;
-  margin: 1.4rem 0 1.6rem;
-}
-.sodelovanje h2 { margin: 0 0 0.5rem; }
-.legenda-pristojnost { margin: 0.4rem 0 0.8rem; }
-
-.uvod { font-size: 1.1rem; margin: 0.2rem 0 1rem; line-height: 1.5; }
-.kpi-mreza {
+a { color: var(--tinte); }
+.webar { font-size: 0.88rem; color: var(--tiho); margin: 0 0 2rem; }
+.webar a { color: var(--tinte); text-decoration: none; }
+.webar a:hover { text-decoration: underline; }
+.glava { display: flex; gap: 0.85rem; align-items: flex-start; margin: 0 0 1.1rem; }
+.glava img { width: 44px; height: 44px; margin-top: 0.15rem; }
+h1 { font-size: 1.55rem; font-weight: 750; line-height: 1.2; color: var(--tinte); margin: 0 0 0.2rem; letter-spacing: -0.02em; }
+.podnaslov { margin: 0; color: var(--tiho); font-size: 0.98rem; }
+.uvod { font-size: 1.12rem; margin: 0 0 1.75rem; line-height: 1.5; }
+.kpi {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 0.7rem;
-  margin: 0 0 1.15rem;
+  gap: 1.1rem 1rem;
+  margin: 0 0 2.4rem;
+  padding: 0 0 2.1rem;
+  border-bottom: 1px solid var(--crta);
 }
-.kpi {
-  background: #fff;
-  border: 1px solid #dce6df;
-  border-top: 4px solid #0b3d24;
-  border-radius: 12px;
-  padding: 0.75rem 0.8rem 0.7rem;
-  box-shadow: 0 1px 3px rgba(11,61,36,.07);
-  min-width: 0;
-}
-.kpi-posta { border-top-color: #d4a017; }
-.kpi-zemljevid { border-top-color: #1e5a8a; }
-.kpi-cakaje { border-top-color: #b42318; }
-.kpi .stevilo {
+.kpi b {
   display: block;
-  font-size: 1.7rem;
+  font-size: 2rem;
   font-weight: 800;
-  color: #0b3d24;
-  line-height: 1.1;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  color: var(--tinte);
   font-variant-numeric: tabular-nums;
 }
-.kpi-cakaje .stevilo { color: #8a1515; }
-.kpi .opis { display: block; font-size: 0.8rem; line-height: 1.35; color: #3d4a44; margin: 0.3rem 0 0; }
-.graf-prioritet {
-  background: #fff;
-  border: 1px solid #dce6df;
-  border-radius: 12px;
-  padding: 0.95rem 1rem 1rem;
-  margin: 0.9rem 0 1.4rem;
-  box-shadow: 0 1px 3px rgba(11,61,36,.07);
+.kpi.dolgo b { color: var(--zastalo); }
+.kpi span { display: block; font-size: 0.82rem; line-height: 1.35; color: var(--tiho); margin-top: 0.3rem; }
+h2 {
+  font-size: 1.12rem;
+  font-weight: 750;
+  color: var(--tinte);
+  margin: 0 0 0.85rem;
+  letter-spacing: -0.01em;
 }
-.graf-prioritet h2 { margin-top: 0; }
-.graf-legenda { display: flex; flex-wrap: wrap; gap: 0.4rem 0.9rem; margin: 0.15rem 0 0.75rem; font-size: 0.85rem; color: #444; }
-.graf-legenda span { display: inline-flex; align-items: center; gap: 0.35rem; }
-.graf-legenda i {
-  display: inline-block; width: 0.75rem; height: 0.75rem; border-radius: 2px;
-}
-.bars { list-style: none; margin: 0; padding: 0; }
-.bars li {
+section { margin: 0 0 2.4rem; }
+.legenda { font-size: 0.85rem; color: var(--tiho); margin: 0 0 0.85rem; display: flex; flex-wrap: wrap; gap: 0.35rem 1rem; }
+.pika { display: inline-block; width: 0.55rem; height: 0.55rem; border-radius: 50%; margin-right: 0.28rem; vertical-align: middle; }
+.p-zastalo { background: var(--zastalo); }
+.p-teku { background: var(--teku); }
+.p-nic { background: var(--nic); }
+.p-narejeno { background: var(--narejeno); }
+.stolpci { list-style: none; margin: 0; padding: 0; }
+.stolpci li {
   display: grid;
-  grid-template-columns: 11.5rem minmax(0, 1fr) auto;
-  gap: 0.45rem 0.65rem;
+  grid-template-columns: 10.5rem minmax(0,1fr) auto;
+  gap: 0.4rem 0.7rem;
   align-items: center;
   margin: 0;
-  padding: 0.22rem 0;
+  padding: 0.28rem 0;
 }
-.bars a.bar-ime { color: #0b3d24; text-decoration: none; font-weight: 650; font-size: 0.9rem; line-height: 1.25; }
-.bars a.bar-ime:hover { text-decoration: underline; }
-.bar-proga { height: 0.72rem; background: #e8eee9; border-radius: 999px; overflow: hidden; }
-.bar-palica { display: block; height: 100%; border-radius: 999px; }
-.bar-palica.s-zastalo { background: #c4453c; }
-.bar-palica.s-teku { background: #e0a800; }
-.bar-palica.s-nic { background: #8b8f8c; }
-.bar-palica.s-narejeno { background: #2d7a4f; }
-.bar-val { font-size: 0.82rem; font-weight: 700; color: #333; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.bars-posta { margin-top: 0.55rem; padding-top: 0.55rem; border-top: 1px dashed #c5d9cc; }
-.graf-opomba { font-size: 0.85rem; color: #444; margin: 0.65rem 0 0.2rem; }
-.cakamo {
-  background: #fffdf8;
-  border: 1px solid #efd56a;
-  border-radius: 12px;
-  padding: 1rem 1.05rem 1.05rem;
-  margin: 1.1rem 0 1.35rem;
-  box-shadow: 0 1px 3px rgba(11,61,36,.05);
+.stolpci .ime { font-size: 0.95rem; font-weight: 600; color: var(--besedilo); text-decoration: none; }
+.proga { height: 0.45rem; background: #f1f3f2; border-radius: 99px; overflow: hidden; }
+.palica { display: block; height: 100%; border-radius: 99px; }
+.palica.p-zastalo { background: var(--zastalo); }
+.palica.p-teku { background: var(--teku); }
+.palica.p-nic { background: var(--nic); }
+.palica.p-narejeno { background: var(--narejeno); }
+.val { font-size: 0.85rem; font-weight: 650; color: var(--tiho); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.opomba { font-size: 0.85rem; color: var(--tiho); margin: 0.7rem 0 0.25rem; }
+.posta { padding-top: 0.45rem; }
+.predlogi { list-style: none; margin: 0; padding: 0; }
+.predlogi li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.5rem 1rem;
+  align-items: baseline;
+  margin: 0;
+  padding: 0.7rem 0;
+  border-top: 1px solid var(--crta);
 }
-.cakamo h2 { margin: 0 0 0.65rem; font-size: 1.2rem; border-bottom: 0; }
-.cakamo-seznam { list-style: none; margin: 0; padding: 0; }
-.cakamo-seznam li { margin: 0 0 0.95rem; padding: 0; }
-.cakamo-seznam li:last-child { margin-bottom: 0; }
-.cakamo-proga { height: 0.7rem; background: #f3e6c4; border-radius: 999px; overflow: hidden; margin: 0.35rem 0 0.35rem; }
-.cakamo-palica { display: block; height: 100%; background: #b42318; border-radius: 999px; }
-.cakamo .dni { font-weight: 800; color: #8a1515; font-variant-numeric: tabular-nums; }
-.zmage {
-  background: #f4faf6;
-  border: 1px solid #9ec9ae;
-  border-radius: 12px;
-  padding: 1rem 1.05rem 1.05rem;
-  margin: 1rem 0 1.5rem;
-  box-shadow: 0 1px 3px rgba(11,61,36,.05);
+.predlogi li:last-child { border-bottom: 1px solid var(--crta); }
+.predlogi p { margin: 0; }
+.oznaka {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--tiho);
+  white-space: nowrap;
+  text-align: right;
 }
-.zmage h2 { margin: 0 0 0.45rem; font-size: 1.2rem; border-bottom: 0; color: #0b3d24; }
-.zmage-mreza { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin-top: 0.7rem; }
-.zmage-kartica {
-  background: #fff;
-  border: 1px solid #d5e6db;
-  border-radius: 12px;
-  padding: 0.8rem 0.85rem 0.85rem;
-  box-shadow: 0 1px 3px rgba(11,61,36,.05);
-  display: flex;
-  gap: 0.7rem;
-  align-items: flex-start;
-}
-.zmage-ikonica {
-  flex: 0 0 auto;
-  width: 2.35rem;
-  height: 2.35rem;
-  border-radius: 10px;
-  background: #e7f4eb;
-  color: #0b3d24;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  position: relative;
-}
-.zmage-ikonica svg { width: 1.25rem; height: 1.25rem; }
-.zmage-st {
-  position: absolute;
-  top: -0.35rem; right: -0.35rem;
-  width: 1.05rem; height: 1.05rem;
-  border-radius: 999px;
-  background: #0b3d24; color: #fff;
-  font-size: 0.68rem; font-weight: 800;
-  display: flex; align-items: center; justify-content: center;
-}
-.zmage-kartica p { margin: 0.15rem 0 0; font-size: 0.95rem; }
-.timeline { list-style: none; margin: 0.6rem 0 1.3rem; padding: 0 0 0 0.3rem; }
-.timeline li {
-  position: relative;
-  padding: 0 0 1.05rem 1.35rem;
+.cakalnica { list-style: none; margin: 0; padding: 0; }
+.cakalnica li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.5rem 1rem;
+  align-items: baseline;
+  padding: 0.55rem 0;
+  border-top: 1px solid var(--crta);
   margin: 0;
 }
-.timeline li:last-child { padding-bottom: 0.15rem; }
-.timeline li::before {
-  content: "";
-  position: absolute;
-  left: 0.32rem; top: 0.45rem; bottom: -0.15rem;
-  width: 2px; background: #c5d9cc;
+.cakalnica li:last-child { border-bottom: 1px solid var(--crta); }
+.cakalnica .dni { font-weight: 800; font-variant-numeric: tabular-nums; color: var(--zastalo); }
+details.vec {
+  border-top: 1px solid var(--crta);
+  padding: 0.15rem 0;
 }
-.timeline li:last-child::before { display: none; }
-.timeline li.prihodnje::before { background: repeating-linear-gradient(#c5d9cc, #c5d9cc 3px, transparent 3px, transparent 6px); }
-.timeline .tl-pika {
-  position: absolute;
-  left: 0; top: 0.35rem;
-  width: 0.7rem; height: 0.7rem;
-  border-radius: 999px;
-  background: #0b3d24;
-  border: 2px solid #fff;
-  box-shadow: 0 0 0 2px #0b3d24;
-  z-index: 1;
+details.vec + details.vec { border-top: none; }
+details.vec > summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 0.85rem 0;
+  font-weight: 700;
+  color: var(--tinte);
 }
-.timeline li.prihodnje .tl-pika { background: #fff; }
-.timeline time, .timeline .tl-datum {
-  display: block;
-  font-weight: 800;
-  color: #0b3d24;
-  font-size: 0.9rem;
-  margin: 0 0 0.25rem;
-}
-.tl-kartica {
-  background: #fff;
-  border: 1px solid #dce6df;
-  border-radius: 10px;
-  padding: 0.65rem 0.8rem;
-  box-shadow: 0 1px 3px rgba(11,61,36,.05);
-}
-.tl-kartica p { margin: 0; }
-.pristojnost {
-  background-repeat: no-repeat;
-  background-position: 0.4rem 50%;
-  background-size: 0.78rem 0.78rem;
-  padding-left: 1.4rem;
-}
-.p-sklep { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%230b3d24' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='2' width='10' height='12' rx='1.5'/%3E%3Cpath d='M5.5 8.3l1.7 1.7 3.4-3.7'/%3E%3C/svg%3E"); }
-.p-mala { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%230a4a3c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 11h12M4 11V8h8v3M6 8V6a2 2 0 0 1 4 0v2'/%3E%3C/svg%3E"); }
-.p-mol { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%236a3b00' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 13V7l5-4 5 4v6H3z'/%3E%3Cpath d='M7 13v-3h2v3'/%3E%3C/svg%3E"); }
-.p-ogled { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%230b2a6b' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='8' cy='6.2' r='2.2'/%3E%3Cpath d='M8 8.4c2.5 0 4.5 1.3 4.5 2.4V13H3.5v-2.2C3.5 9.7 5.5 8.4 8 8.4z'/%3E%3C/svg%3E"); }
-.legenda-pristojnost .oznake { display: inline-block; margin: 0 0.35rem 0.25rem 0; }
-.koledar-ovoj, #koledar + p { }
-#koledar + p { margin-bottom: 0.4rem; }
+details.vec > summary::-webkit-details-marker { display: none; }
+details.vec > summary::before { content: "▸ "; color: var(--tiho); font-weight: 400; }
+details.vec[open] > summary::before { content: "▾ "; }
+details.vec .telo { padding: 0 0 1.2rem; color: #333; }
+details.vec .telo h3 { font-size: 1rem; margin: 1rem 0 0.25rem; color: var(--tinte); }
+details.vec .telo p { margin: 0 0 0.65rem; font-size: 0.98rem; }
+details.vec .telo ul { margin: 0.2rem 0 0.7rem; padding-left: 1.15rem; }
+.mapa { max-width: 100%; height: auto; border-radius: 4px; margin: 0.4rem 0; }
+.noga { font-size: 0.88rem; color: var(--tiho); margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--crta); }
 @media (max-width: 40rem) {
-  .kpi-mreza { grid-template-columns: 1fr 1fr; gap: 0.55rem; }
-  .kpi .stevilo { font-size: 1.45rem; }
-  .bars li { grid-template-columns: 1fr auto; }
-  .bars a.bar-ime { grid-column: 1 / -1; }
-  .zmage-mreza { grid-template-columns: 1fr; }
+  body { font-size: 17px; padding: 1.25rem 1rem 2.8rem; }
+  h1 { font-size: 1.35rem; }
+  .kpi { grid-template-columns: 1fr 1fr; gap: 1.2rem 0.9rem; }
+  .kpi b { font-size: 1.7rem; }
+  .stolpci li { grid-template-columns: 1fr auto; }
+  .stolpci .ime { grid-column: 1 / -1; }
+  .predlogi li, .cakalnica li { grid-template-columns: 1fr; gap: 0.15rem; }
+  .oznaka, .cakalnica .dni { text-align: left; }
 }
 </style>
 </head>
 <body>
-<p class="webar" style="margin-bottom:0.85rem"><a href="https://anketa.savska.org/">savska.org</a> · <a href="https://anketa.savska.org/pregled/">Pregled ankete</a> · <a href="https://anketa.savska.org/zapisnik/">Savski zapisnik</a> · <a href="https://anketa.savska.org/">Anketa</a></p>
+<p class="webar"><a href="https://anketa.savska.org/">savska.org</a> · <a href="https://anketa.savska.org/pregled/">Pregled ankete</a> · <a href="https://anketa.savska.org/zapisnik/">Savski zapisnik</a></p>
 
-<div class="cover">
-  <img class="logo" src="https://anketa.savska.org/pregled/logo.png" alt="">
+<header class="glava">
+  <img src="https://anketa.savska.org/pregled/logo.png" alt="">
   <div>
-    <h1>Pregled stanja za svetnike ČS Bežigrad, stanje 27. 11. 2026</h1>
-    <p class="h1sub">Savsko naselje in Bežigrad — anketa, sklepi in predlogi</p>
-    <span class="badge">Anketa: presek 24. 11. 2026 · N = 563 · samoizbran spletni vzorec</span>
+    <h1>Pregled stanja za svetnike ČS Bežigrad</h1>
+    <p class="podnaslov">Savsko naselje · stanje 27. 11. 2026</p>
+  </div>
+</header>
+
+<p class="uvod">Pregled zbira, kaj prebivalci Savskega naselja odpirajo in kje stvari stojijo. Predlagamo, da svet ČS Bežigrad te točke obravnava na eni od prihodnjih sej.</p>
+
+<div class="kpi" aria-label="Ključne številke">
+  <div>
+    <b>563</b>
+    <span>odgovorov v anketi (do 24. 11. 2026, priložnostni vzorec)</span>
+  </div>
+  <div>
+    <b>79&nbsp;%</b>
+    <span>pogreša pošto (353 od 445)</span>
+  </div>
+  <div>
+    <b>97</b>
+    <span>parcel na <a href="https://anketa.savska.org/dosje/zemljevid/">zemljevidu ZVEtL</a></span>
+  </div>
+  <div class="dolgo">
+    <b>1.144</b>
+    <span>dni najdaljšega čakanja (sklep 7/6)</span>
   </div>
 </div>
 
-<p class="uvod">Pregled zbira, kaj prebivalci Savskega naselja odpirajo in kje stvari stojijo; predlagamo, da svet ČS Bežigrad teh 8 točk obravnava na eni od prihodnjih sej. Točke so v razdelku <a href="#predlogi">Predlogi za svet</a>.</p>
+<section>
+  <h2>Glavne prioritete</h2>
+  <p class="legenda">
+    <span><i class="pika p-zastalo"></i>zastalo</span>
+    <span><i class="pika p-teku"></i>v teku</span>
+    <span><i class="pika p-nic"></i>še nič</span>
+  </p>
+  <ul class="stolpci">
+    <li><span class="ime">Parkiranje</span><span class="proga"><span class="palica p-zastalo" style="width:75%"></span></span><span class="val">75&nbsp;% (422)</span></li>
+    <li><span class="ime">Promet skozi naselje</span><span class="proga"><span class="palica p-zastalo" style="width:59%"></span></span><span class="val">59&nbsp;% (330)</span></li>
+    <li><span class="ime">Igle in droge, varnost</span><span class="proga"><span class="palica p-teku" style="width:36%"></span></span><span class="val">36&nbsp;% (203)</span></li>
+    <li><span class="ime">Več klopi</span><span class="proga"><span class="palica p-zastalo" style="width:33%"></span></span><span class="val">33&nbsp;% (183)</span></li>
+    <li><span class="ime">Čistoča</span><span class="proga"><span class="palica p-teku" style="width:29%"></span></span><span class="val">29&nbsp;% (165)</span></li>
+    <li><span class="ime">Drevesa in zelenice</span><span class="proga"><span class="palica p-zastalo" style="width:22%"></span></span><span class="val">22&nbsp;% (125)</span></li>
+    <li><span class="ime">Boljši zrak</span><span class="proga"><span class="palica p-nic" style="width:20%"></span></span><span class="val">20&nbsp;% (113)</span></li>
+    <li><span class="ime">Dom skupnosti</span><span class="proga"><span class="palica p-zastalo" style="width:20%"></span></span><span class="val">20&nbsp;% (112)</span></li>
+  </ul>
+  <p class="opomba">Pošta je ločena, ker je imenovalec drugačen (353 od 445, ki so odgovorili, česa v naselju manjka).</p>
+  <ul class="stolpci posta">
+    <li><span class="ime">Pošta v naselju</span><span class="proga"><span class="palica p-teku" style="width:79%"></span></span><span class="val">79&nbsp;% (353 od 445)</span></li>
+  </ul>
+</section>
 
-<div class="kpi-mreza" aria-label="Ključne številke pregleda">
-  <div class="kpi">
-    <span class="stevilo">563</span>
-    <span class="opis">veljavnih odgovorov v anketi (priložnostni / samoizbran spletni vzorec, do 24.&nbsp;11.&nbsp;2026)</span>
+<section>
+  <h2>Kaj predlagamo svetu ČS</h2>
+  <ol class="predlogi">
+    <li>
+      <p>Svet predlaga MOL, da skupaj s Pošto Slovenije preveri možnost pogodbene pošte v Savskem naselju.</p>
+      <span class="oznaka">Sklep sveta ČS · Pobuda za MOL</span>
+    </li>
+    <li>
+      <p>Linhartova: stališče sveta, zahteva po meritvah in pisno poročilo MOL o odprtih sklepih (tudi 7/6).</p>
+      <span class="oznaka">Sklep sveta ČS · Pobuda za MOL</span>
+    </li>
+    <li>
+      <p>Dom na Belokranjski 6: časovnica odločitve o prenovi in skupnostni prostor.</p>
+      <span class="oznaka">Pobuda za MOL</span>
+    </li>
+    <li>
+      <p>Dodatne klopi na zemljiščih MOL in priprava predlogov za spomladanski poziv za mala dela.</p>
+      <span class="oznaka">Mala dela ČS</span>
+    </li>
+    <li>
+      <p>Kratka točka o prioritetah ankete na dnevnem redu in 45-minutni terenski obhod z odbori.</p>
+      <span class="oznaka">Sklep sveta ČS · Odbor / obhod</span>
+    </li>
+  </ol>
+</section>
+
+<section>
+  <h2>Kje najdlje stoji</h2>
+  <ul class="cakalnica">
+    <li><span>Sklep 7/6 (predstavitev ureditve na svetu ČS)</span><span class="dni">1.144 dni</span></li>
+    <li><span>Dom skupnosti, Belokranjska 6</span><span class="dni">994 dni</span></li>
+    <li><span>Pripombe k OPPN 16</span><span class="dni">210 dni</span></li>
+    <li><span>Meritve pretočnosti, Linhartova</span><span class="dni">175 dni</span></li>
+  </ul>
+</section>
+
+<details class="vec">
+  <summary>Vse ostale teme iz ankete</summary>
+  <div class="telo">
+    <p>Samoizbran spletni vzorec, N = 563, presek 24. 11. 2026. Vprašanje dovoljuje več izbir.</p>
+    <p><strong>Skupen koledar — 19&nbsp;% (107), v teku.</strong> Nova tema iz ankete; na portalu pobud ni. Deluje Savski zapisnik. Sklep 4/4 o posvetovalni skupini.</p>
+    <p><strong>Igrišča in mladi — 18&nbsp;%, v teku.</strong> Sklep 5/6 (igrala) je bil izveden 2025. MOL je za Dnevnik 24. 11. 2026 navedel, da bo igrišče ob Šerkovi obnovljeno leta 2027; lastništvo zemljišča še ni urejeno.</p>
+    <p><strong>Hrup — 16&nbsp;% (88), še nič.</strong> Povezano s prometom in igrišči. Na portalu je 28 pobud; mediana odgovora 9 dni.</p>
+    <p><strong>Stanovanja brez dvigala — 14&nbsp;% (81), še nič.</strong> Nova tema iz ankete. ČS dvigal v zasebnih stavbah ne more financirati.</p>
+    <p><strong>Druženje za starejše — 9&nbsp;% (48), še nič.</strong> Nova tema iz ankete. Povezano s pošto, Domom in dostopnostjo.</p>
+    <p><strong>Zdravstvene storitve — 7&nbsp;% (42), še nič.</strong> Svet o tem še ni odločal.</p>
   </div>
-  <div class="kpi kpi-posta">
-    <span class="stevilo">79&nbsp;%</span>
-    <span class="opis">pogreša pošto v naselju (353 od 445, ki so odgovorili, česa v naselju manjka)</span>
+</details>
+
+<details class="vec">
+  <summary>Podrobno po temah</summary>
+  <div class="telo">
+    <h3>Parkiranje — 75&nbsp;% (422), zastalo</h3>
+    <p>Najpogosteje izbrana tema. Ureditev kot »katastrofa« ali »slabo« je ocenilo 311 od 499. Sklepa ČS 2/15 in 3/22. Svet lahko predlaga MOL cono rezidentskega parkiranja; ČS tega ne more financirati (Statut MOL, 61. člen).</p>
+    <h3>Promet skozi naselje in Linhartova — 59&nbsp;% (330), zastalo</h3>
+    <p>Težavo kot »skoraj vsak dan« je označilo 246. Sklepi 7/6, 5/14 in 3/9. MOL je 5. 6. 2026, po 19 dneh, navedel, da veljavna ureditev ostaja v veljavi. Pisnega odgovora na prošnjo za meritve ni bilo.</p>
+    <h3>Igle in droge, varnost — 36&nbsp;% (203), v teku</h3>
+    <p>Tema je v letnih prioritetah ČS za policijo. Na portalu je 13 pobud; mediana odgovora 7 dni.</p>
+    <h3>Več klopi — 33&nbsp;% (183), zastalo</h3>
+    <p>Na portalu je 19 pobud; mediana odgovora 13 dni. Nove klopi na zemljišču MOL lahko svet predlaga kot mala dela ČS.</p>
+    <h3>Čistoča — 29&nbsp;% (165), v teku</h3>
+    <p>Za dan čiščenja se je izreklo 489 od 550. Sklep 9/8; akcija 29. 11. 2026 je zaradi vremena odpadla.</p>
+    <h3>Drevesa in zelenice — 22&nbsp;% (125), zastalo</h3>
+    <p>Sklep 2/7 (Matjažev park); sadike ČS 2022 in 2023. Na portalu je 224 pobud; mediana odgovora 6 dni.</p>
+    <h3>Boljši zrak — 20&nbsp;% (113), še nič</h3>
+    <p>Tema je povezana s prometom in zelenjem. Svet o njej kot samostojni točki še ni odločal.</p>
+    <h3>Dom skupnosti, Belokranjska 6 — 20&nbsp;% (112), zastalo</h3>
+    <p>Pobudnik od prve zahteve 8. 3. 2024 čaka 994 dni; vmesni odgovori so bili, časovnice odločitve ni. MOL je v odgovoru navedel, da povsem brezplačna raba prostorov ni predvidena.</p>
+    <h3>Pošta — 79&nbsp;% (353 od 445), v teku</h3>
+    <p>Dopisovanje s Pošto Slovenije teče od 9. 10. 2026. Svet lahko predlaga pogodbeno pošto, plačati storitve pa ne more (Statut MOL, 61. člen).</p>
+    <h3>Upravniki in zemljišča, v teku</h3>
+    <p>Na zemljevidu je označenih 97 parcel, kjer je lastništvo pogosta ovira. Svet lahko MOL predlaga sistemsko ureditev zemljišč pod bloki; lastništva ČS ne more urediti sama.</p>
+    <h3>Kolinska, v teku</h3>
+    <p>Mestni svet MOL je 28. 9. 2026 sprejel sklep o lokacijski preveritvi (UL RS 1560/2026). Svet lahko zahteva seznanitev z elaboratom.</p>
   </div>
-  <div class="kpi kpi-zemljevid">
-    <span class="stevilo">97</span>
-    <span class="opis">parcel na javnem <a href="https://anketa.savska.org/dosje/zemljevid/">zemljevidu ZVEtL</a></span>
+</details>
+
+<details class="vec">
+  <summary>Kaj smo naredili, ZDIJZ in roki odgovorov</summary>
+  <div class="telo">
+    <p>Zahteve po ZDIJZ v standardnem formatu so bile poslane 18., 24. in 25. 11. 2026 (glavna pisarna MOL in ČS Bežigrad). Do 27. 11. 2026 so prispela potrdila o prejemu; vsebinskega odgovora še ni. Zakonski rok 20 delovnih dni še teče.</p>
+    <p>Za odgovor na dopis velja 15 dni (17. člen Uredbe o upravnem poslovanju). Za sklepe ČS v Statutu MOL in poslovniku Mestnega sveta v objavljenih virih nismo našli posebnega roka.</p>
+    <p>Najdaljša čakanja do 27. 11. 2026: sklep 7/6 od 10. 10. 2023 (1.144 dni; ali je predstavitev pozneje potekala, je v preverjanju), Dom od 8. 3. 2024 (994 dni), pripombe k OPPN 16 od 1. 5. 2026 (210 dni, v pregledani pošti vsebinskega odgovora nismo odprli), meritve o Linhartovi od 5. 6. 2026 (175 dni, samo avtomatska povratnica).</p>
+    <p>27. 11. 2026 sta bila objavljena javni pregled stanja in <a href="https://anketa.savska.org/dosje/zemljevid/">zemljevid 97 parcel</a>.</p>
   </div>
-  <div class="kpi kpi-cakaje">
-    <span class="stevilo">1.144</span>
-    <span class="opis">dni najdaljšega čakanja na izvedbo sklepa (sklep 7/6, do 27.&nbsp;11.&nbsp;2026)</span>
+</details>
+
+<details class="vec">
+  <summary>Zemljevid ZVEtL</summary>
+  <div class="telo">
+    <p>Na zemljevidu je označenih 97 parcel, kjer je lastništvo zemljišč (ZVEtL) pogosta ovira za parkirišča, klopi, zelenice in igrišča.</p>
+    <p><a href="https://anketa.savska.org/dosje/zemljevid/"><img class="mapa" src="https://anketa.savska.org/dosje/zemljevid/pregled.png" alt="Predogled zemljevida: 97 označenih parcel v Savskem naselju" width="800" height="500"></a></p>
+    <p><a href="https://anketa.savska.org/dosje/zemljevid/">Odpri zemljevid 97 parcel</a></p>
   </div>
-</div>
-<p class="meta">Številke ankete so iz izvoza z dnem preseka <strong>24. 11. 2026</strong> (zadnja veljavna oddaja 23. 11. 2026). Veljavnih odgovorov je <strong>N = 563</strong> (560 po spletu, 3 na papirju). Gre za <strong>samoizbran spletni vzorec</strong>, ne za sliko vseh prebivalcev. Vprašanje o temah dovoljuje več izbir. Pri odstotkih je navedeno tudi število odgovorov.</p>
-
-<h2>Povzetek</h2>
-<ul>
-  <li>V anketi so prebivalci najpogosteje izbrali <strong>parkiranje (75&nbsp;%, 422 od 563)</strong> in <strong>promet skozi naselje (59&nbsp;%, 330)</strong>. Pošto pogreša <strong>79&nbsp;%</strong> tistih, ki so odgovorili, česa v naselju manjka (353 od 445).</li>
-  <li>Svet ČS Bežigrad lahko <strong>MOL predlaga, da skupaj s Pošto Slovenije preveri možnost pogodbene pošte</strong> v Savskem naselju. Svet lahko pobudo poda, plačati storitve pa ne more (finančni načrt ČS je del proračuna MOL, Statut MOL, 61. člen).</li>
-  <li>Pri igrišču ob Šerkovi ulici je MOL 24. 11. 2026 za Dnevnik navedel, da bo igrišče <strong>obnovljeno prihodnje leto (2027)</strong>. Lastništvo zemljišča pod igriščem še ni urejeno.</li>
-  <li>Za Dom skupnosti na Belokranjski 6 MOL še nima časovnice odločitve o prenovi ali novogradnji; povsem brezplačna raba prostorov po navedbi MOL ni predvidena.</li>
-  <li>Na zemljevidu je označenih <strong>97 parcel</strong>, kjer je lastništvo zemljišč (ZVEtL) pogosta ovira za parkirišča, klopi, zelenice in igrišča. Zemljevid: <a href="https://anketa.savska.org/dosje/zemljevid/">anketa.savska.org/dosje/zemljevid/</a>.</li>
-</ul>
-
-<figure class="graf-prioritet" id="graf-prioritet">
-<h2>Prioritete v anketi</h2>
-<p class="graf-opomba" style="margin-top:0">Delež tistih, ki so temo izbrali (samoizbran spletni vzorec, N = 563, presek 24.&nbsp;11.&nbsp;2026). Barva palice pomeni stanje teme. Vprašanje dovoljuje več izbir.</p>
-<p class="graf-legenda">
-  <span><i class="s-zastalo" style="background:#c4453c"></i> zastalo</span>
-  <span><i class="s-teku" style="background:#e0a800"></i> v teku</span>
-  <span><i class="s-nic" style="background:#8b8f8c"></i> še nič</span>
-  <span><i class="s-narejeno" style="background:#2d7a4f"></i> narejeno</span>
-</p>
-<ul class="bars">
-<li><a class="bar-ime" href="#parkiranje">Parkiranje</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-zastalo" style="width:75%"></span></span><span class="bar-val">75&nbsp;% (422)</span></li><li><a class="bar-ime" href="#promet">Promet skozi naselje</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-zastalo" style="width:59%"></span></span><span class="bar-val">59&nbsp;% (330)</span></li><li><a class="bar-ime" href="#varnost">Igle in droge, varnost</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-teku" style="width:36%"></span></span><span class="bar-val">36&nbsp;% (203)</span></li><li><a class="bar-ime" href="#klopi">Več klopi</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-zastalo" style="width:33%"></span></span><span class="bar-val">33&nbsp;% (183)</span></li><li><a class="bar-ime" href="#cistoca">Čistoča in pasji iztrebki</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-teku" style="width:29%"></span></span><span class="bar-val">29&nbsp;% (165)</span></li><li><a class="bar-ime" href="#drevesa">Drevesa in zelenice</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-zastalo" style="width:22%"></span></span><span class="bar-val">22&nbsp;% (125)</span></li><li><a class="bar-ime" href="#zrak">Boljši zrak</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-nic" style="width:20%"></span></span><span class="bar-val">20&nbsp;% (113)</span></li><li><a class="bar-ime" href="#dom">Dom skupnosti</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-zastalo" style="width:20%"></span></span><span class="bar-val">20&nbsp;% (112)</span></li><li><a class="bar-ime" href="#koledar">Skupen koledar</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-teku" style="width:19%"></span></span><span class="bar-val">19&nbsp;% (107)</span></li><li><a class="bar-ime" href="#igrisca">Igrišča in mladi</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-teku" style="width:18%"></span></span><span class="bar-val">18&nbsp;%</span></li><li><a class="bar-ime" href="#hrup">Hrup</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-nic" style="width:16%"></span></span><span class="bar-val">16&nbsp;% (88)</span></li><li><a class="bar-ime" href="#dvigala">Stanovanja brez dvigala</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-nic" style="width:14%"></span></span><span class="bar-val">14&nbsp;% (81)</span></li><li><a class="bar-ime" href="#starejsi">Druženje za starejše</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-nic" style="width:9%"></span></span><span class="bar-val">9&nbsp;% (48)</span></li><li><a class="bar-ime" href="#zdravstvo">Zdravstvene storitve</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-nic" style="width:7%"></span></span><span class="bar-val">7&nbsp;% (42)</span></li>
-</ul>
-<p class="graf-opomba">Pošta je prikazana ločeno, ker je imenovalec drugačen: odgovor na vprašanje, česa v naselju manjka (353 od 445).</p>
-<ul class="bars bars-posta">
-<li><a class="bar-ime" href="#posta">Pošta v naselju</a><span class="bar-proga" aria-hidden="true"><span class="bar-palica s-teku" style="width:79%"></span></span><span class="bar-val">79&nbsp;% (353 od 445)</span></li>
-</ul>
-</figure>
-
-
-
-<div class="cakamo" id="najdlje">
-<h2>Najdlje čakamo</h2>
-<ol class="cakamo-seznam">
-<li>
-<p><strong>Sklep 7/6</strong> (predstavitev ureditve na svetu ČS): od 10.&nbsp;10.&nbsp;2023, <span class="dni">1144 dni</span> do 27.&nbsp;11.&nbsp;2026. V pregledu odgovor ni potrjen; ali je predstavitev pozneje potekala, je v preverjanju. <a href="#roki">Roki</a></p>
-<div class="cakamo-proga" role="img" aria-label="1144 dni čakanja, najdaljši prikazani rok"><span class="cakamo-palica" style="width:100%"></span></div>
-</li>
-<li>
-<p><strong>Dom skupnosti:</strong> pri Domu skupnosti pobudnik od prve zahteve 8.&nbsp;3.&nbsp;2024 čaka <span class="dni">994 dni</span>; vmesni odgovori so bili, časovnice odločitve ni. <a href="#dom">razdelek</a> · <a href="#roki">roki</a></p>
-<div class="cakamo-proga" role="img" aria-label="994 dni čakanja"><span class="cakamo-palica" style="width:86.9%"></span></div>
-</li>
-<li>
-<p><strong>Pripombe k OPPN 16</strong> (Oddelek za urejanje prostora): od 1.&nbsp;5.&nbsp;2026, če odgovora ni, <span class="dni">210 dni</span>. V pregledani pošti vsebinskega odgovora nismo odprli; ali je odgovor prispel, je v preverjanju. <a href="#roki">Roki</a></p>
-<div class="cakamo-proga" role="img" aria-label="210 dni čakanja"><span class="cakamo-palica" style="width:18.4%"></span></div>
-</li>
-<li>
-<p><strong>Meritve pretočnosti (Linhartova):</strong> od 5.&nbsp;6.&nbsp;2026 samo avtomatska povratnica, <span class="dni">175 dni</span>, predpisani rok 15 dni je prekoračen. <a href="#promet">razdelek</a></p>
-<div class="cakamo-proga" role="img" aria-label="175 dni čakanja"><span class="cakamo-palica" style="width:15.3%"></span></div>
-</li>
-</ol>
-</div>
-
-<div class="zmage" id="zmage">
-<h2>Hitre zmage (30–90 dni)</h2>
-<p>To so konkretni, razmeroma poceni koraki, ki jih lahko svet ali odbor ČS odpre kmalu, ne da bi čakal na večje odločitve MOL. Izhajajo iz že zbranih dejstev v tem pregledu.</p>
-<div class="zmage-mreza">
-<article class="zmage-kartica">
-  <div class="zmage-ikonica"><span class="zmage-st">1</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14h16M6 14V11h12v3M8 11V8a4 4 0 0 1 8 0v3M6 14v4M18 14v4"/></svg></div>
-  <div><span class="oznake"><span class="pristojnost p-mala">Mala dela ČS</span> <span class="pristojnost p-mol">Pobuda za MOL</span></span><p>Dodatne klopi na najbolj izpostavljenih mestih v Savskem naselju, prek predloga za mala dela ČS (le na zemljiščih MOL) ali pobude MOL.</p></div>
-</article>
-<article class="zmage-kartica">
-  <div class="zmage-ikonica"><span class="zmage-st">2</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 12l2.2 2.2L16 8.5"/><path d="M8 17h8"/></svg></div>
-  <div><span class="oznake"><span class="pristojnost p-sklep">Sklep sveta ČS</span></span><p>Zahteva sveta ČS za pisno poročilo MOL o odprtih sklepih in vlogah, z jasnim vprašanjem za eno od prihodnjih sej (med drugim sklep 7/6, časovnica Doma in meritve o Linhartovi).</p></div>
-</article>
-<article class="zmage-kartica">
-  <div class="zmage-ikonica"><span class="zmage-st">3</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3"/><path d="M6 19c.6-3.2 3-5 6-5s5.4 1.8 6 5"/><path d="M20 10.5a8 8 0 1 0-3.2 6.4"/></svg></div>
-  <div><span class="oznake"><span class="pristojnost p-ogled">Skupni ogled / odbor ČS</span></span><p>Skupni 45-minutni terenski obhod naselja s člani pristojnih odborov ČS (promet, komunala, družbene dejavnosti).</p></div>
-</article>
-<article class="zmage-kartica">
-  <div class="zmage-ikonica"><span class="zmage-st">4</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></div>
-  <div><span class="oznake"><span class="pristojnost p-sklep">Sklep sveta ČS</span></span><p>Uvrstitev kratke točke o prioritetah Savskega naselja (po anketi, samoizbran spletni vzorec, presek 24.&nbsp;11.&nbsp;2026) na dnevni red ene od prihodnjih sej sveta ali pristojnega odbora ČS.</p></div>
-</article>
-</div>
-</div>
-
-<h2 id="premiki">Kaj se je premaknilo</h2>
-<p>Tukaj javno in nevtralno beležimo vse premike naprej (uvrstitve na dnevni red, sklepe, obhode, odgovore), brez favoriziranja list.</p>
-<ol class="timeline">
-<li>
-  <span class="tl-pika" aria-hidden="true"></span>
-  <span class="tl-datum">24.&nbsp;11.&nbsp;2026</span>
-  <div class="tl-kartica"><p>Zaključen zajem ankete Savskega naselja (N = 563 veljavnih odgovorov, samoizbran spletni vzorec / priložnostni vzorec).</p></div>
-</li>
-<li>
-  <span class="tl-pika" aria-hidden="true"></span>
-  <span class="tl-datum">18., 24. in 25.&nbsp;11.&nbsp;2026</span>
-  <div class="tl-kartica"><p>Poslane zahteve po ZDIJZ (za zdaj so prispela potrdila o prejemu; vsebinskega odgovora do 27.&nbsp;11.&nbsp;2026 ni bilo).</p></div>
-</li>
-<li>
-  <span class="tl-pika" aria-hidden="true"></span>
-  <span class="tl-datum">27.&nbsp;11.&nbsp;2026</span>
-  <div class="tl-kartica"><p>Objavljen javni pregled stanja za svetnike ČS Bežigrad in javni zemljevid ZVEtL (97 parcel). <a href="https://anketa.savska.org/dosje/zemljevid/">Zemljevid</a></p></div>
-</li>
-<li class="prihodnje">
-  <span class="tl-pika" aria-hidden="true"></span>
-  <span class="tl-datum">Naslednji koraki (v pričakovanju)</span>
-  <div class="tl-kartica"><p>Posredovanje pregleda vsem izvoljenim svetnikom enako, uvrstitev tem na dnevni red odborov ali sveta ČS, sprejeti sklepi in odgovori MOL.</p></div>
-</li>
-</ol>
-
-<h2 id="koledar-sej">Koledar sej in rokov ČS</h2>
-<p>Vpišemo samo datume, ki so v pregledanih virih preverjeni. Datuma konstitutivne seje novega sklica, prve redne seje in roka za mala dela 2027 v objavljenih virih, ki smo jih pregledali, nismo našli.</p>
-<div class="scroll"><table class="kartice tl">
-<thead><tr><th>Cikel</th><th>Stanje</th></tr></thead>
-<tbody>
-<tr><td data-label="Cikel">Konstitutivna (ustanovna) seja novega sklica</td><td data-label="Stanje">Čakamo objavo ČS Bežigrad. Predsednik sveta je 26.&nbsp;11.&nbsp;2026 navedel, da bo stik s člani vzpostavil po sklicu ustanovne seje.</td></tr>
-<tr><td data-label="Cikel">Redne seje sveta ČS</td><td data-label="Stanje">Čakamo objavo ČS Bežigrad. Koledarja rednih sej novega sklica v pregledanih objavah nismo našli.</td></tr>
-<tr><td data-label="Cikel">Delo odborov ČS</td><td data-label="Stanje">Čakamo objavo ČS Bežigrad (sestava in termini). Obhod ali točka o prioritetah naselja lahko odbor uvrsti, ko so termini znani.</td></tr>
-<tr><td data-label="Cikel">Letni poziv za mala dela</td><td data-label="Stanje">V preteklosti je potekal spomladi; predlogi so možni le za zemljišča MOL. Roka za krog 2027 v pregledanih virih nismo našli. Čakamo objavo ČS Bežigrad.</td></tr>
-<tr><td data-label="Cikel">Predlogi za proračun MOL</td><td data-label="Stanje">Roka za novi sklic v pregledanih virih nismo našli. Čakamo objavo ČS Bežigrad.</td></tr>
-</tbody>
-</table></div>
-<h2 id="kaj-smo-naredili">Kaj smo naredili</h2>
-
-<h3>1. Zahteve za dostop do informacij javnega značaja (ZDIJZ)</h3>
-<p>Zahteve so bile pripravljene v <strong>standardnem formatu</strong> (dostop in nekomercialna ponovna uporaba podatkov). Osnutek iste predloge je bil 12.&nbsp;11.&nbsp;2026 posredovan v pregled; v predlogi sta bili v vednost predvideni tudi glavna pisarna MOL in Služba za lokalno samoupravo. Uradno so bile zahteve poslane 18., 24. in 25.&nbsp;11.&nbsp;2026. Do 27.&nbsp;11.&nbsp;2026 so prispele samo avtomatske povratnice; vsebinskega odgovora še ni.</p>
-<div class="scroll"><table class="tl kartice">
-<thead><tr><th>Poslano</th><th>Komu</th><th>Kaj zahteva</th><th>Odgovor</th><th>Dni do 27.&nbsp;11.</th></tr></thead>
-<tbody>
-<tr><td data-label="Poslano">18.&nbsp;11.&nbsp;2026</td><td data-label="Komu">Glavna pisarna MOL</td><td data-label="Kaj zahteva">Seznam obvestil, ki jih je MOL prejel od sodišč o postopkih po ZVEtL in ZVEtL-1 na območju Savskega naselja (k.&nbsp;o. 2636 Bežigrad) od leta 2008</td><td data-label="Odgovor">Istega dne avtomatska povratnica; vsebinskega odgovora ni</td><td data-label="Dni do 27. 11.">9 (rok po zakonu še teče)</td></tr>
-<tr><td data-label="Poslano">24.&nbsp;11.&nbsp;2026</td><td data-label="Komu">Glavna pisarna MOL</td><td data-label="Kaj zahteva">Podatki in zapisniki sej Mestnega sveta MOL od leta 2022, za javni pregledovalnik sklepov</td><td data-label="Odgovor">Istega dne avtomatska povratnica; vsebinskega odgovora ni</td><td data-label="Dni do 27. 11.">3</td></tr>
-<tr><td data-label="Poslano">24.&nbsp;11.&nbsp;2026</td><td data-label="Komu">ČS Bežigrad</td><td data-label="Kaj zahteva">Podatki in zapisniki sej Sveta ČS Bežigrad od leta 2022</td><td data-label="Odgovor">Istega dne avtomatska povratnica; vsebinskega odgovora ni</td><td data-label="Dni do 27. 11.">3</td></tr>
-<tr><td data-label="Poslano">25.&nbsp;11.&nbsp;2026</td><td data-label="Komu">ČS Bežigrad (v vednost Služba za lokalno samoupravo in predsednik sveta)</td><td data-label="Kaj zahteva">Dopolnitev: zapisniki štirih sej, za katere so v javnem arhivu že sklici in dnevni redi</td><td data-label="Odgovor">Vsebinskega odgovora ni</td><td data-label="Dni do 27. 11.">2</td></tr>
-</tbody>
-</table></div>
-
-<h3>2. Korespondenca po naslovnikih</h3>
-<p>Uradniki so navedeni samo s funkcijo. Števila pomenijo evidentirane uradne dopise v tem pregledu (predvsem 2024–2026), ne nujno vseh sporočil.</p>
-<div class="scroll"><table class="kartice">
-<thead><tr><th>Naslovnik</th><th>Št. dopisov</th><th>Zadnji odgovor</th><th>Odprto</th></tr></thead>
-<tbody>
-<tr><td data-label="Naslovnik">Glavna pisarna MOL</td><td data-label="Št. dopisov">2 zahtevi ZDIJZ (18. in 24.&nbsp;11.&nbsp;2026) ter posredovanje dopisov</td><td data-label="Zadnji odgovor">Avtomatske povratnice 18. in 24.&nbsp;11.&nbsp;2026</td><td data-label="Odprto">Vsebinski odgovori na ZDIJZ</td></tr>
-<tr><td data-label="Naslovnik">Kabinet župana</td><td data-label="Št. dopisov">1 pisna zahteva za skupnostni prostor (8.&nbsp;3.&nbsp;2024); župan je bil 5.&nbsp;6.&nbsp;2026 seznanjen z zahtevo o Linhartovi (tako je navedla Služba za lokalno samoupravo)</td><td data-label="Zadnji odgovor">Po zahtevi 2024 je 28.&nbsp;3.&nbsp;2024 sledil sestanek s Službo za lokalno samoupravo</td><td data-label="Odprto">Časovnica Doma; meritve o Linhartovi</td></tr>
-<tr><td data-label="Naslovnik">ČS Bežigrad (tajništvo)</td><td data-label="Št. dopisov">Najmanj 6 v letih 2025–2026 (Linhartova, prostori, ZDIJZ)</td><td data-label="Zadnji odgovor">Vsebinski odgovori 24.&nbsp;4. in 5.&nbsp;6.&nbsp;2026; ZDIJZ: povratnica 24.&nbsp;11.&nbsp;2026</td><td data-label="Odprto">ZDIJZ; pisni viri meritev o Linhartovi</td></tr>
-<tr><td data-label="Naslovnik">Predsednik Sveta ČS Bežigrad</td><td data-label="Št. dopisov">Najmanj 4 v letu 2026 (obravnava pripomb, stik s svetom)</td><td data-label="Zadnji odgovor">26.&nbsp;11.&nbsp;2026: navedel je, da bo stik s člani vzpostavil po sklicu ustanovne seje</td><td data-label="Odprto">Sodelovanje po konstituiranju sveta</td></tr>
-<tr><td data-label="Naslovnik">Vodja Službe za lokalno samoupravo</td><td data-label="Št. dopisov">Najmanj 5 (prostor in Dom, 2024 in 21.&nbsp;8.–9.&nbsp;9.&nbsp;2026; tudi 18.&nbsp;5.&nbsp;2026 z Oddelkom za ravnanje z nepremičninami)</td><td data-label="Zadnji odgovor">9.&nbsp;9.&nbsp;2026: predlog srečanja s svetom ČS po oblikovanju ožje skupine prebivalcev</td><td data-label="Odprto">Časovnica prenove Doma in skupnostni prostor</td></tr>
-<tr><td data-label="Naslovnik">Oddelek za gospodarske dejavnosti in promet</td><td data-label="Št. dopisov">1 prošnja 24.&nbsp;11.&nbsp;2026 za časovnico obnove igrišča ob Šerkovi; 5.&nbsp;6.&nbsp;2026 je Služba za lokalno samoupravo navedla, da je oddelek seznanjen z zahtevo o Linhartovi</td><td data-label="Zadnji odgovor">24.&nbsp;11.&nbsp;2026 samo avtomatska povratnica (do 27.&nbsp;11. 3 dni brez vsebinskega odgovora)</td><td data-label="Odprto">Časovnica obnove igrišča; meritve o Linhartovi</td></tr>
-</tbody>
-</table></div>
-<p>Podrobnejše časovnice so pri temah Linhartova, Dom, pošta in igrišča. Roki odgovorov so v razdelku <a href="#roki">Roki odgovorov in pravni vidiki</a>.</p>
-
-<h2>Stanje po temah</h2>
-<p class="meta">Tabela je razvrščena od najbolj zastalega. Oznake: <span class="stanje s-narejeno">narejeno</span> <span class="stanje s-teku">v teku</span> <span class="stanje s-zastalo">zastalo</span> <span class="stanje s-nic">še nič</span>. »Povezava« vodi na razdelek te strani in, kjer je smiselno, na iskanje v S<table class="kartice">
-<thead>
-<tr><th>Tema</th><th>Delež v anketi</th><th>Kaj smo naredili</th><th>Stanje</th><th>Povezava</th></tr>
-</thead>
-<tbody>
-<tr id="t-parkiranje"><td data-label="Tema">Parkiranje</td><td data-label="Delež v anketi">75&nbsp;% (422)</td><td data-label="Kaj smo naredili">Anketa o zanimanju za garažo in ceni najema; sklepa ČS 2/15 in 3/22</td><td data-label="Stanje"><span class="stanje s-zastalo">zastalo</span></td><td data-label="Povezava"><a href="#parkiranje">razdelek</a> · <a href="https://anketa.savska.org/zapisnik/#savsko?q=parkiranje">zapisnik</a></td></tr>
-<tr><td data-label="Tema">Promet skozi naselje</td><td data-label="Delež v anketi">59&nbsp;% (330)</td><td data-label="Kaj smo naredili">Dopisi MOL o ureditvi Linhartove (2025–2026); sklepi 7/6, 5/14, 3/9</td><td data-label="Stanje"><span class="stanje s-zastalo">zastalo</span></td><td data-label="Povezava"><a href="#promet">razdelek</a> · <a href="https://anketa.savska.org/zapisnik/#savsko?q=Linhartova">zapisnik</a></td></tr>
-<tr><td data-label="Tema">Več klopi</td><td data-label="Delež v anketi">33&nbsp;% (183)</td><td data-label="Kaj smo naredili">Predlogi za opremo ob igrišču posredovani MOL</td><td data-label="Stanje"><span class="stanje s-zastalo">zastalo</span></td><td data-label="Povezava"><a href="#klopi">razdelek</a> · <a href="https://anketa.savska.org/zapisnik/#savsko?q=klopi">zapisnik</a></td></tr>
-<tr><td data-label="Tema">Drevesa in zelenice</td><td data-label="Delež v anketi">22&nbsp;% (125)</td><td data-label="Kaj smo naredili">Opozorila ob Linhartovi; sklep 2/7 (Matjažev park); sadike ČS 2022 in 2023</td><td data-label="Stanje"><span class="stanje s-zastalo">zastalo</span></td><td data-label="Povezava"><a href="#drevesa">razdelek</a> · <a href="https://anketa.savska.org/zapisnik/#sklepi-po-sejah?q=2%2F7">zapisnik</a></td></tr>
-<tr><td data-label="Tema">Dom skupnosti</td><td data-label="Delež v anketi">20&nbsp;% (112)</td><td data-label="Kaj smo naredili">Zahteva za prostor (2024), sestanek 28. 3. 2024, dopisi MOL 2026</td><td data-label="Stanje"><span class="stanje s-zastalo">zastalo</span></td><td data-label="Povezava"><a href="#dom">razdelek</a> · <a href="https://anketa.savska.org/zapisnik/#savsko?q=prostor">zapisnik</a></td></tr>
-<tr><td data-label="Tema">Boljši zrak</td><td data-label="Delež v anketi">20&nbsp;% (113)</td><td data-label="Kaj smo naredili">Svet o tem še ni odločal (posredno sklep 7/6)</td><td data-label="Stanje"><span class="stanje s-nic">še nič</span></td><td data-label="Povezava"><a href="#zrak">razdelek</a></td></tr>
-<tr><td data-label="Tema">Hrup</td><td data-label="Delež v anketi">16&nbsp;% (88)</td><td data-label="Kaj smo naredili">Razprava o hrupu pri mizi za namizni tenis (2024); miza zamenjana 2025</td><td data-label="Stanje"><span class="stanje s-nic">še nič</span></td><td data-label="Povezava"><a href="#hrup">razdelek</a></td></tr>
-<tr><td data-label="Tema">Stanovanja brez dvigala</td><td data-label="Delež v anketi">14&nbsp;% (81)</td><td data-label="Kaj smo naredili">Svet o tem še ni odločal</td><td data-label="Stanje"><span class="stanje s-nic">še nič</span></td><td data-label="Povezava"><a href="#dvigala">razdelek</a></td></tr>
-<tr><td data-label="Tema">Druženje za starejše</td><td data-label="Delež v anketi">9&nbsp;% (48)</td><td data-label="Kaj smo naredili">Posredno: pošta in Dom; sklep 7/8 (bankomat)</td><td data-label="Stanje"><span class="stanje s-nic">še nič</span></td><td data-label="Povezava"><a href="#starejsi">razdelek</a></td></tr>
-<tr><td data-label="Tema">Zdravstvene storitve</td><td data-label="Delež v anketi">7&nbsp;% (42)</td><td data-label="Kaj smo naredili">Svet o tem še ni odločal</td><td data-label="Stanje"><span class="stanje s-nic">še nič</span></td><td data-label="Povezava"><a href="#zdravstvo">razdelek</a></td></tr>
-<tr><td data-label="Tema">Igle in droge, varnost</td><td data-label="Delež v anketi">36&nbsp;% (203)</td><td data-label="Kaj smo naredili">Tema je v letnih prioritetah ČS za policijo</td><td data-label="Stanje"><span class="stanje s-teku">v teku</span></td><td data-label="Povezava"><a href="#varnost">razdelek</a> · <a href="https://anketa.savska.org/zapisnik/#savsko?q=varnost">zapisnik</a></td></tr>
-<tr><td data-label="Tema">Čistoča in pasji iztrebki</td><td data-label="Delež v anketi">29&nbsp;% (165)</td><td data-label="Kaj smo naredili">Sklep 9/8 o podpori čistilni akciji; akcija 29. 11. 2026 zaradi vremena odpadla</td><td data-label="Stanje"><span class="stanje s-teku">v teku</span></td><td data-label="Povezava"><a href="#cistoca">razdelek</a> · <a href="https://anketa.savska.org/zapisnik/#sklepi-po-sejah?q=9%2F8">zapisnik</a></td></tr>
-<tr><td data-label="Tema">Skupen koledar</td><td data-label="Delež v anketi">19&nbsp;% (107)</td><td data-label="Kaj smo naredili">Obveščanje, Savski zapisnik; sklep 4/4 o posvetovalni skupini</td><td data-label="Stanje"><span class="stanje s-teku">v teku</span></td><td data-label="Povezava"><a href="#koledar">razdelek</a> · <a href="https://anketa.savska.org/zapisnik/#sklepi-po-sejah?q=4%2F4">zapisnik</a></td></tr>
-<tr><td data-label="Tema">Igrišča in mladi</td><td data-label="Delež v anketi">18&nbsp;%</td><td data-label="Kaj smo naredili">Dopisi o igrišču ob Šerkovi (11/2026); sklep 5/6 (igrala, izvedeno 2025)</td><td data-label="Stanje"><span class="stanje s-teku">v teku</span></td><td data-label="Povezava"><a href="#igrisca">razdelek</a> · <a href="https://anketa.savska.org/zapisnik/#sklepi-po-sejah?q=5%2F6">zapisnik</a></td></tr>
-<tr><td data-label="Tema">Pošta (storitve)</td><td data-label="Delež v anketi">79&nbsp;% (353 od 445)</td><td data-label="Kaj smo naredili">Dopisovanje s Pošto Slovenije od 9. 10. 2026; predlog pogodbene pošte</td><td data-label="Stanje"><span class="stanje s-teku">v teku</span></td><td data-label="Povezava"><a href="#posta">razdelek</a> · <a href="https://anketa.savska.org/zapisnik/#savsko?q=po%C5%A1t">zapisnik</a></td></tr>
-<tr><td data-label="Tema">Upravniki in zemljišča</td><td data-label="Delež v anketi">glej razdelek</td><td data-label="Kaj smo naredili">Prošnja upravnikom za mrežo hišnikov (11/2026); zemljevid parcel</td><td data-label="Stanje"><span class="stanje s-teku">v teku</span></td><td data-label="Povezava"><a href="#upravniki">razdelek</a> · <a href="https://anketa.savska.org/dosje/zemljevid/">zemljevid</a></td></tr>
-</tbody>
-</table>
-</div>
-
-<h2>Teme</h2>
-<p class="meta">Vsak razdelek odprete s klikom. Vrstni red: kaj kaže anketa, pobude in odgovori MOL, sklep ČS, kaj smo naredili, kako so to rešili drugje (kjer imamo preverjen primer), predlog svetu.</p>
-
-<details class="tema" id="parkiranje" open>
-<summary>Parkiranje — 75 % (422 / 563) <span class="stanje s-zastalo">zastalo</span></summary>
-<div class="telo">
-<h3>Anketa</h3>
-<p>Najpogosteje izbrana tema. Ureditev kot »katastrofa« ali »slabo« je ocenilo 311 od 499. Pogoste težave s prostorom: 248. Zanimanje za garažo (da in morda): 311, mediana pripravljenosti za najem 60 € na mesec. Presek 24. 11. 2026, samoizbran spletni vzorec.</p>
-<h3>Pobude in odgovori MOL</h3>
-<p>Na portalu je <strong>202</strong> pobud (2009–2026). Mediana dni do odgovora: <strong>3</strong>. Oznake povzemajo odgovore MOL; izvedbe na terenu nismo preverjali.</p>
-<ul>
-<li>MOL je v odgovoru navedel, da bodo redarji oziroma inšpekcija opravili nadzor in ob kršitvah ukrepali primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">86534</a>.</li>
-<li>MOL je v odgovoru navedel, da bo zadevo preveril na terenu oziroma jo obravnaval v okviru načrtovanih ureditev ali rednega vzdrževanja (pribl. 34 pobud); primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">83092</a>.</li>
-<li>MOL je v odgovoru navedel, da zadeva ni v pristojnosti MOL oziroma da zemljišče ni v lasti MOL (pogosto napotitev na etažne lastnike ali upravnika) (pribl. 7 pobud); primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">84484</a>.</li>
-</ul>
-<h3>Sklep ČS</h3>
-<p>Razprave na 2., 3. in 5. seji 2023. Sklep <strong>2/15</strong> (11. 2. 2025): podzemna garaža v Soči J tudi za prebivalce. Sklep <strong>3/22</strong> (9. 6. 2026): dodatna kletna etaža. Stanje izvedbe v zapisniku ni zaključeno.</p>
-<h3>Kaj smo naredili</h3>
-<p>Anketa je zbrala podatke o zanimanju za garažo in o ceni, ki so pripravljeni za pogovor z MOL. V zadnjih 12 mesecih ni bilo samostojnega dopisa MOL samo o parkiranju.</p>
-<h3>Kako so to rešili drugje</h3>
-<p>Dunaj: Parkpickerl v vseh 23 okrožjih, 13 € na mesec; konec januarja 2026 402.877 oseb. Vir: <a href="https://www.wien.gv.at/amtswege/parkpickerl">wien.gv.at</a>. Barcelona, superblok Poblenou: tranzit umaknjen, 341 parkirnih mest namesto 575, 60 dostavnih. Vir: <a href="https://ajuntament.barcelona.cat/superilles/es/content/poblenou">ajuntament.barcelona.cat</a>.</p>
-<h3>Predlog svetu</h3>
-<span class="oznake"><span class="pristojnost p-mol">Pobuda za MOL</span></span>
-<p>Svet ČS lahko predlaga MOL, da prouči cono rezidentskega parkiranja in ukrepe za umik tranzita. ČS predloga ne more financirati (Statut MOL, 61. člen); mala dela pokrivajo le ureditev na zemljiščih MOL.</p>
-</div>
 </details>
 
-<details class="tema" id="promet">
-<summary>Promet skozi naselje in Linhartova — 59 % (330) <span class="stanje s-zastalo">zastalo</span></summary>
-<div class="telo">
-<h3>Anketa</h3>
-<p>330 od 563 (59 %) je izbralo promet skozi naselje; med njimi je težavo kot »skoraj vsak dan« označilo 246. Enosmerne ulice: 277 da, 190 ne. Pot otrok v šolo so starši ocenili kot nevarno ali ne preveč varno v 82 od 157 odgovorov.</p>
-<h3>Pobude in odgovori MOL</h3>
-<p>Na portalu (širša tema promet v naselju) je <strong>225</strong> pobud (2009–2026). Mediana dni do odgovora: <strong>5</strong>. Oznake povzemajo odgovore MOL; izvedbe nismo preverjali. Posebej za Linhartovo je od junija 2023 v ožjem območju 39 pobud (stanje 29./30. 9. 2026; mediana 13 dni); vsebinsko je večina teh zadev še odprta ali nejasna.</p>
-<ul>
-<li>MOL je v odgovoru navedel, da bo zadevo preveril na terenu oziroma jo obravnaval v okviru načrtovanih ureditev ali rednega vzdrževanja (pribl. 40 pobud); primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">83171</a>.</li>
-<li>MOL je v odgovoru navedel, da bodo redarji oziroma inšpekcija opravili nadzor in ob kršitvah ukrepali (pribl. 34 pobud); primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">80647</a>.</li>
-<li>MOL je v odgovoru navedel, da ureditev trenutno ni predvidena oziroma ni v načrtu (pribl. 21 pobud); primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">84713</a>.</li>
-</ul>
-<p>Pri Linhartovi je MOL med drugim navedel, da bo pobudo preučil (64532), da je cesta dotrajana in potrebna prenove (66149), da ostaja zaprta do konca 2025 (75521, 76356, 76291), da na enem križišču ne načrtuje krožišča (83656) in da na nekaterih površinah potekajo sodni postopki (86187).</p>
-<h3>Sklep ČS</h3>
-<p>Sklep <strong>7/6</strong> (10. 10. 2023): pripombe k širši prometni ureditvi in zahteva po predstavitvi na svetu. Sklep <strong>5/14</strong> (21. 1. 2025): prehodi, pasovi, proučitev enosmernega prometa. Sklep <strong>3/9</strong> (12. 3. 2024): količki pri vrtcu. Pripombe prebivalcev iz novembra 2025 je svet na 20. seji 3. 2. 2026 vzel na znanje, brez sklepa.</p>
-<h3>Kaj smo naredili</h3>
-<p>Pobudnik je MOL in ČS v letih 2025–2026 posredoval pripombe prebivalcev in 17. 5. 2026 zahtevo za pregled ureditve (Rondo Žale / Linhartova). MOL je 5. 6. 2026, po 19 dneh, navedel, da veljavna ureditev ostaja v veljavi in da trenutni podatki kažejo ustrezno pretočnost. Pisnega odgovora na prošnjo za meritve ni bilo.</p>
-<h3>Predlog svetu</h3>
-<span class="oznake"><span class="pristojnost p-sklep">Sklep sveta ČS</span> <span class="pristojnost p-mol">Pobuda za MOL</span></span>
-<p>Linhartovo in dostop v naselje uvrstiti na dnevni red kot samostojno točko, s stališčem sveta za Oddelek za gospodarske dejavnosti in promet, in od MOL zahtevati meritve, na katere se sklicuje odgovor z 5. 6. 2026.</p>
-</div>
+<details class="vec">
+  <summary>Kako sodelujemo, koledar in viri</summary>
+  <div class="telo">
+    <h3>Kako sodelujemo</h3>
+    <p>Pobuda je nestrankarska. Vse liste in vse izvoljene svetnice ter svetnike obravnava enako.</p>
+    <p>Pred sejo sveta ali odbora ČS lahko pripravi kratek enostranski povzetek za konkretno točko in sodeluje na seji odbora ali na terenskem obhodu.</p>
+    <p>Napake, dopolnitve ali nove podatke sporočite na uradni naslov pobude <a href="mailto:savskonaselje1@gmail.com">savskonaselje1@gmail.com</a> (isti javni naslov kot na <a href="https://anketa.savska.org/">anketa.savska.org</a>).</p>
+    <h3>Koledar sej in rokov ČS</h3>
+    <p>Datuma konstitutivne seje novega sklica, prve redne seje in roka za mala dela 2027 v objavljenih virih, ki smo jih pregledali, nismo našli. Čakamo objavo ČS Bežigrad. Predsednik sveta je 26. 11. 2026 navedel, da bo stik s člani vzpostavil po sklicu ustanovne seje. Letni poziv za mala dela je v preteklosti potekal spomladi; predlogi so možni le za zemljišča MOL.</p>
+    <h3>Viri</h3>
+    <ul>
+      <li>Savska anketa, izvoz s presekom 24. 11. 2026, N = 563, samoizbran spletni vzorec. <a href="https://anketa.savska.org/pregled/">anketa.savska.org/pregled</a></li>
+      <li>Savski zapisnik. <a href="https://anketa.savska.org/zapisnik/">anketa.savska.org/zapisnik</a></li>
+      <li>Portal Pobude meščanov MOL, 914 pobud, stanje 29. 9. 2026.</li>
+      <li>Zahteve po ZDIJZ (18., 24. in 25. 11. 2026): do 27. 11. 2026 samo potrdila o prejemu.</li>
+      <li>Dnevnik, 24. 11. 2026 (igrišče ob Šerkovi); Uradni list RS, št. 1560/2026 (Kolinska).</li>
+      <li>Zemljevid 97 parcel: <a href="https://anketa.savska.org/dosje/zemljevid/">anketa.savska.org/dosje/zemljevid</a></li>
+    </ul>
+  </div>
 </details>
 
-<details class="tema" id="varnost">
-<summary>Igle in droge, občutek varnosti — 36 % (203) <span class="stanje s-teku">v teku</span></summary>
-<div class="telo">
-<h3>Anketa</h3>
-<p>Tretja najpogosteje izbrana tema (203 od 563).</p>
-<h3>Pobude in odgovori MOL</h3>
-<p>Na portalu je <strong>13</strong> pobud (2013–2026, ročni pregled). Mediana dni do odgovora: <strong>7</strong>. Oznake povzemajo odgovore MOL; izvedbe nismo preverjali.</p>
-<ul>
-<li>MOL je v odgovoru navedel, da bodo redarji oziroma policija opravili nadzor (hitrost, nočno zbiranje, javni red) oziroma da so nadzor že opravili (pribl. 3–5 pobud); primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">31209</a>.</li>
-<li>MOL je v odgovoru navedel, da bo območje preveril in v okviru vzdrževanja uredil (pribl. 3 pobude); primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">83092</a>.</li>
-<li>MOL je v odgovoru navedel, da igrišče pri OŠ Savsko naselje ostaja zaprto, ker ni ločeno od vrtčevskega dela (1 pobuda); primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">85670</a>.</li>
-</ul>
-<h3>Sklep ČS</h3>
-<p>Varnostne prioritete za policijo z omembo Savskega naselja so se ponavljale (med drugim 1/3-izr. 2023, 1/8-izr. 2024, 3/10-izr. 2. 12. 2025). Odgovora policije v zapisnikih ni.</p>
-<h3>Kaj smo naredili</h3>
-<p>V tem pregledu ni zabeleženega posebnega dopisa pobudnika samo o tej temi.</p>
-<h3>Predlog svetu</h3>
-<span class="oznake"><span class="pristojnost p-sklep">Sklep sveta ČS</span></span>
-<p>Svet lahko temo ohrani med letnimi prioritetami za policijo in zahteva pisni odziv.</p>
-</div>
-</details>
-
-<details class="tema" id="klopi">
-<summary>Več klopi — 33 % (183) <span class="stanje s-zastalo">zastalo</span></summary>
-<div class="telo">
-<h3>Anketa</h3>
-<p>183 od 563 je izbralo več klopi.</p>
-<h3>Pobude in odgovori MOL</h3>
-<p>Na portalu je <strong>19</strong> pobud (2014–2026, ročni pregled). Mediana dni do odgovora: <strong>13</strong>. Oznake povzemajo odgovore MOL; izvedbe nismo preverjali.</p>
-<ul>
-<li>MOL je v odgovoru navedel, da bo zadevo preveril na terenu oziroma jo obravnaval v okviru načrtovanih ureditev ali rednega vzdrževanja (4 pobude); primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">85871</a>.</li>
-<li>MOL je v odgovoru navedel, da ureditev trenutno ni predvidena oziroma ni v načrtu (4 pobude); primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">26717</a>.</li>
-<li>MOL je v odgovoru navedel, da zadeva ni v pristojnosti MOL oziroma da zemljišče ni v lasti MOL (3 pobude); primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">85197</a>.</li>
-</ul>
-<h3>Sklep ČS</h3>
-<p>Predlog novih klopi je bil na 3. seji (28. 2. 2023) brez sklepa.</p>
-<h3>Kaj smo naredili</h3>
-<p>Predlogi za opremo ob igrišču na Šerkovi (tudi klopi) so bili posredovani MOL.</p>
-<h3>Predlog svetu</h3>
-<span class="oznake"><span class="pristojnost p-mala">Mala dela ČS</span></span>
-<p>Nove klopi na zemljišču MOL lahko predlaga kot mala dela ČS; na zemljiščih etažnih lastnikov ČS posega ne more financirati.</p>
-</div>
-</details>
-
-<details class="tema" id="cistoca">
-<summary>Čistoča in pasji iztrebki — 29 % (165) <span class="stanje s-teku">v teku</span></summary>
-<div class="telo">
-<h3>Anketa</h3>
-<p>165 od 563. Za dan čiščenja se je izreklo 489 od 550.</p>
-<h3>Pobude in odgovori MOL</h3>
-<p>Na portalu je <strong>136</strong> pobud (2009–2026). Mediana dni do odgovora: <strong>7</strong>. Oznake povzemajo odgovore MOL; izvedbe nismo preverjali.</p>
-<ul>
-<li>MOL je v odgovoru navedel, da bo zadevo preveril na terenu oziroma jo obravnaval v okviru načrtovanih ureditev ali rednega vzdrževanja (pribl. 17 pobud); primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">85980</a>.</li>
-<li>MOL je v odgovoru navedel, da bodo redarji oziroma inšpekcija opravili nadzor in ob kršitvah ukrepali (pribl. 12 pobud); primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">86534</a>.</li>
-<li>MOL je v odgovoru navedel, da je zadevo posredoval vzdrževalcu oziroma izvajalcu javne službe (pribl. 9 pobud); primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">75490</a>.</li>
-</ul>
-<h3>Sklep ČS</h3>
-<p>Sklep <strong>9/8</strong> (6. 2. 2024): podpora čistilni akciji. Poročili sta bili na kasnejših sejah.</p>
-<h3>Kaj smo naredili</h3>
-<p>Čistilna akcija 29. 11. 2026 je bila pripravljena (program Zunaj!), 26. 11. pa zaradi vremena odpovedana. 18. 11. 2026 je bila upravnikom poslana prošnja za mrežo hišnikov ob ekoloških otokih; del odgovorov je prispel v 0 do 7 dneh.</p>
-<h3>Predlog svetu</h3>
-<span class="oznake"><span class="pristojnost p-sklep">Sklep sveta ČS</span></span>
-<p>Svet lahko znova podpre čistilne akcije in spremlja vzdrževanje javnih površin, ki so v lasti MOL.</p>
-</div>
-</details>
-
-<details class="tema" id="drevesa">
-<summary>Drevesa in zelenice — 22 % (125) <span class="stanje s-zastalo">zastalo</span></summary>
-<div class="telo">
-<h3>Anketa</h3>
-<p>125 od 563.</p>
-<h3>Pobude in odgovori MOL</h3>
-<p>Na portalu je <strong>224</strong> pobud (2009–2026). Mediana dni do odgovora: <strong>6</strong>. Oznake povzemajo odgovore MOL; izvedbe nismo preverjali.</p>
-<ul>
-<li>MOL je v odgovoru navedel, da bodo redarji oziroma inšpekcija opravili nadzor in ob kršitvah ukrepali (pribl. 29 pobud); primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">86534</a>.</li>
-<li>MOL je v odgovoru navedel, da zadeva ni v pristojnosti MOL oziroma da zemljišče ni v lasti MOL (pribl. 25 pobud); primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">85197</a>.</li>
-<li>MOL je v odgovoru navedel, da ureditev trenutno ni predvidena oziroma ni v načrtu (pribl. 19 pobud); primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">86118</a>.</li>
-</ul>
-<h3>Sklep ČS</h3>
-<p>Sklep <strong>2/7</strong> (7. 11. 2023): podpora pobudi za Matjažev park. Sadike ČS 2022 in 2023 so bile izvedene.</p>
-<h3>Kaj smo naredili</h3>
-<p>Leta 2023 je bilo na seji opozorilo na drevesa ob Linhartovi. 24. 11. 2026 je bila predlagana tudi tema Kolinske (glej razdelek na koncu).</p>
-<h3>Predlog svetu</h3>
-<span class="oznake"><span class="pristojnost p-sklep">Sklep sveta ČS</span></span>
-<p>Svet lahko zahteva pregled stanja sklepa 2/7 in loči posege na zemljiščih MOL od tistih, kjer lastništvo ni urejeno.</p>
-</div>
-</details>
-
-<details class="tema" id="zrak">
-<summary>Boljši zrak — 20 % (113) <span class="stanje s-nic">še nič</span></summary>
-<div class="telo">
-<h3>Anketa</h3>
-<p>113 od 563. Tema je povezana s prometom in zelenjem.</p>
-<h3>Pobude in odgovori MOL</h3>
-<p>Na portalu sta <strong>2</strong> pobudi (2017, ročni pregled). Mediana dni do odgovora: <strong>6</strong>.</p>
-<ul>
-<li>MOL je v odgovoru navedel, da so ceste v naselju javne lokalne ceste, dostopne vsakomur pod enakimi pogoji, in da omejitev na zgolj lokalni promet ni predvidena (1 pobuda); primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">19902</a>.</li>
-<li>MOL je v odgovoru navedel, da ima semaforizirano križišče že več krmilnih programov, vključno z nočnim, in predlagane spremembe ni sprejel (1 pobuda); primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">18230</a>.</li>
-</ul>
-<h3>Sklep ČS in delo</h3>
-<p>Svet o zraku kot samostojni točki še ni odločal (posredno sklep 7/6 o potniškem centru). Posebnega dopisa o zraku v tem pregledu ni.</p>
-<h3>Predlog svetu</h3>
-<span class="oznake"><span class="pristojnost p-sklep">Sklep sveta ČS</span> <span class="pristojnost p-mol">Pobuda za MOL</span></span>
-<p>Svet lahko temo poveže s prometom skozi naselje in z zahtevo po meritvah.</p>
-</div>
-</details>
-
-<details class="tema" id="dom">
-<summary>Dom skupnosti, Belokranjska 6 — 20 % (112) <span class="stanje s-zastalo">zastalo</span></summary>
-<div class="telo">
-<h3>Anketa</h3>
-<p>112 od 563. Želene vsebine: druženje in kava 148, delavnica za popravila 120, vadba za starejše 116.</p>
-<h3>Pobude in odgovori MOL</h3>
-<p>Na portalu je <strong>6</strong> pobud (2014–2025, ročni pregled). Mediana dni do odgovora: <strong>14</strong>. Oznake povzemajo odgovore MOL; izvedbe nismo preverjali. Stopnice so bile zaprte 5.&nbsp;2.&nbsp;2025, nove postavljene konec maja 2025 (Dnevnik, 3.&nbsp;6.&nbsp;2025). Javne odločitve o celoviti prenovi ali novogradnji z rokom ni.</p>
-<ul>
-<li>MOL je v odgovoru navedel, da so v proračunu (po rebalansu) ostala sredstva za sanacijo stopnic, celovita prenova stavbe pa je prestavljena oziroma brez določenega roka (4 pobude); primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">61374</a>.</li>
-<li>MOL je v odgovoru navedel, da preverja, ali je smiselna prenova ali novogradnja objekta (1 pobuda); primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">76386</a>.</li>
-<li>MOL je v odgovoru navedel, da je defibrilator na Belokranjski 6 po poškodbi omarice ponovno nameščen (1 pobuda); primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">10171</a>.</li>
-</ul>
-<h3>Sklep ČS</h3>
-<p>Razprave na sejah (2023–2025); sklepa o skupnostnem prostoru ni.</p>
-<h3>Kaj smo naredili</h3>
-<div class="scroll"><table class="tl kartice">
-<thead><tr><th>Kdaj</th><th>Kaj</th></tr></thead>
-<tbody>
-<tr><td data-label="Kdaj">8. 3. 2024</td><td data-label="Kaj">Pisna zahteva Kabinetu župana za skupnostni prostor (200–300 m², najmanj 100 m²), po pogovoru na dnevu odprtih vrat pri županu.</td></tr>
-<tr><td data-label="Kdaj">28. 3. 2024</td><td data-label="Kaj">Sestanek s Službo za lokalno samoupravo in predsednikom Sveta ČS. Dogovorjeno preverjanje prostih prostorov.</td></tr>
-<tr><td data-label="Kdaj">24. 4. 2026</td><td data-label="Kaj">MOL je v odgovoru navedel, da ustreznega prostora ni na voljo in da časovnica prenove še ni predvidena.</td></tr>
-<tr><td data-label="Kdaj">18. 5. 2026 (52 dni po vprašanju 27. 3.)</td><td data-label="Kaj">MOL je v odgovoru navedel, da povsem brezplačna raba prostorov ni dovoljena in da dolgoročni najem vodi Oddelek za ravnanje z nepremičninami.</td></tr>
-<tr><td data-label="Kdaj">21. 8.–9. 9. 2026</td><td data-label="Kaj">Drugi krog pojasnil iste službe: tudi pri t. i. brezplačnem najemu se plačajo obratovalni stroški; cenik z DDV 22 %; predlog srečanja s svetom ČS po oblikovanju ožje skupine prebivalcev.</td></tr>
-</tbody>
-</table></div>
-<p>V zadnjih 12 mesecih ni nove uradne odločitve MOL o prihodnji rabi ali celoviti obnovi Doma.</p>
-<h3>Kako so to rešili drugje</h3>
-<p>Dunaj, wohnpartner: mesto da prostor, stanovalci izvajajo dejavnosti; 13. 10. 2026 je bilo odprto 11. središče. Vir: <a href="https://wohnpartner-wien.at/mitmachen/graetzl-zentren">wohnpartner-wien.at</a>. Barcelona: 44 četrtnih domov, 63 % jih upravljajo krajevna društva, lastnik je mesto. Vir: <a href="https://ajuntament.barcelona.cat/premsa/2024/10/21/els-casals-de-barri-de-barcelona-fan-xarxa-per-avancar-cap-a-un-model-dequipament-mes-comunitari/">ajuntament.barcelona.cat</a>.</p>
-<h3>Predlog svetu</h3>
-<span class="oznake"><span class="pristojnost p-mol">Pobuda za MOL</span></span>
-<p>Svet naj od MOL zahteva časovnico odločitve prenova/novogradnja in pisni odgovor, ali bo v objektu predviden skupnostni prostor. Financiranje in oddaja sta vloga MOL, ne ČS (Statut MOL, 61. člen).</p>
-</div>
-</details>
-
-<details class="tema" id="koledar">
-<summary>Skupen koledar in obveščanje — 19 % (107) <span class="stanje s-teku">v teku</span></summary>
-<div class="telo">
-<h3>Anketa</h3>
-<p>107 od 563.</p>
-<h3>Pobude in odgovori MOL</h3>
-<p>Na portalu ni pobud, <strong>nova tema iz ankete</strong>.</p>
-<h3>Sklep ČS</h3>
-<p>Sklep <strong>4/4</strong> (2023): svet se je zavezal, da bo seznanjal posvetovalno skupino. Sklep <strong>5/2</strong>: zvočno snemanje sej.</p>
-<h3>Kaj smo naredili</h3>
-<p>Javni pregled sklepov in zapisnikov je na <a href="https://anketa.savska.org/zapisnik/">Savskem zapisniku</a>.</p>
-<h3>Kako so to rešili drugje</h3>
-<p>Helsinki: dnevni redi najmanj 4 dni pred sejo, pisno obvestilo upravnikom in društvom. Vir: <a href="https://www.hel.fi/en/urban-environment-and-traffic/urban-planning-and-construction/planning-process">hel.fi</a>. Dunaj: seznam načrtovanih posegov in obveščanje gospodinjstev. Vir: <a href="https://www.wien.gv.at/stadtplanung/buergerbeteiligung">wien.gv.at</a>.</p>
-<h3>Predlog svetu</h3>
-<span class="oznake"><span class="pristojnost p-sklep">Sklep sveta ČS</span></span>
-<p>Svet ČS lahko predlaga, da se dnevni redi objavijo vsaj štiri dni pred sejo in da se o razgrnitvah pisno obvestijo upravniki in društva.</p>
-</div>
-</details>
-
-<details class="tema" id="igrisca">
-<summary>Igrišča in prostor za mlade — 18 % <span class="stanje s-teku">v teku</span></summary>
-<div class="telo">
-<h3>Anketa</h3>
-<p>18 % od 563.</p>
-<h3>Pobude in odgovori MOL</h3>
-<p>Na portalu je <strong>89</strong> pobud (2009–2026). Mediana dni do odgovora: <strong>9</strong>. Oznake povzemajo odgovore MOL; izvedbe nismo preverjali.</p>
-<ul>
-<li>MOL je v odgovoru navedel, da bo zadevo preveril na terenu oziroma jo obravnaval v okviru načrtovanih ureditev ali rednega vzdrževanja (pribl. 13 pobud); primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">85530</a>.</li>
-<li>MOL je v odgovoru navedel, da zadeva ni v pristojnosti MOL oziroma da zemljišče ni v lasti MOL (pribl. 8 pobud); primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">85197</a>.</li>
-<li>MOL je v odgovoru navedel, da bodo redarji oziroma inšpekcija opravili nadzor in ob kršitvah ukrepali (pribl. 7 pobud); primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">77958</a>.</li>
-</ul>
-<p>MOL je 24.&nbsp;11.&nbsp;2026 za Dnevnik navedel, da bo igrišče ob Šerkovi ulici prihodnje leto obnovljeno. Lastništvo zemljišča pod igriščem še ni urejeno. Vir: <a href="https://www.dnevnik.si/novice/ljubljana/stanovalci-so-opozarjali-na-nevarno-igrisce-zdaj-je-znano-kdaj-ga-bodo-obnovili-2842779/">Dnevnik, 24. 11. 2026</a>.</p>
-<h3>Sklep ČS</h3>
-<p>Sklep <strong>5/6</strong> (10. 10. 2023): 10.000 € za igrala (Savska / Linhartova / Mislejeva) — izvedeno 2025. Športni park Savsko naselje je bil odprt 18. 5. 2026. Predlog preplastitve igrišča ob Šerkovi na 3. seji 2023 je ostal brez sklepa.</p>
-<h3>Kaj smo naredili</h3>
-<p>24. 11. 2026 je šla na Oddelek za gospodarske dejavnosti in promet prošnja za časovnico obnove; do 27. 11. vsebinskega odgovora ni bilo. Istega tedna je pobudnik vprašal tudi upravnika stavbe in sodišče o stanju vpisa v zemljiški knjigi. Odgovora sodišča v tem pregledu še ni. Stanje: v teku.</p>
-<h3>Predlog svetu</h3>
-<span class="oznake"><span class="pristojnost p-mol">Pobuda za MOL</span></span>
-<p>Svetniki naj MOL vprašajo, ali urejanje lastništva vpliva na prenovo, načrtovano za 2027. ČS posegov na zemljišču, ki ni v lasti MOL, ne more financirati.</p>
-</div>
-</details>
-
-<details class="tema" id="hrup">
-<summary>Hrup — 16 % (88) <span class="stanje s-nic">še nič</span></summary>
-<div class="telo">
-<h3>Anketa</h3>
-<p>88 od 563. Tema je povezana s prometom in igrišči.</p>
-<h3>Pobude in odgovori MOL</h3>
-<p>Na portalu je <strong>28</strong> pobud (2016–2026, ročni pregled). Mediana dni do odgovora: <strong>9</strong>. Oznake povzemajo odgovore MOL; izvedbe nismo preverjali.</p>
-<ul>
-<li>MOL je v odgovoru navedel, da je dela naročil, jih že izvedel ali jih bo izvedel (5 pobud); primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">37439</a>.</li>
-<li>MOL je v odgovoru navedel, da ureditev trenutno ni predvidena oziroma ni v načrtu (3 pobude); primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">84459</a>.</li>
-<li>MOL je v odgovoru navedel, da bodo redarji oziroma inšpekcija opravili nadzor in ob kršitvah ukrepali (3 pobude); primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">80647</a>.</li>
-</ul>
-<h3>Sklep ČS in delo</h3>
-<p>Na 13. seji 2024 je bila razprava o hrupu pri mizi za namizni tenis; leta 2025 je bila miza zamenjana. Posebnega sklepa o hrupu v naselju ni.</p>
-<h3>Predlog svetu</h3>
-<span class="oznake"><span class="pristojnost p-sklep">Sklep sveta ČS</span></span>
-<p>Svet lahko hrup obravnava skupaj s prometom skozi naselje.</p>
-</div>
-</details>
-
-<details class="tema" id="dvigala">
-<summary>Stanovanja brez dvigala — 14 % (81) <span class="stanje s-nic">še nič</span></summary>
-<div class="telo">
-<h3>Anketa</h3>
-<p>Tema: 81 od 563. Na vprašanje o stavbah brez dvigala je odgovorilo 173 od 518, da živijo v taki stavbi.</p>
-<h3>Pobude in odgovori MOL</h3>
-<p>Na portalu ni pobud o stanovanjih brez dvigala, <strong>nova tema iz ankete</strong>. (Pobuda o dvigalu v Domu je uvrščena k Domu.)</p>
-<h3>Sklep ČS</h3>
-<p>Svet o stanovanjih brez dvigala še ni odločal. Naložbe v dvigala praviloma vodijo etažni lastniki.</p>
-<h3>Predlog svetu</h3>
-<span class="oznake"><span class="pristojnost p-sklep">Sklep sveta ČS</span></span>
-<p>Svet lahko prebivalce usmeri k informacijam o možnostih sofinanciranja, sam pa dvigal v zasebnih stavbah ne more financirati.</p>
-</div>
-</details>
-
-<details class="tema" id="starejsi">
-<summary>Več druženja za starejše — 9 % (48) <span class="stanje s-nic">še nič</span></summary>
-<div class="telo">
-<h3>Anketa</h3>
-<p>48 od 563. Povezano s pošto, Domom, klopmi in dostopnostjo.</p>
-<h3>Pobude in odgovori MOL</h3>
-<p>Na portalu ni neposrednih pobud o druženju za starejše, <strong>nova tema iz ankete</strong>.</p>
-<h3>Sklep in delo</h3>
-<p>Sklep <strong>7/8</strong> (2024): pobuda bankam za bankomat. Druženje za starejše je tudi med želenimi rabami Doma (vadba 116).</p>
-<h3>Predlog svetu</h3>
-<span class="oznake"><span class="pristojnost p-sklep">Sklep sveta ČS</span></span>
-<p>Svet lahko v programu Doma in pri pogodbeni pošti izpostavi dostopnost za starejše.</p>
-</div>
-</details>
-
-<details class="tema" id="zdravstvo">
-<summary>Dostop do zdravstvenih storitev — 7 % (42) <span class="stanje s-nic">še nič</span></summary>
-<div class="telo">
-<h3>Anketa</h3>
-<p>42 od 563 je temo izbralo med prednostnimi. Svet o tem še ni odločal.</p>
-<h3>Pobude in odgovori MOL</h3>
-<p>Na portalu so <strong>3</strong> pobude (2013–2023, ročni pregled). Mediana dni do odgovora: <strong>8</strong>.</p>
-<ul>
-<li>MOL je v odgovoru navedel obrazložitev Lekarne Ljubljana, da je vlogo za drive-in lekarno oddala na ministrstvo, pristojno za zdravje (predlagana lokacija ni v Savskem naselju) (2 pobudi); primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">61646</a>.</li>
-<li>MOL je v odgovoru navedel sporočilo ZD Ljubljana, da centra za preprečevanje in zdravljenje odvisnosti v Savsko naselje ne bodo selili (1 pobuda); primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">8228</a>.</li>
-</ul>
-<h3>Predlog svetu</h3>
-<span class="oznake"><span class="pristojnost p-mol">Pobuda za MOL</span></span>
-<p>Svet lahko od MOL zahteva pregled dostopnosti osnovnega zdravstva za prebivalce Bežigrada. To ni mala dela ČS.</p>
-</div>
-</details>
-
-<details class="tema" id="posta">
-<summary>Pošta v Savskem naselju — 79 % (353 od 445) <span class="stanje s-teku">v teku</span></summary>
-<div class="telo">
-<h3>Anketa</h3>
-<p>Pošto pogreša 353 od 445, ki so odgovorili, česa v naselju manjka (79 %). Banko pogreša 263 ljudi. Presek 24. 11. 2026, samoizbran spletni vzorec, N = 563 veljavnih odgovorov ankete.</p>
-<h3>Pobude in odgovori MOL</h3>
-<p>Na portalu je <strong>1</strong> pobuda (2021). Mediana dni do odgovora: <strong>38</strong>.</p>
-<ul>
-<li>MOL je v odgovoru navedel, da so na zemljišču dopustna vzdrževalna dela in nadomestne gradnje v enakih gabaritih ter da je namembnost območje centralnih dejavnosti brez stanovanj; o poštni storitvi se veljavni odgovor ni izrecno opredelil (1 pobuda); primer: <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">46480</a> (usoda stavbe, oddaja 24.&nbsp;8.&nbsp;2021, odgovor 1.&nbsp;10.&nbsp;2021).</li>
-</ul>
-<h3>Sklep ČS</h3>
-<p>Na 2. seji (30. 1. 2023) je bil predlog o prostorih za pošto, brez sklepa.</p>
-<h3>Kaj smo naredili</h3>
-<div class="scroll"><table class="tl kartice">
-<thead><tr><th>Kdaj</th><th>Kaj</th></tr></thead>
-<tbody>
-<tr><td data-label="Kdaj">9. 10. 2026</td><td data-label="Kaj">Pobuda Pošti Slovenije za dostopnejše storitve in sestanek; na prevzemnem mestu je mogoč prevzem, zainteresiran izvajalec je pripravljen tudi na oddajo.</td></tr>
-<tr><td data-label="Kdaj">19. 10. 2026 (10 dni)</td><td data-label="Kaj">Pošta je navedla, da bo preverila razširitev storitev pri partnerju.</td></tr>
-<tr><td data-label="Kdaj">12.–16. 11. 2026</td><td data-label="Kaj">Poslani tedanji rezultati ankete. Pošta je navedla, da anketa ni sama po sebi podlaga za novo poslovalnico.</td></tr>
-<tr><td data-label="Kdaj">24. 11. 2026</td><td data-label="Kaj">Pošta je navedla, da odločajo člani uprave in da dodatna oziroma pogodbena pošta za 2026 in 2027 trenutno ni planirana.</td></tr>
-<tr><td data-label="Kdaj">25.–27. 11. 2026</td><td data-label="Kaj">Prošnja za pisne pogoje za pogodbeno pošto; odgovor v tem pregledu še ni.</td></tr>
-</tbody>
-</table></div>
-<h3>Kako so to rešili drugje</h3>
-<p>V Avstriji je bilo leta 2025 1.339 postpartnerjev in 347 lastnih poslovalnic; primanjkljaj provizije lahko krije občina (primer Ziersdorf 2018). Vir: <a href="https://kurier.at/chronik/oesterreich/postpartner-manche-zahlen-andere-verdienen/400126241">Kurier</a>. V Nemčiji je okoli 12.800 partnerskih poslovalnic; zakon predvideva poslovalnico v krogu 2 km za strnjena naselja nad 4.000 prebivalcev. Vir: <a href="https://www.tagesschau.de/wirtschaft/unternehmen/deutsche-post-filialen-100.html">tagesschau.de</a>.</p>
-<h3>Predlog svetu</h3>
-<span class="oznake"><span class="pristojnost p-sklep">Sklep sveta ČS</span> <span class="pristojnost p-mol">Pobuda za MOL</span></span>
-<p><strong>Svet ČS Bežigrad predlaga MOL, da skupaj s Pošto Slovenije preveri možnost pogodbene pošte v Savskem naselju.</strong> To vlogo (prostor, sofinanciranje ali pogodba) bi imela MOL. Svet lahko pobudo poda, plačati pa ne more (Statut MOL, 61. člen).</p>
-</div>
-</details>
-
-<details class="tema" id="upravniki">
-<summary>Upravniki in zemljišča pod bloki <span class="stanje s-teku">v teku</span></summary>
-<div class="telo">
-<h3>Anketa</h3>
-<p>Samo skupne ocene, brez ocen posameznih upravnikov: odzivnost »sploh ne« ali »malo« 207 od 448, preglednost stroškov 171 od 441, obveščanje 190 od 443.</p>
-<h3>Pobude in odgovori MOL</h3>
-<p>Na portalu se odgovori MOL pogosto sklicujejo na lastništvo zemljišča ali postopek po zakonu o etažni lastnini in pripadajočem zemljišču (ZVEtL). To zadeva parkirišča, klopi, zelenice in igrišča. Pri teh temah je tipičen odgovor, da zadeva ni v pristojnosti MOL oziroma da zemljišče ni v lasti MOL (napotitev na etažne lastnike ali upravnika).</p>
-<h3>Kaj smo naredili</h3>
-<p>18. 11. 2026 je bila upravnikom poslana prošnja za mrežo hišnikov; del odgovorov je prispel v 0 do 7 dneh. Na zemljevidu je označenih <strong>97 parcel</strong>.</p>
-<p><a href="https://anketa.savska.org/dosje/zemljevid/"><img src="https://anketa.savska.org/dosje/zemljevid/pregled.png" alt="Predogled zemljevida: 97 označenih parcel v Savskem naselju" style="max-width:100%;height:auto;border:1px solid #dce6df;border-radius:6px;"></a><br>
-<small><a href="https://anketa.savska.org/dosje/zemljevid/">Odpri zemljevid 97 parcel</a></small></p>
-<h3>Kako so to rešili drugje</h3>
-<p>Češka: brezplačen prenos deležev zemljišč pod bloki (leta 2022 9.895 prenosov). Vir: <a href="https://www.uzsvm.gov.cz/olomoucky-uzsvm-za-rok-2022-prevedl-785-podilu-pozemku-pod-bytovymi-domy">uzsvm.gov.cz</a>. Poljska: leta 2019 samodejna pretvorba večnega uživanja v lastnino. Vir: <a href="https://www.gov.pl/web/archiwum-inwestycje-rozwoj/grunt-to-wlasnosc-nowe-prawo-juz-dziala">gov.pl</a>. Zakonodaja je državna; ČS lahko poda le pobudo.</p>
-<h3>Predlog svetu</h3>
-<span class="oznake"><span class="pristojnost p-mol">Pobuda za MOL</span></span>
-<p>Svet ČS lahko MOL in predlagateljem zakonodaje predlaga sistemsko ureditev zemljišč pod bloki. Lastništva ČS ne more urediti sama.</p>
-</div>
-</details>
-
-<details class="tema" id="kolinska">
-<summary>Kolinska — lokacijska preveritev <span class="stanje s-teku">v teku</span></summary>
-<div class="telo">
-<h3>Kaj se je zgodilo</h3>
-<p>Mestni svet MOL je 28. 9. 2026 sprejel sklep o lokacijski preveritvi za del območja OPPN 225 in 230. Objava: <a href="https://pisrs.si/api/uradni-list/objava/u20261560.pdf">Uradni list RS, št. 1560/2026</a> (2. 10. 2026); velja od 17. 10. 2026. Površine za javno rabo se po sklepu zmanjšajo z 11.967 na 5.945 m². Javna razgrnitev je potekala 7.–22. 8. 2026.</p>
-<h3>Predlog svetu</h3>
-<span class="oznake"><span class="pristojnost p-sklep">Sklep sveta ČS</span> <span class="pristojnost p-mol">Pobuda za MOL</span></span>
-<p>Svet naj zahteva seznanitev z elaboratom in s stališčem MOL do vplivov na Bežigrad in Savsko naselje (javne površine, vrtec, promet). Sklepa o lokacijski preveritvi ni mogoče popravljati; morebitne spremembe gredo prek postopka OPPN.</p>
-</div>
-</details>
-
-
-<h2 id="roki">Roki odgovorov in pravni vidiki</h2>
-<p>Stanje na dan 27.&nbsp;11.&nbsp;2026 (Europe/Ljubljana). Štetje je v koledarskih dneh od datuma oddaje do datuma vsebinskega odgovora oziroma do 27.&nbsp;11.&nbsp;2026. Avtomatska povratnica ni vsebinski odgovor. Točen datum prejema, če se razlikuje od oddaje, je v preverjanju. Uradniki so navedeni samo po funkciji oziroma službi. Sodnih opravilnih številk ni.</p>
-
-<h3>Pravna podlaga (preverjeno na uradnih virih, 27.&nbsp;11.&nbsp;2026)</h3>
-<p><strong>Zahteva po ZDIJZ.</strong> 23. člen Zakona o dostopu do informacij javnega značaja: organ je dolžan odločiti nemudoma, najkasneje pa v roku 20 delovnih dni od dneva prejema popolne zahteve. Rok je mogoče podaljšati za največ 30 delovnih dni, a le s sklepom. Vir: <a href="https://pisrs.si/pregledNpb?idPredpisa=ZAKO3336&idPredpisaChng=ZAKO3336">ZDIJZ, PISRS</a>.</p>
-<p><strong>Odgovor na dopis.</strong> 17. člen Uredbe o upravnem poslovanju: organ odgovori najpozneje v 15 dneh po prejemu dokumenta. Za zahtevnejše zadeve mora v tem roku vsaj sporočiti nadaljnji postopek in pričakovani rok odgovora. Uredba velja tudi za organe samoupravnih lokalnih skupnosti (1. člen); izjeme v 1. členu se ne nanašajo na 17. člen. Vir: <a href="https://pisrs.si/pregledPredpisa?sop=2018-01-0353">Uredba o upravnem poslovanju, PISRS</a>.</p>
-<p><strong>Pobude meščanov MOL.</strong> Na portalu in v pravnem obvestilu zavezujočega roka za odgovor ni. MOL navaja, da vse pobude prebere in nanje odgovori, a da lahko odgovor traja dlje. Storitev po navedbi portala ne nadomešča upravnih postopkov. Vir: <a href="https://pobude.ljubljana.si/PravnoObvestilo.aspx">pravno obvestilo portala</a> in <a href="https://www.ljubljana.si/sl">ljubljana.si</a>. Če je ista vsebina poslana MOL kot dopis z zahtevo po odgovoru, velja 15 dni po 17. členu uredbe.</p>
-<p><strong>Sklepi ČS do MOL.</strong> V Statutu MOL in Poslovniku Mestnega sveta MOL v objavljenih virih nismo našli posebnega roka, v katerem mora mestna uprava odgovoriti na sklep sveta ČS ali predložiti zahtevano predstavitev. Vira: <a href="https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2021-01-0669/statut-mestne-obcine-ljubljana-uradno-precisceno-besedilo">Statut MOL</a> in <a href="https://pisrs.si/pregledPredpisa?id=MP_POSL1687">Poslovnik MS MOL</a>. Če je sklep poslan MOL kot dopis z zahtevo po odgovoru, velja 15 dni po 17. členu uredbe.</p>
-<p><strong>Pošta Slovenije</strong> ni organ MOL. Istega 15-dnevnega roka za njen odgovor v tem pregledu nismo potrdili.</p>
-
-<h3>Skrajni primeri (od najdaljšega čakanja)</h3>
-<div class="scroll"><table class="tl kartice">
-<thead><tr><th>Zadeva</th><th>Oddano</th><th>Odgovor</th><th>Čakanje</th><th>Predpisani rok</th><th>Stanje</th></tr></thead>
-<tbody>
-<tr><td data-label="Zadeva">Sklep 7/6: odgovori, sestanek in predstavitev ureditve na svetu ČS</td><td data-label="Oddano">10.&nbsp;10.&nbsp;2023</td><td data-label="Odgovor">v pregledu ni potrjeno</td><td data-label="Čakanje">brez odgovora, 1144 dni do 27.&nbsp;11.&nbsp;2026</td><td data-label="Predpisani rok">posebnega roka za izvedbo sklepa ČS ni; za dopis 15 dni (UUP 17)</td><td data-label="Stanje">v preverjanju, ali je predstavitev pozneje potekala</td></tr>
-<tr><td data-label="Zadeva">Dom skupnosti: časovnica odločitve o prenovi ali novogradnji in skupnostni prostor</td><td data-label="Oddano">8.&nbsp;3.&nbsp;2024</td><td data-label="Odgovor">vmesni odgovori so bili, časovnice odločitve ni</td><td data-label="Čakanje">994 dni do 27.&nbsp;11.&nbsp;2026</td><td data-label="Predpisani rok">15 dni velja za odgovor na dopis, ne za samo odločitev</td><td data-label="Stanje">odprto; glej <a href="#dom">razdelek o Domu</a></td></tr>
-<tr><td data-label="Zadeva">Pripombe k OPPN 16, Oddelek za urejanje prostora</td><td data-label="Oddano">1.&nbsp;5.&nbsp;2026</td><td data-label="Odgovor">v pregledani pošti vsebinskega odgovora nismo odprli</td><td data-label="Čakanje">če odgovora ni, 210 dni do 27.&nbsp;11.&nbsp;2026</td><td data-label="Predpisani rok">15 dni (UUP 17), če gre za dopis</td><td data-label="Stanje">v preverjanju, ali je odgovor prispel</td></tr>
-<tr><td data-label="Zadeva">Prošnja za metodologijo in vire meritev pretočnosti (Linhartova)</td><td data-label="Oddano">5.&nbsp;6.&nbsp;2026</td><td data-label="Odgovor">samo avtomatska povratnica</td><td data-label="Čakanje">brez vsebinskega odgovora, 175 dni do 27.&nbsp;11.&nbsp;2026</td><td data-label="Predpisani rok">15 dni (UUP 17); rok se je iztekel 20.&nbsp;6.&nbsp;2026</td><td data-label="Stanje">prekoračen rok</td></tr>
-<tr><td data-label="Zadeva">Dom: vprašanje o statusu preveritve prostorov</td><td data-label="Oddano">27.&nbsp;3.&nbsp;2026</td><td data-label="Odgovor">18.&nbsp;5.&nbsp;2026</td><td data-label="Čakanje">52 dni</td><td data-label="Predpisani rok">15 dni (UUP 17); rok se je iztekel 11.&nbsp;4.&nbsp;2026</td><td data-label="Stanje">prekoračen rok; odgovor je pozneje prispel</td></tr>
-<tr><td data-label="Zadeva">Dom: prva zahteva za skupnostni prostor, pisna potrditev</td><td data-label="Oddano">8.&nbsp;3.&nbsp;2024</td><td data-label="Odgovor">sestanek 28.&nbsp;3.&nbsp;2024 (20 dni), pisna potrditev 4.&nbsp;4.&nbsp;2024</td><td data-label="Čakanje">27 dni do pisnega odgovora</td><td data-label="Predpisani rok">15 dni (UUP 17); rok se je iztekel 23.&nbsp;3.&nbsp;2024</td><td data-label="Stanje">prekoračen rok; odgovor je prispel</td></tr>
-<tr><td data-label="Zadeva">Vprašanje ministrstvu, pristojnemu za javno upravo, o nestrankarski tribuni</td><td data-label="Oddano">6.&nbsp;10.&nbsp;2026</td><td data-label="Odgovor">26.&nbsp;10.&nbsp;2026</td><td data-label="Čakanje">20 dni</td><td data-label="Predpisani rok">15 dni (UUP 17), ker gre za organ državne uprave</td><td data-label="Stanje">prekoračen rok; odgovor je prispel</td></tr>
-<tr><td data-label="Zadeva">Zahteva za pregled ureditve Linhartove / rondo Žale</td><td data-label="Oddano">17.&nbsp;5.&nbsp;2026</td><td data-label="Odgovor">5.&nbsp;6.&nbsp;2026</td><td data-label="Čakanje">19 dni</td><td data-label="Predpisani rok">15 dni (UUP 17); rok se je iztekel 1.&nbsp;6.&nbsp;2026</td><td data-label="Stanje">prekoračen rok; odgovor je prispel</td></tr>
-</tbody>
-</table></div>
-
-<h3>Koliko časa je pobudnik čakal pri Domu skupnosti</h3>
-<p>Pri Domu skupnosti pobudnik od prve zahteve 8.&nbsp;3.&nbsp;2024 čaka 994 dni; vmesni odgovori so bili, časovnice odločitve ni.</p>
-<p>Od prve pisne zahteve za skupnostni prostor (8.&nbsp;3.&nbsp;2024) do 27.&nbsp;11.&nbsp;2026 je minilo <strong>994 dni</strong>. MOL je vmes odgovarjal, a časovnice odločitve o prenovi ali novogradnji ni dal.</p>
-<p>Posamezni odgovori o Domu:</p>
-<ul>
-<li>8.&nbsp;3.&nbsp;2024: zahteva za prostor. Sestanek 28.&nbsp;3.&nbsp;2024 (20 dni), pisna potrditev 4.&nbsp;4.&nbsp;2024 (27 dni). Rok 15 dni je bil prekoračen.</li>
-<li>27.&nbsp;3.&nbsp;2026: vprašanje o statusu zabeležke in preveritve prostorov. Prvi odgovor 10.&nbsp;4.&nbsp;2026 (14 dni, v roku). Nadaljnji odgovor 24.&nbsp;4.&nbsp;2026 (14 dni od ponovnega dopisa 10.&nbsp;4., v roku). Vsebinski odgovor službe z oddelkom za nepremičnine 18.&nbsp;5.&nbsp;2026 (<strong>52 dni</strong> od 27.&nbsp;3., prekoračen rok). MOL je navedel, da prostora ni bilo na voljo, da povsem brezplačna raba ni dovoljena in da časovnica prenove še ni predvidena.</li>
-<li>21.&nbsp;8.&nbsp;2026: vprašanje o najemnini. Odgovor 24.&nbsp;8.&nbsp;2026 (3 dni, v roku).</li>
-<li>26.&nbsp;8.&nbsp;2026: vprašanje o javnem koledarju. Odgovor 28.&nbsp;8.&nbsp;2026 (2 dni, v roku).</li>
-<li>Dodatna vprašanja o ceniku, odgovor 1.&nbsp;9.&nbsp;2026 (približno 3 dni, v roku); točen datum vprašanja je v preverjanju.</li>
-<li>8.&nbsp;9.&nbsp;2026: prosti termini. Odgovor 9.&nbsp;9.&nbsp;2026 (1 dan, v roku).</li>
-</ul>
-
-<h3>Druge vloge MOL, še v teku na dan 27.&nbsp;11.&nbsp;2026</h3>
-<p>Te vloge na presečni dan še niso prekoračile predpisanega roka.</p>
-<div class="scroll"><table class="tl kartice">
-<thead><tr><th>Zadeva</th><th>Oddano</th><th>Stanje do 27.&nbsp;11.&nbsp;2026</th><th>Predpisani rok</th></tr></thead>
-<tbody>
-<tr><td data-label="Zadeva">ZDIJZ: seznam postopkov ZVEtL</td><td data-label="Oddano">18.&nbsp;11.&nbsp;2026</td><td data-label="Stanje do 27. 11. 2026">brez vsebinskega odgovora, 9 dni</td><td data-label="Predpisani rok">20 delovnih dni (ZDIJZ 23); predvidoma do 16.&nbsp;12.&nbsp;2026, točen izračun je v preverjanju (prazniki, ali rok teče od dneva prejema ali od naslednjega dne)</td></tr>
-<tr><td data-label="Zadeva">ZDIJZ: zapisniki sej Mestnega sveta in sveta ČS; dopolnitev 25.&nbsp;11.</td><td data-label="Oddano">24.&nbsp;11.&nbsp;2026</td><td data-label="Stanje do 27. 11. 2026">brez vsebinskega odgovora, 3 dni</td><td data-label="Predpisani rok">20 delovnih dni (ZDIJZ 23); predvidoma do 22.&nbsp;12.&nbsp;2026, točen izračun je v preverjanju</td></tr>
-<tr><td data-label="Zadeva">Časovnica obnove igrišča na Šerkovi</td><td data-label="Oddano">24.&nbsp;11.&nbsp;2026</td><td data-label="Stanje do 27. 11. 2026">brez vsebinskega odgovora, 3 dni</td><td data-label="Predpisani rok">15 dni (UUP 17); rok do 9.&nbsp;12.&nbsp;2026</td></tr>
-<tr><td data-label="Zadeva">Pogoji za pogodbeno pošto (Pošta Slovenije, ni MOL)</td><td data-label="Oddano">25.&nbsp;11.&nbsp;2026, dopolnitev 27.&nbsp;11.&nbsp;2026</td><td data-label="Stanje do 27. 11. 2026">brez odgovora, 2 dni</td><td data-label="Predpisani rok">istega zakonskega roka v tem pregledu nismo potrdili</td></tr>
-</tbody>
-</table></div>
-
-<h3>Odgovori, ki so prispeli v roku 15 dni (izbor)</h3>
-<ul>
-<li>27.&nbsp;3.&nbsp;2026, vprašanje, ali so bili predlogi predstavljeni svetu: odgovor 10.&nbsp;4.&nbsp;2026 (14 dni).</li>
-<li>10.&nbsp;4.&nbsp;2026, prošnja za pisni zapis obravnave: odgovor 24.&nbsp;4.&nbsp;2026 (14 dni).</li>
-<li>27.&nbsp;7.&nbsp;2026, predlogi za mrežo na igrišču na Mislejevi: odgovor Oddelka za šport 30.&nbsp;7.&nbsp;2026 (3 dni).</li>
-<li>8.&nbsp;9.&nbsp;2026, vprašanje o obsegu del na Mislejevi: odgovor 9.&nbsp;9.&nbsp;2026 (1 dan).</li>
-<li>31.&nbsp;10.&nbsp;2026, prošnja Javnemu stanovanjskemu skladu MOL za posredovanje ankete: odgovor 3.&nbsp;11.&nbsp;2026 (3 dni).</li>
-<li>Avgust in september 2026, vprašanja o Domu: 1 do 3 dni, glej zgoraj.</li>
-</ul>
-<p>Na portalu Pobude meščanov je mediana dni do odgovora v letu 2026 znašala 22 dni (pregled 914 pobud, stanje september 2026). To je nad 15 dnevi iz uredbe, vendar portal sam zavezujočega roka ne določa. Izvedbe na terenu nismo preverjali.</p>
-<p><strong>Predlog za svet.</strong> <span class="oznake"><span class="pristojnost p-sklep">Sklep sveta ČS</span> <span class="pristojnost p-mol">Pobuda za MOL</span></span> Svet lahko predlaga, da MOL na pobude, ki jih posreduje svet, odgovori v določenem roku, na primer 30 dni, in naj odziv spremlja. Za dopise organov že velja 15 dni po 17. členu uredbe; za sklepe ČS v statutu in poslovniku posebnega roka v objavljenih virih nismo našli.</p>
-
-<h2 id="predlogi">Predlogi za svet (na kratko)</h2>
-<p>Pri vsakem predlogu je označena pristojnost. Tako ločimo, kaj lahko svet ČS Bežigrad premakne sam že na naslednji seji (sklep sveta, mala dela, delo odbora ali skupni ogled) in kje je za premik potreben odziv MOL.</p>
-<p class="legenda-pristojnost meta"><span class="oznake"><span class="pristojnost p-sklep">Sklep sveta ČS</span></span> <span class="oznake"><span class="pristojnost p-mala">Mala dela ČS</span></span> <span class="oznake"><span class="pristojnost p-mol">Pobuda za MOL</span></span> <span class="oznake"><span class="pristojnost p-ogled">Skupni ogled / odbor ČS</span></span></p>
-<ol class="predlogi">
-  <li><span class="oznake"><span class="pristojnost p-sklep">Sklep sveta ČS</span></span> V program dela 2027 uvrstiti točke z visokim deležem v anketi, z navedbo, da gre za samoizbran vzorec in presek 24. 11. 2026.</li>
-  <li><span class="oznake"><span class="pristojnost p-sklep">Sklep sveta ČS</span> <span class="pristojnost p-mol">Pobuda za MOL</span></span> Linhartova: stališče sveta in zahteva po meritvah.</li>
-  <li><span class="oznake"><span class="pristojnost p-sklep">Sklep sveta ČS</span> <span class="pristojnost p-mol">Pobuda za MOL</span></span> Pošta: predlog MOL, da skupaj s Pošto Slovenije preveri možnost pogodbene pošte.</li>
-  <li><span class="oznake"><span class="pristojnost p-mol">Pobuda za MOL</span></span> Dom na Belokranjski 6: časovnica odločitve in skupnostni prostor.</li>
-  <li><span class="oznake"><span class="pristojnost p-mol">Pobuda za MOL</span></span> Igrišče ob Šerkovi: vprašanje MOL, ali lastništvo vpliva na obnovo v letu 2027.</li>
-  <li><span class="oznake"><span class="pristojnost p-sklep">Sklep sveta ČS</span> <span class="pristojnost p-mol">Pobuda za MOL</span></span> Kolinska: seznanitev z elaboratom. Zemljišča pod bloki: pobuda za sistemsko ureditev.</li>
-  <li><span class="oznake"><span class="pristojnost p-mala">Mala dela ČS</span></span> Mala dela (vsaj 20 % sredstev ČS): predloge pripraviti za spomladanski poziv 2027, le za zemljišča MOL.</li>
-  <li><span class="oznake"><span class="pristojnost p-sklep">Sklep sveta ČS</span></span> Javnost: dnevni red vsaj štiri dni pred sejo; zapisniki brez večtedenske zamude.</li>
-</ol>
-<p>ČS lahko predlaga MOL, ne more pa sama financirati storitev ali posegov zunaj zemljišč MOL (Statut MOL, 61. člen).</p>
-
-<div class="sodelovanje" id="sodelovanje">
-<h2>Kako sodelujemo</h2>
-<p>Pobuda je nestrankarska. Vse liste in vse izvoljene svetnice ter svetnike obravnava enako: isti pregled, iste vire in iste predloge.</p>
-<p>Pred posamezno sejo sveta ali odbora ČS lahko pobuda pripravi kratek enostranski povzetek za konkretno točko (dejstva iz ankete in predlog sklepa) ter sodeluje na seji odbora ali na terenskem obhodu.</p>
-<p>Če svetniki, svetnice ali občinske službe opazijo napako, dopolnitev ali nov podatek, naj to sporočijo na uradni naslov pobude <a href="mailto:savskonaselje1@gmail.com">savskonaselje1@gmail.com</a> (isti javni naslov kot na <a href="https://anketa.savska.org/">anketa.savska.org</a>), da stran sproti posodobimo. Stran vabimo k odprtemu dialogu.</p>
-</div>
-
-<h2>Viri</h2>
-<ul>
-  <li>Savska anketa, izvoz s presekom 24. 11. 2026, N = 563, samoizbran spletni vzorec. <a href="https://anketa.savska.org/pregled/">anketa.savska.org/pregled</a></li>
-  <li>Savski zapisnik (sklepi in zapisniki sej ČS Bežigrad). <a href="https://anketa.savska.org/zapisnik/">anketa.savska.org/zapisnik</a></li>
-  <li>Portal Pobude meščanov MOL, ožje območje Savskega naselja, 914 pobud, stanje 29.&nbsp;9.&nbsp;2026. Najpogostejši odgovori MOL so povzeti po pregledu za dosje z 27.&nbsp;11.&nbsp;2026. Neposredne povezave na posamezno pobudo portal ne omogoča; naveden je ID. <a href="https://pobude.ljubljana.si/PregledOdgovorjenihPobud.aspx">pobude.ljubljana.si</a></li>
-  <li>Zakon o dostopu do informacij javnega značaja, 23. člen; Uredba o upravnem poslovanju, 17. člen (PISRS, preverjeno 27.&nbsp;11.&nbsp;2026). Pravno obvestilo portala Pobude meščanov MOL.</li>
-  <li>Zahteve po ZDIJZ (18., 24. in 25.&nbsp;11.&nbsp;2026): glavna pisarna MOL in ČS Bežigrad; do 27.&nbsp;11.&nbsp;2026 so prispele samo avtomatske povratnice.</li>
-  <li>Dnevnik, 24. 11. 2026, o napovedi obnove igrišča ob Šerkovi; Dnevnik, 3. 6. 2025, o stopnicah Doma.</li>
-  <li>Uradni list RS, št. 1560/2026, lokacijska preveritev Kolinska.</li>
-  <li>Zemljevid parcel (97 označenih): <a href="https://anketa.savska.org/dosje/zemljevid/">https://anketa.savska.org/dosje/zemljevid/</a></li>
-  <li>Primeri iz tujine so navedeni pri posameznih temah z zveznimi povezavami (preverjeni 27. 11. 2026).</li>
-</ul>
-
-<p class="foot">Stanje dokumenta: 27. 11. 2026 (Europe/Ljubljana). Pripravil pobudnik za Savsko naselje za svetnice in svetnike ČS Bežigrad. V besedilu so javni podatki z viri. Osebnih podatkov prebivalcev ni.</p>
+<p class="noga">Stanje dokumenta: 27. 11. 2026 (Europe/Ljubljana). Pripravil pobudnik za Savsko naselje za svetnice in svetnike ČS Bežigrad. V besedilu so javni podatki z viri. Osebnih podatkov prebivalcev ni.</p>
 </body>
 </html>
