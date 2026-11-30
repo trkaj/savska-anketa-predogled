@@ -4,7 +4,7 @@ PRODID:-//Savsko naselje//Razpisi//SL
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Razpisi za Savsko naselje
-X-WR-CALDESC:Roki razpisov za projekte v Savskem naselju (promet, garaže, zrak, zelenje, skupnost, šolstvo). Preverjeno 29. 11. 2026. Volilno nevtralno.
+X-WR-CALDESC:Roki razpisov za projekte v Savskem naselju (promet, garaže, zrak, zelenje, skupnost, šolstvo). Preverjeno 30. 11. 2026. Volilno nevtralno.
 X-WR-TIMEZONE:Europe/Ljubljana
 BEGIN:VTIMEZONE
 TZID:Europe/Ljubljana
@@ -1010,12 +1010,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mz-dober-tek-2026-2036@anketa.savska.org
-DTSTAMP:20261118T133000Z
-DTSTART;TZID=Europe/Ljubljana:20261212T235900
-DTEND;TZID=Europe/Ljubljana:20261213T001400
+DTSTAMP:20261130T054000Z
+DTSTART;TZID=Europe/Ljubljana:20261204T235900
+DTEND;TZID=Europe/Ljubljana:20261205T001400
 SUMMARY:MZ: javna razprava o predlogu Nacionalnega programa o prehrani in t
  elesni dejavnosti za zdravje – Dober tek\, Slovenija 2026–2036
-DESCRIPTION:Dober tek Slovenija 2026–2036\nRok: Pripombe do 12. 12. 2026 
+DESCRIPTION:Dober tek Slovenija 2026–2036\nRok: Pripombe do 4. 12. 2026 (prej 12. 12.) 
  na gp.mz@gov.si (sklic 0070-220/2026-2711) ali po pošti na Ministrstvo za
   zdravje\, Štefanova ulica 5\, 1000 Ljubljana.\nZnesek: Ni denarja. Javna
   razprava o nacionalnem programu (prehrana\, gibanje\, aktivno staranje\, 
