@@ -146,3 +146,5 @@ h2,h3,h4,.foot b{color:#1f4d2b}
 @media(max-width:650px){
   .task-link,.place,.qa,.school-example,.notebox,.current-meeting-banner{border-radius:12px}
 }
+
+.completeness h2{font:600 1.15rem/1.4 var(--sans);letter-spacing:normal;margin:0 0 .5rem}.completeness p{margin:.4rem 0}.completeness ul{margin:.3rem 0 .3rem 1.2rem}

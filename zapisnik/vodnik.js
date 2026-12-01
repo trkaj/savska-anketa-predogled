@@ -28,7 +28,7 @@ function taskLink(route,title,description) {
 }
 function showHome() {
   const next=scheduledMeetings(db.meetingUpdates.sessions)[0], t=db.safeRoute;
-  app.innerHTML='<section class="hero home-hero"><div class="heroText"><div class="kicker">LJUBLJANA · BEŽIGRAD</div>'+
+  app.innerHTML=completenessNotice()+'<section class="hero home-hero"><div class="heroText"><div class="kicker">LJUBLJANA · BEŽIGRAD</div>'+
     '<h1>Kaj se dogaja <br>v soseski<span>?</span></h1><p>Poiščite, kaj so prebivalci predlagali, kdo je odgovoril in kaj je bilo izvedeno.</p>'+
     siteSearchForm('','Iskanje po Savskem zapisniku')+searchExamples()+'</div>'+
     '<figure><img src="savske-stolpnice.webp" width="960" height="722" alt="Savske stolpnice med gradnjo leta 1958"><figcaption>Savske stolpnice, 1958 · '+link('https://commons.wikimedia.org/wiki/File:Stolpnice_v_Savskem_naselju_v_Ljubljani_1958.jpg','Peter Strnad')+'</figcaption></figure></section>'+

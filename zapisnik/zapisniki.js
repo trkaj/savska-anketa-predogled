@@ -58,7 +58,7 @@ function missingMinutes() {
   const missing=db.meetings.filter(m=>!m.pdf);
   const recent=db.meetings.filter(m=>m.pdf&&m.date>='2026-09-29');
   const coverage=missing.length?'<p>Za naslednje seje je v evidenci samo sklic.</p><ul>'+missing.map(m=>'<li>'+link(m.url,m.title+' · '+day(m.date))+'</li>').join('')+'</ul>':'<p>Za vseh '+db.meetings.length+' evidentiranih sej mandata je na voljo uradni zapisnik s prepisom.</p>';
-  return '<section class="missing"><h2>Pokritost arhiva zapisnikov</h2>'+coverage+'<h3>Nazadnje dopolnjeni zapisniki</h3><ul>'+
+  return completenessNotice()+'<section class="missing"><h2>Pokritost arhiva zapisnikov</h2>'+coverage+'<h3>Nazadnje dopolnjeni zapisniki</h3><ul>'+
     recent.map(m=>'<li>'+anchor('zapisniki/'+m.date+(m.readerNotes?'/vse':'/1'),m.title+' · '+day(m.date))+' · '+link(m.pdf,'Izvirnik MOL')+'</li>').join('')+
     '</ul><h3>Katere priloge še potrebujemo?</h3><p>Sklep 4/24 napotuje na arhivske obračunske tabele za sejnine. Sklep 5/24 potrjuje poročilo o malih delih. V objavljenem zapisniku ni razčlenitve končnih stroškov za posamezno lokacijo.</p><div class="links">'+anchor('finance/sejnine','Izplačila sejnin')+anchor('finance/dela','Dokazila za mala dela')+'</div></section>';
 }
@@ -78,7 +78,7 @@ function drawDocument(m,pages,part,params) {
       '<label>Prikaz <select id="docpage">'+options+'<option value="vse" '+(all?'selected':'')+'>Vse strani</option></select></label>'+
       (!all&&number<pages.length?move(number+1,'Naslednja stran'):'')+'</div>';
   const shown = all?pages:[pages[number-1]];
-  app.innerHTML='<div class="links">'+anchor(archiveHref('','',params),query?'Nazaj na zadetke':'Vsi zapisniki')+anchor('seje/'+m.date,'Povzetek, sklepi in navzočnost')+'</div>'+
+  app.innerHTML='<div class="links">'+anchor(archiveHref('','',params),query?'Nazaj na zadetke':'Vsi zapisniki')+anchor('seje/'+m.date,'Povzetek, sklepi in navzočnost')+(db.verifikacija?.txt?.[m.date]?'<a href="'+h(db.verifikacija.txt[m.date])+'" download>Prenesi besedilo (.txt)</a>':'')+'</div>'+
     head(m.title+' · '+day(m.date),'Prepis uradnega zapisnika po straneh. Skenirane preglednice ohranijo številko strani, vrstni red celic v prepisu pa se lahko razlikuje od izvirnika.')+
     (m.readerNotes?(all?readerNotes(m):'<div class="links">'+move('vse','Povzetek in celoten prepis')+'</div>'):'')+
     nav+
@@ -89,13 +89,27 @@ function drawDocument(m,pages,part,params) {
     (!all&&number<pages.length?'<div class="links">'+move(number+1,'Nadaljuj na stran '+(number+1))+'</div>':'');
   document.getElementById('docpage').onchange=e=>{location.hash=archiveHref(m.date,e.target.value,params)};
 }
+function completenessNotice() {
+  const v=db.verifikacija;
+  if(!v) return '';
+  const list=(items,empty)=>items.length?'<ul>'+items.map(x=>'<li>'+(x.url?link(x.url,x.title+' · '+day(x.date)):h(x.title+' · '+day(x.date)))+(x.note?' · '+h(x.note):'')+'</li>').join('')+'</ul>':'<b>'+empty+'</b>';
+  return '<section class="notebox completeness" aria-label="Popolnost arhiva zapisnikov"><h2>Popolnost arhiva · preverjeno '+h(day(v.date))+'</h2>'+
+   '<p>Na uradni strani MOL je za mandat 2022–2026 objavljenih '+v.official+' sej Sveta ČS Bežigrad, od '+h(day(v.firstSession))+' do '+h(day(v.lastSession))+'. Vseh '+v.official+' je v tem arhivu s celotnim besedilom uradnega zapisnika ('+v.pages+' strani). '+
+   link(v.source,'Seznam sej pri MOL')+'</p>'+
+   '<p><b>Manjkajoče seje:</b> '+list(v.missing,'nobena')+'</p>'+
+   '<p><b>Okrnjeni zapisniki:</b> '+list(v.truncated,'noben')+'</p>'+
+   '<p><b>Zapisniki, ki jih MOL še ni objavil:</b> '+list(v.unpublished,'nobeden')+'</p>'+
+   (v.cancelled.length?'<p><b>Preklicane seje (zapisnika ni):</b></p>'+list(v.cancelled,'')+'':'')+
+   '<p class="meta">'+h(v.note)+'</p>'+
+   '<p>Za strojno branje in prenos: '+'<a href="strojno/zapisniki.csv" download>zapisniki.csv</a> · <a href="strojno/zapisniki.jsonl" download>zapisniki.jsonl</a> · <a href="strojno/README.txt">opis izvoza</a>. Besedilo posamezne seje (.txt) je na strani vsakega zapisnika.</p></section>';
+}
 function showTranscriptList(params) {
   const meta=db.meetings.filter(m=>m.pdf);
   const pagesTotal=meta.reduce((n,m)=>n+corpus[m.date].length,0);
   const years=[...new Set(meta.map(m=>m.date.slice(0,4)))];
   const options=(values,key)=>values.map(v=>'<option'+(v===params.get(key)?' selected':'')+'>'+h(v)+'</option>').join('');
   app.innerHTML=head('Iskanje po zapisnikih','Preiščite celotna besedila in priloge. Vpišite del imena ulice, temo ali številko sklepa. Več iskalnih izrazov se mora pojaviti na isti strani. Iščete lahko tudi brez šumnikov.')+
-   '<div class="links">'+anchor('zapisniki/manjkajo','Pokritost arhiva')+anchor('sled/5-14','Sled sklepa 5/14 o varni poti')+(db.meetingUpdates.sessions.length?anchor('seje/aktualno','Zapisniki po volitvah 2026'):'')+'</div>'+
+   completenessNotice()+'<div class="links">'+anchor('zapisniki/manjkajo','Pokritost arhiva')+anchor('sled/5-14','Sled sklepa 5/14 o varni poti')+(db.meetingUpdates.sessions.length?anchor('seje/aktualno','Zapisniki po volitvah 2026'):'')+'</div>'+
    '<div class="tools"><label>Iskanje po besedilu<input type="search" id="minute-query" placeholder="Npr. Endliherjeva, prehodi, 5/14" value="'+h(params.get('q')||'')+'"></label>'+
    '<label>Leto<select id="minute-year"><option value="">Vsa leta</option>'+options(years,'leto')+'</select></label>'+
    '<label>Vrsta seje<select id="minute-type"><option value="">Vse vrste</option>'+options(['redna','izredna','korespondenčna'],'vrsta')+'</select></label></div>'+
