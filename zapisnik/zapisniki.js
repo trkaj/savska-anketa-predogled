@@ -58,7 +58,7 @@ function missingMinutes() {
   const missing=db.meetings.filter(m=>!m.pdf);
   const recent=db.meetings.filter(m=>m.pdf&&m.date>='2026-09-29');
   const coverage=missing.length?'<p>Za naslednje seje je v evidenci samo sklic.</p><ul>'+missing.map(m=>'<li>'+link(m.url,m.title+' · '+day(m.date))+'</li>').join('')+'</ul>':'<p>Za vseh '+db.meetings.length+' evidentiranih sej mandata je na voljo uradni zapisnik s prepisom.</p>';
-  return completenessNotice()+'<section class="missing"><h2>Pokritost arhiva zapisnikov</h2>'+coverage+'<h3>Nazadnje dopolnjeni zapisniki</h3><ul>'+
+  return '<section class="missing"><h2>Pokritost arhiva zapisnikov</h2>'+coverage+'<h3>Nazadnje dopolnjeni zapisniki</h3><ul>'+
     recent.map(m=>'<li>'+anchor('zapisniki/'+m.date+(m.readerNotes?'/vse':'/1'),m.title+' · '+day(m.date))+' · '+link(m.pdf,'Izvirnik MOL')+'</li>').join('')+
     '</ul><h3>Katere priloge še potrebujemo?</h3><p>Sklep 4/24 napotuje na arhivske obračunske tabele za sejnine. Sklep 5/24 potrjuje poročilo o malih delih. V objavljenem zapisniku ni razčlenitve končnih stroškov za posamezno lokacijo.</p><div class="links">'+anchor('finance/sejnine','Izplačila sejnin')+anchor('finance/dela','Dokazila za mala dela')+'</div></section>';
 }
@@ -109,7 +109,7 @@ function showTranscriptList(params) {
   const years=[...new Set(meta.map(m=>m.date.slice(0,4)))];
   const options=(values,key)=>values.map(v=>'<option'+(v===params.get(key)?' selected':'')+'>'+h(v)+'</option>').join('');
   app.innerHTML=head('Iskanje po zapisnikih','Preiščite celotna besedila in priloge. Vpišite del imena ulice, temo ali številko sklepa. Več iskalnih izrazov se mora pojaviti na isti strani. Iščete lahko tudi brez šumnikov.')+
-   completenessNotice()+'<div class="links">'+anchor('zapisniki/manjkajo','Pokritost arhiva')+anchor('sled/5-14','Sled sklepa 5/14 o varni poti')+(db.meetingUpdates.sessions.length?anchor('seje/aktualno','Zapisniki po volitvah 2026'):'')+'</div>'+
+   '<div class="links">'+anchor('zapisniki/manjkajo','Pokritost arhiva')+anchor('sled/5-14','Sled sklepa 5/14 o varni poti')+(db.meetingUpdates.sessions.length?anchor('seje/aktualno','Zapisniki po volitvah 2026'):'')+'</div>'+
    '<div class="tools"><label>Iskanje po besedilu<input type="search" id="minute-query" placeholder="Npr. Endliherjeva, prehodi, 5/14" value="'+h(params.get('q')||'')+'"></label>'+
    '<label>Leto<select id="minute-year"><option value="">Vsa leta</option>'+options(years,'leto')+'</select></label>'+
    '<label>Vrsta seje<select id="minute-type"><option value="">Vse vrste</option>'+options(['redna','izredna','korespondenčna'],'vrsta')+'</select></label></div>'+
