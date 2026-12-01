@@ -4,7 +4,7 @@ PRODID:-//Savsko naselje//Razpisi//SL
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Razpisi za Savsko naselje
-X-WR-CALDESC:Roki razpisov za projekte v Savskem naselju (promet, garaže, zrak, zelenje, skupnost, šolstvo). Preverjeno 30. 11. 2026. Volilno nevtralno.
+X-WR-CALDESC:Roki razpisov za projekte v Savskem naselju (promet, garaže, zrak, zelenje, skupnost, šolstvo). Preverjeno 1. 12. 2026. Volilno nevtralno.
 X-WR-TIMEZONE:Europe/Ljubljana
 BEGIN:VTIMEZONE
 TZID:Europe/Ljubljana
@@ -1694,6 +1694,31 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Rok: Obzorje Evropa: demenca in neformalni oskrbovalci 2027
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:csf-srednji-veliki-2027@anketa.savska.org
+DTSTAMP:20261201T054500Z
+DTSTART;TZID=Europe/Ljubljana:20270201T150000
+DTEND;TZID=Europe/Ljubljana:20270201T151500
+SUMMARY:EEA Civil Society Fund Slovenija: srednji in veliki projekti ter te
+ matske mreže NVO
+DESCRIPTION:CSF srednji/veliki projekti 2027\nRok: 1. 2. 2027 do 15.00 (por
+ tal e-grant). Informativna delavnica 16. 12. 2026 ob 10.00.\nZnesek: skupa
+ j 1.665.000 €\; srednji 30.000–80.000 €\, veliki 80.001–120.000 
+ €\, tematske mreže 80.001–150.000 €\; brez sofinanciranja.\nKdo: ne
+ vladne organizacije (ZNOrg)\; partnerji tudi neformalne skupine.\nKorist z
+ a Savsko: večletni projekt NVO za participacijo\, socialno pravičnost al
+ i zeleni prehod v naselju.
+URL:https://eeagrants.org/sl/eea-civil-society-fund-slovenia/calls/call-pro
+ posals-medium-large-projects-and-thematic-networks
+LOCATION:Savsko naselje / razpis
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rok: CSF srednji/veliki projekti 2027
 TRIGGER:-P14D
 END:VALARM
 END:VEVENT
