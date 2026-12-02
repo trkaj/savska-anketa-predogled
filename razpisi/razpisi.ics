@@ -4,7 +4,7 @@ PRODID:-//Savsko naselje//Razpisi//SL
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Razpisi za Savsko naselje
-X-WR-CALDESC:Roki razpisov za projekte v Savskem naselju (promet, garaže, zrak, zelenje, skupnost, šolstvo). Preverjeno 1. 12. 2026. Volilno nevtralno.
+X-WR-CALDESC:Roki razpisov za projekte v Savskem naselju (promet, garaže, zrak, zelenje, skupnost, šolstvo). Preverjeno 2. 12. 2026. Volilno nevtralno.
 X-WR-TIMEZONE:Europe/Ljubljana
 BEGIN:VTIMEZONE
 TZID:Europe/Ljubljana
@@ -1719,6 +1719,30 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Rok: CSF srednji/veliki projekti 2027
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eu4h-2027-pj02@anketa.savska.org
+DTSTAMP:20261202T054500Z
+DTSTART;TZID=Europe/Ljubljana:20270224T170000
+DTEND;TZID=Europe/Ljubljana:20270224T171500
+SUMMARY:EU4Health: družbena omrežja in duševno zdravje otrok in mladih
+DESCRIPTION:EU4Health – družbena omrežja in duševno zdravje mladih\nRo
+ k: 24. 2. 2027 ob 17.00 (CET)\, portal EU Funding & Tenders.\nZnesek: okvi
+ rno 1.000.000 € (en projekt)\, 60 % sofinanciranje.\nKdo: konzorcij najm
+ anj 5 upravičencev iz 5 držav.\nKorist za Savsko: šola in mladi kot pil
+ ot za delavnice o varni rabi družbenih omrežij.\nRazpis: https://ec.euro
+ pa.eu/info/funding-tenders/opportunities/docs/2021-2027/eu4h/wp-call/2027/
+ call-fiche_eu4h-2027-sante-01-pj_en.pdf
+URL:https://hadea.ec.europa.eu/calls-proposals/call-proposals-address-broad
+ er-impacts-social-media-health-and-well-being-focusing-mental-health_en
+LOCATION:Savsko naselje / razpis
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rok: EU4Health PJ-02
 TRIGGER:-P14D
 END:VALARM
 END:VEVENT
