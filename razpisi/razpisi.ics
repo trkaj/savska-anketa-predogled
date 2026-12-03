@@ -4,7 +4,7 @@ PRODID:-//Savsko naselje//Razpisi//SL
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Razpisi za Savsko naselje
-X-WR-CALDESC:Roki razpisov za projekte v Savskem naselju (promet, garaže, zrak, zelenje, skupnost, šolstvo). Preverjeno 2. 12. 2026. Volilno nevtralno.
+X-WR-CALDESC:Roki razpisov za projekte v Savskem naselju (promet, garaže, zrak, zelenje, skupnost, šolstvo). Preverjeno 3. 12. 2026. Volilno nevtralno.
 X-WR-TIMEZONE:Europe/Ljubljana
 BEGIN:VTIMEZONE
 TZID:Europe/Ljubljana
@@ -1743,6 +1743,30 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Rok: EU4Health PJ-02
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eitcc-resilience-roadmaps-2027@anketa.savska.org
+DTSTAMP:20261203T055000Z
+DTSTART;TZID=Europe/Ljubljana:20270125T170000
+DTEND;TZID=Europe/Ljubljana:20270125T171500
+SUMMARY:EIT Kultura in ustvarjalnost: Resilience Roadmaps
+DESCRIPTION:EIT Culture & Creativity – Resilience Roadmaps\nRok: 25. 1. 2
+ 027 ob 17.00 (CET).\nZnesek: do 127.500 € na projekt\, do 100 % stroško
+ v.\nKdo: konzorcij 2–4 organizacij\; nosilec kulturna/ustvarjalna organi
+ zacija\, vsaj en javni organ.\nKorist za Savsko: medgeneracijski načrt od
+ pornosti soseske z vsaj 65 prebivalci.\nRazpis: https://eit-culture-creati
+ vity.eu/sites/default/files/2026-11/EITCC_Resilience_Roadmaps_Call_2511202
+ 6_To%20be%20published.pdf
+URL:https://eit-culture-creativity.eu/your-opportunities/calls-funding/resi
+ lience-roadmaps
+LOCATION:Savsko naselje / razpis
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rok: EIT Resilience Roadmaps
 TRIGGER:-P14D
 END:VALARM
 END:VEVENT
