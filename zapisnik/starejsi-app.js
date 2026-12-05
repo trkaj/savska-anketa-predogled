@@ -27,7 +27,7 @@ const count=(m,s)=>m.attendance.members.filter(v=>s.includes(v.state)).length;
 const head=(t,d)=>'<h1 class="view-title">'+h(t)+'</h1><p class="lead">'+h(d)+'</p>';
 const pill=s=>'<span class="pill'+(/ni zanesljivega|Brez zapisnika|Preklic/.test(s)?' amber':'')+'">'+h(s)+'</span>';
 function detail(id,meta,title,status,body,open){return '<details class="item" id="'+h(id)+'"'+(open?' open':'')+'><summary><span class="sumText"><span class="sumMeta">'+h(meta)+'</span><strong>'+h(title)+'</strong></span>'+pill(status)+'<span class="expand" aria-hidden="true"></span></summary><div class="inside">'+body+'</div></details>'}
-const OCR='<div class="notebox ocr-note"><b>Podatki iz skeniranih zapisnikov (OCR).</b> Besedilo je samodejno prepoznano in lahko vsebuje napake. Polja, ki jih ni bilo mogoče zanesljivo izluščiti, so označena kot »'+NONE+'«. Za verodostojen podatek vedno odprite izvirni zapisnik. Odstranjeni so telefoni, e-pošta, hišne številke in identifikacijske številke (EMŠO, davčna), če se pojavijo.</div>';
+const OCR='<div class="notebox ocr-note"><b>Podatki iz skeniranih zapisnikov (OCR).</b> Besedilo je samodejno prepoznano in lahko vsebuje napake. Polja, ki jih ni bilo mogoče zanesljivo izluščiti, so označena kot »'+NONE+'«. Za verodostojen podatek vedno odprite izvirni zapisnik.</div>';
 function filterForm(st,fields,placeholder,label){
   let selects='';
   for(const [name,lab,choices,all] of fields)selects+='<label>'+h(lab)+'<select id="'+name+'"><option value="">'+h(all||'Vse možnosti')+'</option>'+choices.map(v=>{const [val,desc]=Array.isArray(v)?v:[v,v];return '<option value="'+h(val)+'"'+(st[name]===val?' selected':'')+'>'+h(desc)+'</option>'}).join('')+'</select></label>';
@@ -265,7 +265,7 @@ function drawMinute(m,pages,part,params){
     '<label>Prikaz <select id="docpage">'+pages.map(p=>'<option value="'+p.n+'" '+(!all&&p.n===number?'selected':'')+'>Stran '+p.n+'</option>').join('')+'<option value="vse" '+(all?'selected':'')+'>Vse strani</option></select></label>'+
     (!all&&number<pages.length?move(number+1,'Naslednja stran'):'')+'</div>';
   const shown=all?pages:[pages[number-1]];
-  const transNote='<div class="notebox ocr-note"><b>Samodejni '+(word?'prepis dokumenta':'OCR prepis')+'.</b> Besedilo je strojno razpoznano in lahko vsebuje napake (številke, imena, razpored v tabelah). Verodostojen je izvirnik'+(word?' (povezava do dokumenta)':' — primerjajte z isto stranjo PDF')+'. Odstranjeni so telefoni, e-pošta, hišne številke in identifikacijske številke (EMŠO, davčna), če se pojavijo.</div>';
+  const transNote='<div class="notebox ocr-note"><b>Samodejni '+(word?'prepis dokumenta':'OCR prepis')+'.</b> Besedilo je strojno razpoznano in lahko vsebuje napake (številke, imena, razpored v tabelah). Verodostojen je izvirnik'+(word?' (povezava do dokumenta)':' — primerjajte z isto stranjo PDF')+'.</div>';
   app.innerHTML='<div class="links">'+a(zHref('', '', params),query?'Nazaj na zadetke':'Vsi zapisniki')+a(key+'/seje/'+m.date,'Povzetek, sklepi in navzočnost')+link(m.pdf,word?'Izvirni zapisnik (Word)':'Izvirni zapisnik')+(m.docs||[]).filter(d=>d.url!==m.pdf).map(d=>link(d.url,d.name)).join('')+link(m.url,'Uradna stran seje')+'</div>'+
     head(m.title+' · '+day(m.date),word?'Prepis uradnega zapisnika (dokument Word, prikazan kot celota).':'Prepis uradnega zapisnika po straneh. Skenirane preglednice ohranijo številko strani, vrstni red celic v prepisu pa se lahko razlikuje od izvirnika.')+
     transNote+nav+

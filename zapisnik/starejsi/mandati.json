@@ -2,7 +2,7 @@
  "generated": "2026-12-05",
  "source": "https://www.ljubljana.si/sl/seje-mestnega-sveta-odborov-in-komisij-mestnega-sveta-svetov-cetrtnih-skupnosti?c=3&d=15",
  "note": "Arhiv MOL za ČS Bežigrad sega do 1. seje 10. 11. 2010 (mandat 2010–2014). Zapisnikov mandata 2006–2010 in starejših v arhivu MOL ni.",
- "method": "Podatki so samodejno izluščeni iz skeniranih zapisnikov s prepoznavo besedila (OCR). Številke sklepov, glasovanja in poimenska prisotnost lahko vsebujejo napake; za verodostojen podatek vedno odprite izvirni zapisnik. Odstranjeni so telefoni, e-pošta, hišne številke in identifikacijske številke (EMŠO, davčna), če se pojavijo. V prepisih zapisnikov so imena bela, kot v izvirniku.",
+ "method": "Podatki so samodejno izluščeni iz skeniranih zapisnikov s prepoznavo besedila (OCR). Številke sklepov, glasovanja in poimenska prisotnost lahko vsebujejo napake; za verodostojen podatek vedno odprite izvirni zapisnik. Prepisi in izvlečki sledijo javno objavljenim zapisnikom MOL, brez prikrivanja vsebine.",
  "mandates": [
   {
    "key": "2018-2022",
@@ -36,7 +36,7 @@
    "held": 47,
    "withMinutes": 42,
    "decisions": 144,
-   "savsko": 91,
+   "savsko": 90,
    "finance": 42,
    "meetings": 47
   },
@@ -54,7 +54,7 @@
    "held": 41,
    "withMinutes": 38,
    "decisions": 119,
-   "savsko": 44,
+   "savsko": 43,
    "finance": 54,
    "meetings": 41
   }
