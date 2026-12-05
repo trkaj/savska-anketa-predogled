@@ -148,3 +148,4 @@ h2,h3,h4,.foot b{color:#1f4d2b}
 }
 
 .completeness h2{font:600 1.15rem/1.4 var(--sans);letter-spacing:normal;margin:0 0 .5rem}.completeness p{margin:.4rem 0}.completeness ul{margin:.3rem 0 .3rem 1.2rem}
+.older-link{margin:8px 0 0;font-size:14px}.older-link a{color:var(--dim);font-weight:650;text-decoration:none}.older-link a:hover{color:var(--green);text-decoration:underline}
