@@ -4,7 +4,7 @@ PRODID:-//Savsko naselje//Razpisi//SL
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Razpisi za Savsko naselje
-X-WR-CALDESC:Roki razpisov za projekte v Savskem naselju (promet, garaže, zrak, zelenje, skupnost, šolstvo). Preverjeno 4. 12. 2026. Volilno nevtralno.
+X-WR-CALDESC:Roki razpisov za projekte v Savskem naselju (promet, garaže, zrak, zelenje, skupnost, šolstvo). Preverjeno 5. 12. 2026. Volilno nevtralno.
 X-WR-TIMEZONE:Europe/Ljubljana
 BEGIN:VTIMEZONE
 TZID:Europe/Ljubljana
@@ -1769,6 +1769,34 @@ ACTION:DISPLAY
 DESCRIPTION:Rok: EIT Resilience Roadmaps
 TRIGGER:-P14D
 END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mol-nvo-okolje-2027@anketa.savska.org
+DTSTAMP:20261205T054500Z
+DTSTART;TZID=Europe/Ljubljana:20261230T235900
+DTEND;TZID=Europe/Ljubljana:20261231T001400
+SUMMARY:MOL: sofinanciranje projektov nevladnih in neprofitnih organizacij 
+ s področja varstva okolja za leto 2027
+DESCRIPTION:MOL okolje NVO 2027\nRok: Objavljeno 4. 12. 2026. Vlogo je treb
+ a vnesti v spletno aplikacijo MOL (erazpisisubvencije.ljubljana.si)\, nati
+ snjeno in podpisano pa oddati v Glavni pisarni MOL ali s priporočeno poš
+ to najkasneje 30. 12. 2026. Vprašanja do 16. 12. 2026. Projekti morajo bi
+ ti zaključeni do 18. 10. 2027.\nZnesek: Okvirno 60.000 € skupaj: po 20.
+ 000 € za sklop A (ozaveščanje o cilju podnebno nevtralne Ljubljane)\, 
+ sklop B1 (nadaljevanje spremljanja naravovarstveno pomembnih vrst) in sklo
+ p B2 (popis vrst na izbranem območju z ukrepi).\nSofinanciranje: MOL sofi
+ nancira največ 75 % vrednosti projekta\; lastni delež je lahko tudi pros
+ tovoljsko delo. Aktivnosti morajo biti za udeležence brezplačne.\nSklop 
+ A: okoljsko društvo ali zavod s sedežem v MOL izvede brezplačne delavni
+ ce ali sprehode za prebivalce Savskega (npr. kako vsakdanje poti\, senca i
+ n zelenje med bloki prispevajo k podnebno nevtralni Ljubljani). Majhen zne
+ sek (20.000 € za celo mesto v sklopu A)\, zato primerno za en manjši pr
+ ojekt\; prijavi lahko le okoljska NVO.\nPreverjeno na uradni strani MOL 5.
+  12. 2026.
+URL:https://www.ljubljana.si/sl/mestni-servis/razpisi-razgrnitve-in-javne-o
+ bjave/javni-razpis-za-sofinanciranje-projektov-nevladnih-organizacij-in-ne
+ profitnih-organizacij-v-mestni-obcini-ljubljana-za-leto-2027-s-podrocja-va
+ rstva-okolja
 END:VEVENT
 END:VCALENDAR
 
