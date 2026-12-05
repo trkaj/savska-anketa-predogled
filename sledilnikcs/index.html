@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="sl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#1f4d2b">
+  <title>Sledilnik predpisov · Statut MOL, Poslovnik MS MOL, ZLS</title>
+  <meta name="description" content="Kako so se spreminjali Statut MOL, Poslovnik Mestnega sveta MOL in Zakon o lokalni samoupravi, ter kako je lokalna samouprava delovala v SFRJ.">
+  <base href="/sledilnikcs/">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap">
+  <link rel="stylesheet" href="/zapisnik/slog.css">
+  <link rel="stylesheet" href="sledilnik.css">
+  <script defer src="app.js?v=3"></script>
+</head>
+<body>
+  <a class="skip" href="#vsebina">Preskoči na vsebino</a>
+  <header><div class="bar wrap">
+    <a class="brand" href="./"><span class="brandIcon" aria-hidden="true">S</span>Sledilnik predpisov</a>
+    <div class="header-actions"><a href="/zapisnik/">Savski zapisnik</a></div>
+  </div></header>
+  <div class="navshell"><nav class="wrap" id="sections" aria-label="Predpisi"></nav></div>
+  <main class="wrap" id="vsebina" tabindex="-1">
+    <section class="intro">
+      <p class="kicker">STATUT MOL · POSLOVNIK MS MOL · ZLS</p>
+      <h2>Kako so se spreminjala pravila za četrtne skupnosti</h2>
+      <p class="lead">Časovnica sprememb Statuta MOL, Poslovnika Mestnega sveta MOL in Zakona o lokalni samoupravi od leta 1993, z zgodovino iz časa SFRJ. Pri spremembah z znanim besedilom je viden razlikovalni zapis (staro prečrtano, novo poudarjeno). Povzetki in opisi vpliva so AI povzetek, ni uradno besedilo; pri vsakem vnosu je povezava na uradni vir.</p>
+      <div id="stevci" class="stevci"></div>
+    </section>
+    <section id="pregled" class="pregled" aria-labelledby="pregled-naslov"></section>
+    <div class="tools">
+      <label>Iskanje<input id="q" type="search" placeholder="npr. četrtna skupnost, 58. člen, 84/15"></label>
+      <label>Vrsta<select id="vrsta"><option value="">Vse vrste</option></select></label>
+      <label class="chk"><input id="pomembno" type="checkbox"> Samo pomembno za ČS</label>
+      <label class="chk"><input id="primerjave" type="checkbox"> Samo s primerjavo prej in potem</label>
+    </div>
+    <div id="opis"></div>
+    <p class="num" id="num" role="status"></p>
+    <div id="app"><p role="status">Nalaganje …</p></div>
+    <noscript>Za prikaz omogočite JavaScript.</noscript>
+  </main>
+  <footer><div class="wrap foot"><b>Sledilnik predpisov</b><span>Viri: PISRS, Uradni list RS, Ustavno sodišče RS, Wikivir. Povzetki so AI povzetek, ni uradno besedilo. To ni pravni nasvet.</span></div></footer>
+</body></html>
