@@ -3,7 +3,8 @@
   const IME={statut:'Statut MOL',poslovnik:'Poslovnik MS MOL',zls:'ZLS',zgodovina:'Zgodovina'};
   const POM={visoka:'Zelo pomembno za ČS',srednja:'Pomembno za ČS',nizka:''};
   const RAZ={obrazlozitev:'Razlog iz besedila akta',sklepanje:'Sklepanje (ni uradna obrazložitev)',ni_podatka:'Razloga nismo našli'};
-  let D, stanje={p:'',q:'',vrsta:'',pom:false,prim:false};
+  let D, stanje={p:'',q:'',vrsta:'',pom:false,prim:false,r:''};
+  const STANJE={preverjeno:'Preverjeno v viru',delno:'Delno preverjeno',ni_vira:'Ni vira / vrzel'};
   const leto=x=>{const m=/^\d{4}/.exec(String(x.datum||''));if(m)return m[0];const u=/\/(\d\d)\b/.exec(x.ul||'');return u?(+u[1]>40?'19':'20')+u[1]:'?';};
   const fmt=d=>{if(!d||/^\d{4}$/.test(d))return (d?'leto '+d+', ':'')+'točen datum ni preverjen';const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(d);return m?`${+m[3]}. ${+m[2]}. ${m[1]}`:d;};
   const link=u=>u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\//,'').slice(0,70))}${u.length>78?'…':''}</a>`:'';
@@ -71,6 +72,26 @@
       <p>${esc(p.uvod)}</p>
       <ol class="tocnica">${p.tocnica.map(t=>`<li><time>${esc(t.leto)}</time><div><a href="#${esc(t.id)}">${esc(t.ul)}</a> — ${esc(t.kratko)}</div></li>`).join('')}</ol>`;
   }
+  function rodovnik(){
+    const R=D.rodovnik; if(!R) return;
+    const tabs=[['','Skupaj'],['statut','Statut MOL'],['poslovnik','Poslovnik MS MOL'],['zls','ZLS']];
+    const k=R.koraki.filter(x=>!stanje.r||x.predpisi.includes(stanje.r));
+    let zadnje='';
+    const li=k.map(x=>{const ob=x.obdobje!==zadnje?`<li class="obd">${esc(x.obdobje)}</li>`:'';zadnje=x.obdobje;
+      return ob+`<li class="rk st-${esc(x.stanje)}" id="${esc(x.id)}"><time>${esc(x.leto)}</time><div class="rk-telo">
+        <div class="sumMeta">${x.predpisi.map(p=>`<span class="tag ${p}">${IME[p]}</span>`).join('')}<span class="tag st">${esc(STANJE[x.stanje]||x.stanje)}</span></div>
+        <h4>${esc(x.akt)}</h4><p class="ul">${esc(x.objava)}</p>
+        <p><b>Kaj je urejal:</b> ${esc(x.ureja)}</p>
+        <div class="vpliv"><b>Kaj je prešlo v današnja pravila</b> <span class="ai">${esc(R.opozorilo)}</span><br>${esc(x.preslo)}</div>
+        ${x.opomba?`<p class="prever"><b>Opomba:</b> ${esc(x.opomba)}</p>`:''}
+        <p class="prever"><b>Vir:</b> ${x.viri.map(v=>`<a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.ime)}</a>`).join(' · ')}${x.vnos?` · <a href="#${esc(x.vnos)}" class="na-vnos">vnos v sledilniku</a>`:''}</p>
+      </div></li>`;}).join('');
+    $('#rodovnik').innerHTML=`<h3 id="rodovnik-naslov">Rodovnik / Zgodovinske korenine</h3>
+      <p class="ai">${esc(R.opozorilo)}</p><p>${esc(R.opis)}</p>
+      <div class="rtabs" role="group" aria-label="Rodovnik po predpisu">${tabs.map(([v,t])=>`<button type="button" data-r="${v}" aria-pressed="${stanje.r===v}">${t} (${R.koraki.filter(x=>!v||x.predpisi.includes(v)).length})</button>`).join('')}</div>
+      <ol class="rcas">${li}</ol>
+      <details class="vrzeli"><summary>Česar nismo našli (${R.vrzeli.length})</summary><ul>${R.vrzeli.map(v=>`<li>${esc(v)}</li>`).join('')}</ul><p class="prever">${esc(R.tfl)}</p></details>`;
+  }
   function izris(){
     const q=stanje.q.toLowerCase();
     const s=D.spremembe.filter(x=>(!stanje.p||x.predpis===stanje.p)&&(!stanje.vrsta||x.vrsta===stanje.vrsta)
@@ -88,7 +109,7 @@
     pregled();
     const hsh=location.hash.slice(1); if(hsh&&document.getElementById(hsh)){const el=document.getElementById(hsh);el.open=true;el.scrollIntoView({block:'start'});}
   }
-  fetch('podatki.json?v=4').then(r=>r.json()).then(d=>{D=d;
+  fetch('podatki.json?v=5').then(r=>r.json()).then(d=>{D=d;
     const st={};d.spremembe.forEach(x=>st[x.predpis]=(st[x.predpis]||0)+1);
     const obd=k=>{const l=d.spremembe.filter(x=>x.predpis===k).map(leto).filter(x=>x!=='?').sort();return l.length?`${l[0]}–${l[l.length-1]}`:''};
     $('#stevci').innerHTML=Object.keys(IME).map(k=>`<div class="stevec"><b>${st[k]||0}</b>${IME[k]} · ${obd(k)}</div>`).join('');
@@ -101,6 +122,9 @@
     $('#pomembno').addEventListener('change',e=>{stanje.pom=e.target.checked;izris();});
     $('#primerjave').addEventListener('change',e=>{stanje.prim=e.target.checked;izris();});
     const u=new URLSearchParams(location.search).get('predpis');if(u&&IME[u])stanje.p=u;
+    $('#rodovnik').addEventListener('click',e=>{const b=e.target.closest('button[data-r]');if(b){stanje.r=b.dataset.r;rodovnik();return;}
+      const a=e.target.closest('a.na-vnos');if(!a)return;e.preventDefault();const id=a.getAttribute('href').slice(1);stanje.p='';stanje.q='';stanje.vrsta='';stanje.pom=false;stanje.prim=false;$('#q').value='';$('#vrsta').value='';$('#pomembno').checked=false;$('#primerjave').checked=false;history.replaceState(null,'','#'+id);izris();});
+    rodovnik();
     izris();
   }).catch(()=>{$('#app').innerHTML='<p>Podatkov ni bilo mogoče naložiti.</p>'});
 })();

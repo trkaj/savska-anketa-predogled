@@ -38,3 +38,21 @@ ins.diff-new{background:#d8f3e0;color:#14532a;text-decoration:none;font-weight:7
 .oznake{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
 @media(max-width:700px){.tocnica li{grid-template-columns:52px 1fr}}
 details.pp-src{padding:8px 12px 12px}details.pp-src>summary{cursor:pointer;color:var(--green);font-weight:650}
+
+.rodovnik{background:#fff;border:1px solid var(--line);border-radius:8px;padding:16px 18px;margin:8px 0 18px;max-width:900px}
+.rodovnik h3{margin:0 0 8px;font:700 22px var(--serif)}
+.rtabs{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.rtabs button{font:inherit;font-size:15px;font-weight:650;border:1px solid var(--line);background:var(--soft);color:var(--green);border-radius:20px;padding:6px 14px;cursor:pointer;min-height:40px}
+.rtabs button[aria-pressed="true"]{background:var(--green);color:#fff;border-color:var(--green)}
+.rtabs button:focus-visible{outline:3px solid #f2c200}
+.rcas{list-style:none;margin:6px 0 0;padding:0 0 0 18px;border-left:3px solid var(--line)}
+.rcas li.obd{font:700 13px var(--sans,inherit);letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin:18px 0 4px -18px;padding-left:18px}
+.rk{position:relative;display:grid;grid-template-columns:86px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.rk::before{content:"";position:absolute;left:-26px;top:18px;width:13px;height:13px;border-radius:50%;background:var(--green);border:2px solid #fff}
+.rk.st-delno::before{background:#f2c200}.rk.st-ni_vira::before{background:#c45c26}
+.rk time{font-weight:800;color:var(--green);font-variant-numeric:tabular-nums;font-size:18px}
+.rk h4{margin:4px 0 2px;font-size:18px}.rk p{margin:.35em 0}
+.tag.st{background:#fff;border:1px solid var(--line);color:var(--dim)}
+.st-ni_vira .tag.st{border-color:#c45c26;color:#8a3b12}.st-delno .tag.st{border-color:#c9a400;color:#6b5600}
+.vrzeli{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}.vrzeli summary{cursor:pointer;font-weight:700;color:var(--green)}
+@media(max-width:700px){.rk{grid-template-columns:1fr;gap:2px}.rcas{padding-left:14px}.rk::before{left:-22px}}

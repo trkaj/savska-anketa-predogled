@@ -1761,8 +1761,8 @@
     },
     {
       "predpis": "zgodovina",
-      "ul": "Uradni list LRS (številke nismo preverili)",
-      "datum": "1955-06-29",
+      "ul": "Uradni list LRS, št. 24/1955 (24-119/1955)",
+      "datum": "1955-06-30",
       "naslov": "Zakon o območjih okrajev in občin v Ljudski republiki Sloveniji",
       "vrsta": "zakon",
       "cleni": "",
@@ -1770,7 +1770,7 @@
       "pomen_za_cs": "",
       "pomembnost": "nizka",
       "vir": "https://doi.org/10.55692/d.18564.2020.6",
-      "preverjeno": "datum po Wikipediji (Občina Ljubljana-Bežigrad), razdelitev po D. Petelin, Dileme 2020; številke Uradnega lista LRS nismo našli",
+      "preverjeno": "datum po Wikipediji (Občina Ljubljana-Bežigrad), razdelitev po D. Petelin, Dileme 2020; sprejet 28. 6., objavljen 30. 6. 1955 v Ur. l. LRS 24/1955 (Wikipedija: Upravna delitev Slovenije 1955; J. Kopač)",
       "primerjave": [],
       "opomba": "",
       "id": "zgodovina-068",
@@ -2104,5 +2104,659 @@
         "kratko": "Nova pravila za konstitutivno sejo po ZLV-K (14 dni po objavi izida). Veljajo za volitve od 2026. Za svete ČS se poslovnik uporablja smiselno."
       }
     ]
+  },
+  "rodovnik": {
+    "opis": "Od kod izvirajo današnja pravila. Za vsak korak: leto, akt, objava, vir, kaj je urejal glede delov mesta, krajevnih skupnosti in zastopanja prebivalcev, ter kaj je prešlo v današnje predpise. Opis »kaj je prešlo« je AI povzetek, ni uradno besedilo. Kjer vira nismo našli, je to zapisano.",
+    "opozorilo": "AI povzetek, ni uradno besedilo",
+    "koraki": [
+      {
+        "id": "r1849",
+        "leto": "1849",
+        "akt": "Začasni (provizorični) občinski zakon, 17. 3. 1849",
+        "objava": "RGBl. št. 170/1849",
+        "predpisi": [
+          "zls",
+          "statut"
+        ],
+        "obdobje": "Avstrija",
+        "ureja": "»Temelj svobodne države je svobodna občina.« Uvede izvirno (lastno) in preneseno področje občine. Po 6. členu prvega poglavja smejo deželna glavna in druga pomembnejša mesta dobiti lastne statute; Ljubljana je postala statutarno mesto. O delih mesta ali zastopanju sosesk vir ne govori.",
+        "preslo": "Delitev na izvirne in prenesene naloge občine pozna tudi današnji ZLS. Zamisel, da ima glavno mesto lasten statut, živi v Statutu MOL.",
+        "viri": [
+          {
+            "ime": "M. Kambič, Lex Localis 6(4), 2008",
+            "url": "https://lex-localis.org/index.php/LexLocalis/article/download/62/35/147"
+          },
+          {
+            "ime": "J. Drnovšek, Ljubljanski mestni statuti 1850–1934, Kronika 29/2 (1981), str. 126–136 (dLib)",
+            "url": "https://www.dlib.si/details/URN:NBN:SI:doc-9U2N9437"
+          },
+          {
+            "ime": "Wien Geschichte Wiki: Provisorisches Gemeindegesetz",
+            "url": "https://www.geschichtewiki.wien.gv.at/Provisorisches_Gemeindegesetz"
+          }
+        ],
+        "stanje": "preverjeno",
+        "opomba": "Kambič na enem mestu navaja 17. april, drugi viri (arhivski vodnik, Drnovšek) 17. marec 1849.",
+        "vnos": ""
+      },
+      {
+        "id": "r1850",
+        "leto": "1850",
+        "akt": "Začasni občinski red za deželno glavno mesto Ljubljana, 17. 6. 1850",
+        "objava": "LGB 1850, št. 276; spremembe LGB 1868/14, 1876/10",
+        "predpisi": [
+          "statut",
+          "poslovnik"
+        ],
+        "obdobje": "Avstrija",
+        "ureja": "Prvi ljubljanski mestni statut. Prvo poglavje med drugim ureja »delitev na okraje«; mesto je imelo 13 okrajev (notranje mesto 4, Poljane 1, Šentpetrsko predmestje 2, Kapucinsko, Gradišče, Karlovško s Kurjo vasjo, Trnovsko s Karolinško zemljo, Krakovsko po 1). Okrajne načelnike (čl. 54–57, naloge čl. 123–124) je volil občinski odbor izmed prebivalcev okraja na predlog magistrata; opravljali so krajevna policijska opravila. Organi: občinski odbor, magistrat.",
+        "preslo": "Prva notranja členitev mesta na okraje z lastnim predstavnikom je daljni predhodnik današnjih četrtnih skupnosti. Takrat predstavnika niso volili prebivalci, ampak mestni organ.",
+        "viri": [
+          {
+            "ime": "J. Drnovšek, Ljubljanski mestni statuti 1850–1934, Kronika 29/2 (1981), str. 126–136 (dLib)",
+            "url": "https://www.dlib.si/details/URN:NBN:SI:doc-9U2N9437"
+          }
+        ],
+        "stanje": "preverjeno",
+        "opomba": "Izvirnega besedila v LGB nismo odprli; povzeto po Drnovšku. O poslovniku občinskega odbora ta vir ne govori.",
+        "vnos": ""
+      },
+      {
+        "id": "r1852",
+        "leto": "1851–1852",
+        "akt": "Neoabsolutizem: silvestrski patent in odprava ustavnih pravic",
+        "objava": "RGBl. 1852, št. 2 in 4",
+        "predpisi": [
+          "zls"
+        ],
+        "obdobje": "Avstrija",
+        "ureja": "Občinska samouprava po zakonu 1849 je bila v praksi zamrznjena. Občinski zakon iz leta 1859 (RGBl. 58/1859) ni zaživel v celoti.",
+        "preslo": "Ni neposrednega prenosa. Kaže, da je samouprava odvisna od države, kar danes varuje Ustava RS (138. do 140. člen).",
+        "viri": [
+          {
+            "ime": "M. Kambič, Lex Localis 6(4), 2008",
+            "url": "https://lex-localis.org/index.php/LexLocalis/article/download/62/35/147"
+          }
+        ],
+        "stanje": "delno",
+        "opomba": "Podrobnosti zakona iz 1859 nismo preverili.",
+        "vnos": ""
+      },
+      {
+        "id": "r1862",
+        "leto": "1862",
+        "akt": "Državni okvirni občinski zakon, 5. 3. 1862",
+        "objava": "RGBl. št. 18/1862",
+        "predpisi": [
+          "zls",
+          "statut"
+        ],
+        "obdobje": "Avstrija",
+        "ureja": "Država postavi okvir, dežele sprejmejo občinske rede. Organi: občinski zastop (občinski odbor) in predstojništvo. Deželna glavna mesta lahko imajo svoje statute (statutarna mesta).",
+        "preslo": "Razmerje »državni okvirni zakon + statut občine« je enako razmerju med ZLS in Statutom MOL. Ločitev odbora (sklepa) in predstojništva (izvaja) je predhodnik delitve med mestnim svetom in županom.",
+        "viri": [
+          {
+            "ime": "M. Kambič, Lex Localis 6(4), 2008",
+            "url": "https://lex-localis.org/index.php/LexLocalis/article/download/62/35/147"
+          }
+        ],
+        "stanje": "preverjeno",
+        "opomba": "",
+        "vnos": ""
+      },
+      {
+        "id": "r1866",
+        "leto": "1866",
+        "akt": "Občinski red in občinski volilni red za vojvodstvo Kranjsko, 17. 2. 1866",
+        "objava": "LGB 1866, št. 2; spremembe 1868/13, 1869/5, 1876/15, 1881/7, 1882/8, 1888/14 in 23, 1910/32",
+        "predpisi": [
+          "zls",
+          "statut"
+        ],
+        "obdobje": "Avstrija",
+        "ureja": "Velja za vse kranjske občine brez lastnega statuta (torej ne za Ljubljano, čl. I). Domače in izročeno področje (§ 28 in nasl.). § 13: kjer ima občina dve ali več sosesk, ki so bile do 1850 podobčine, volilci vsake soseske najprej izvolijo po enega odbornika. § 52: za lažje nadzorstvo in druga krajevna opravila sme odbor v posameznih krajih občine postaviti posebne može izmed tamkajšnjih prebivalcev; to mora storiti v vseh nekdanjih podobčinah.",
+        "preslo": "Zagotovljen predstavnik vsakega dela občine in krajevni zaupniki so prvi zapisani zametek ožjih delov občine, ki jih danes ureja 18. člen ZLS in naslednji in statut občine (četrtne, krajevne, vaške skupnosti).",
+        "viri": [
+          {
+            "ime": "Občinski red za vojvodstvo kranjsko, 17. 2. 1866 – izvirno dvojezično besedilo (dLib)",
+            "url": "https://www.dlib.si/details/URN:NBN:SI:DOC-Q4W4V09S"
+          },
+          {
+            "ime": "M. Kambič, Lex Localis 6(4), 2008",
+            "url": "https://lex-localis.org/index.php/LexLocalis/article/download/62/35/147"
+          },
+          {
+            "ime": "J. Žontar, Občinski red za Kranjsko leta 1866, Gradivo in razprave 8 (1988), str. 88–103 (SIstory; članka nismo odprli)",
+            "url": "https://sistory.si/delo/105982"
+          }
+        ],
+        "stanje": "preverjeno",
+        "opomba": "Člene smo prebrali v izvirnem besedilu na dLib.",
+        "vnos": ""
+      },
+      {
+        "id": "r1867",
+        "leto": "1867",
+        "akt": "Decembrska ustava",
+        "objava": "RGBl. št. 141/1867",
+        "predpisi": [
+          "zls"
+        ],
+        "obdobje": "Avstrija",
+        "ureja": "Občinsko pravo pripade deželam. Za Ljubljano ostane posebni mestni statut.",
+        "preslo": "Ni neposrednega prenosa; danes je lokalna samouprava urejena z državnim zakonom (ZLS).",
+        "viri": [
+          {
+            "ime": "M. Kambič, Lex Localis 6(4), 2008",
+            "url": "https://lex-localis.org/index.php/LexLocalis/article/download/62/35/147"
+          }
+        ],
+        "stanje": "delno",
+        "opomba": "",
+        "vnos": ""
+      },
+      {
+        "id": "r1887",
+        "leto": "1887",
+        "akt": "Občinski red in občinski volilni red za deželno glavno mesto Ljubljana",
+        "objava": "LGB 1887, št. 22; spremembe 1898/24, 1910/31",
+        "predpisi": [
+          "statut",
+          "poslovnik"
+        ],
+        "obdobje": "Avstrija",
+        "ureja": "Izvoljeni občinski svet voli župana, ki ga mora potrditi cesar (Ambrož 1850 in Hribar 1910 nista bila potrjena). Magistrat in okrajni načelniki (čl. 24, 63–78). Okraji: I Šolski, II Šentjakobski, III Dvorski, IV Kolodvorski, V (Črna vas, Ilovica, Hauptmanca, Karolinška zemlja, Hradeckega vas, Kurja vas), od 1896 VI Vodmat. V praksi je veljal do 1934.",
+        "preslo": "Mestni svet, ki voli in nadzoruje vodstvo mesta, ter okraji s svojimi načelniki so predhodniki mestnega sveta in četrtnih skupnosti. Današnji župan je voljen neposredno.",
+        "viri": [
+          {
+            "ime": "J. Drnovšek, Ljubljanski mestni statuti 1850–1934, Kronika 29/2 (1981), str. 126–136 (dLib)",
+            "url": "https://www.dlib.si/details/URN:NBN:SI:doc-9U2N9437"
+          }
+        ],
+        "stanje": "preverjeno",
+        "opomba": "Besedila v LGB nismo odprli; povzeto po Drnovšku. Poslovnika občinskega sveta iz tega časa nismo našli.",
+        "vnos": ""
+      },
+      {
+        "id": "r1933",
+        "leto": "1933",
+        "akt": "Zakon o občinah (Kraljevina Jugoslavija), 14. 3. 1933",
+        "objava": "številke Službenega lista nismo preverili",
+        "predpisi": [
+          "zls"
+        ],
+        "obdobje": "Jugoslavija",
+        "ureja": "Enotna ureditev podeželskih občin v kraljevini.",
+        "preslo": "Ni vira, ki bi opisal prenos v današnje predpise.",
+        "viri": [
+          {
+            "ime": "J. Drnovšek, Ljubljanski mestni statuti 1850–1934, Kronika 29/2 (1981), str. 126–136 (dLib)",
+            "url": "https://www.dlib.si/details/URN:NBN:SI:doc-9U2N9437"
+          }
+        ],
+        "stanje": "ni_vira",
+        "opomba": "Vsebine zakona nismo prebrali.",
+        "vnos": ""
+      },
+      {
+        "id": "r1934",
+        "leto": "1934",
+        "akt": "Zakon o mestnih občinah, 22. 7. 1934 (velja od 23. 9. 1934)",
+        "objava": "Službeni list 1934, št. 530 (po Drnovšku)",
+        "predpisi": [
+          "statut",
+          "zls"
+        ],
+        "obdobje": "Jugoslavija",
+        "ureja": "Čl. 2 našteje 74 mest, med njimi Ljubljano. Odpravi magistrat (naloge si razdelita mestni svet in predsednik). Mesto se sme razdeliti na okraje (čl. 3, 5, 6 in 85 po Drnovšku). Leta 1935 nastane Velika Ljubljana.",
+        "preslo": "Možnost, da se mesto razdeli na okraje, preide pozneje v mestne četrti in četrtne skupnosti.",
+        "viri": [
+          {
+            "ime": "J. Drnovšek, Ljubljanski mestni statuti 1850–1934, Kronika 29/2 (1981), str. 126–136 (dLib)",
+            "url": "https://www.dlib.si/details/URN:NBN:SI:doc-9U2N9437"
+          }
+        ],
+        "stanje": "preverjeno",
+        "opomba": "Glasovanje: Narodna skupščina 6. 7., senat 13. 7. 1934 (po Milcu/Jagodarju, nepreverjeno).",
+        "vnos": ""
+      },
+      {
+        "id": "r1945",
+        "leto": "1945",
+        "akt": "Razdelitev Ljubljane na 10 mestnih četrti in četrtni narodnoosvobodilni odbori",
+        "objava": "razglas MNOO Ljubljana, 20. 8. 1945",
+        "predpisi": [
+          "statut"
+        ],
+        "obdobje": "povojno obdobje",
+        "ureja": "Pred volitvami NOO 29. 7. 1945 je bila Ljubljana razdeljena na 10 mestnih četrti: I Center, II Tabor, III Rakovnik, IV Moste, V Vič, VI Bežigrad, VII Šiška, VIII Polje, IX Ježica, X Št. Vid. Vsaka je imela izvoljen četrtni NOO (pozneje četrtni ljudski odbor). Prej je bilo mesto razdeljeno na 7 rajonov in 35 kvartov. Delitev je trajala do odprave okrožij januarja 1947.",
+        "preslo": "Prva izvoljena četrtna oblast z imenom Bežigrad. Ime »mestna četrt« in območje Bežigrada se vrneta v Statut MOL (1995, 2001).",
+        "viri": [
+          {
+            "ime": "J. Kopač, Lokalna oblast na Slovenskem v letih 1945–1955, ZAL 2006 (dLib)",
+            "url": "https://www.dlib.si/details/URN:NBN:SI:DOC-ISDP9HN3"
+          }
+        ],
+        "stanje": "preverjeno",
+        "opomba": "Petelinov članek 2019 (rajoni in kvarti) navajamo po Kopaču.",
+        "vnos": ""
+      },
+      {
+        "id": "r1946",
+        "leto": "1946",
+        "akt": "Splošni zakon o ljudskih odborih, 24. 5. 1946",
+        "objava": "Ur. l. FLRJ, št. 43-288/1946",
+        "predpisi": [
+          "statut",
+          "poslovnik",
+          "zls"
+        ],
+        "obdobje": "povojno obdobje",
+        "ureja": "Čl. 12: večja mesta smejo ustanoviti četrtne ljudske odbore, velika mesta odbore mestnih predelov; organizacijo določijo mestni statuti. Ljudski odbor sam sprejema svoj statut in »poslovnik za delo svojih skupščin«. Zakon o upravni razdelitvi LRS (Ur. l. LRS, št. 26-119/1946) je bil odložen (44-108/1946) in ni začel veljati.",
+        "preslo": "Pravilo, da si predstavniški organ sam sprejme statut in poslovnik, velja tudi danes (Statut MOL, Poslovnik MS MOL).",
+        "viri": [
+          {
+            "ime": "J. Kopač, Lokalna oblast na Slovenskem v letih 1945–1955, ZAL 2006 (dLib)",
+            "url": "https://www.dlib.si/details/URN:NBN:SI:DOC-ISDP9HN3"
+          }
+        ],
+        "stanje": "preverjeno",
+        "opomba": "",
+        "vnos": ""
+      },
+      {
+        "id": "r1949",
+        "leto": "1948–1952",
+        "akt": "Rajoni, zbori volivcev in drugi splošni zakon o LO",
+        "objava": "Ur. l. FLRJ 49-410/1949; Zakon o zborih volivcev 14. 12. 1950; Ur. l. FLRJ 22-244/1952; Ur. l. LRS 11-39/1952 in 19-90/1952",
+        "predpisi": [
+          "zls",
+          "poslovnik"
+        ],
+        "obdobje": "povojno obdobje",
+        "ureja": "Od 1948 je Ljubljana razdeljena na rajone, leta 1949 je rajon II Bežigrad-Šiška. Plenumi LO sprejemajo statute in poslovnike. Uvedeni so zbori volivcev (1950) in sveti državljanov. Zakona 1952 uredita mesta, okraje, občine in LO mest.",
+        "preslo": "Zbor volivcev je predhodnik današnjega zbora občanov po ZLS, ki ga lahko skliče tudi za del občine (ČS).",
+        "viri": [
+          {
+            "ime": "J. Kopač, Lokalna oblast na Slovenskem v letih 1945–1955, ZAL 2006 (dLib)",
+            "url": "https://www.dlib.si/details/URN:NBN:SI:DOC-ISDP9HN3"
+          }
+        ],
+        "stanje": "preverjeno",
+        "opomba": "",
+        "vnos": ""
+      },
+      {
+        "id": "r1955",
+        "leto": "1955",
+        "akt": "Komunalni sistem: zvezni zakon o ureditvi občin in okrajev in zakon LRS o območjih",
+        "objava": "Ur. l. FLRJ, št. 26-269/1955 (16. 6. 1955); Ur. l. LRS, št. 24-119/1955 (sprejet 28. 6., objavljen 30. 6. 1955); Ur. l. LRS 24-120/1955",
+        "predpisi": [
+          "zls",
+          "statut"
+        ],
+        "obdobje": "SFRJ",
+        "ureja": "Občina postane temeljna družbenoekonomska skupnost. Zakon odpravi vaške odbore iz 1952; občinski ljudski odbori smejo s statutom določiti območja in ustanoviti krajevne odbore, pomožne organe občine, »predhodnico kasnejših krajevnih skupnosti«. Nastane občina Ljubljana-Bežigrad.",
+        "preslo": "Določanje ožjih delov in njihovih območij v statutu občine je ostalo do danes (ZLS 18. člen, Statut MOL).",
+        "viri": [
+          {
+            "ime": "J. Kopač, Lokalna oblast na Slovenskem v letih 1945–1955, ZAL 2006 (dLib)",
+            "url": "https://www.dlib.si/details/URN:NBN:SI:DOC-ISDP9HN3"
+          },
+          {
+            "ime": "Wikipedija: Upravna delitev Slovenije (1955)",
+            "url": "https://sl.wikipedia.org/wiki/Upravna_delitev_Slovenije_(1955)"
+          },
+          {
+            "ime": "D. Petelin, Dileme 2020 (upravna ureditev Ljubljane)",
+            "url": "https://doi.org/10.55692/d.18564.2020.6"
+          }
+        ],
+        "stanje": "preverjeno",
+        "opomba": "Članka J. Globevnika o krajevnih odborih nismo prebrali.",
+        "vnos": "zgodovina-068"
+      },
+      {
+        "id": "r1963",
+        "leto": "1963",
+        "akt": "Ustava SFRJ in Ustava SRS 1963: uvedba krajevnih skupnosti",
+        "objava": "Ur. l. SFRJ, št. 14/63; Ur. l. SRS, št. 10/63",
+        "predpisi": [
+          "zls",
+          "statut"
+        ],
+        "obdobje": "SFRJ",
+        "ureja": "Ustava SFRJ (čl. 96, 98, 104): v krajevni skupnosti občani neposredno uresničujejo samoupravo pri zadovoljevanju potreb ljudi in družin; KS je pravna oseba; statut občine določi območje, organizacijo in pravice KS ter način financiranja dodatnih nalog.",
+        "preslo": "Pravna osebnost ožjega dela in to, da območje in naloge določi statut občine, sta ostala v ZLS (18. in 19. člen). Četrtne skupnosti MOL danes niso pravne osebe.",
+        "viri": [
+          {
+            "ime": "Ustava SFRJ 1963 (angl. prevod, Wikisource), čl. 96–104",
+            "url": "https://en.wikisource.org/wiki/Constitution_of_Yugoslavia_(1963)"
+          },
+          {
+            "ime": "Ostrožnik, Pravna ureditev krajevnih skupnosti, diplomsko delo UM 2010",
+            "url": "https://dk.um.si/IzpisGradiva.php?id=14838"
+          },
+          {
+            "ime": "Uradni vestnik Gorenjske 19/1964 (navaja »ustava SRS (Uradni list SRS, št. 10/63)«)",
+            "url": "https://arhiv.gorenjskiglas.si/digitar/30098689_1964_19_L.pdf"
+          }
+        ],
+        "stanje": "delno",
+        "opomba": "Člene o KS v Ustavi SRS 1963 nismo prebrali; številko 10/63 potrjuje navedba v Uradnem vestniku Gorenjske 1964.",
+        "vnos": ""
+      },
+      {
+        "id": "r1964",
+        "leto": "1964",
+        "akt": "Zakon o mestih, ki so razdeljena na občine; Mestni svet Ljubljana",
+        "objava": "Ur. l. SRS, št. 11/64",
+        "predpisi": [
+          "statut",
+          "poslovnik"
+        ],
+        "obdobje": "SFRJ",
+        "ureja": "Ljubljana je od 1964 do 1994 razdeljena na pet občin (Center, Bežigrad, Šiška, Moste-Polje, Vič-Rudnik). Skupne zadeve opravlja mestni svet (1955 mestni svet, 1964 Mestni svet Ljubljane, 1969 Skupščina mesta Ljubljane).",
+        "preslo": "Razmerje med mestom in deli mesta se od 1995 ureja znotraj ene mestne občine: nekdanje občine so danes četrtne skupnosti.",
+        "viri": [
+          {
+            "ime": "Glasnik uradnih objav, Ljubljana 26. 5. 1964 (navaja »zakon o mestih, ki so razdeljena na občine (Ur. list SRS, št. 11/64)«)",
+            "url": "https://www.sistory.si/media/legacy/publikacije/50001-51000/50732/Glasnik_1964-05-26_034.pdf"
+          },
+          {
+            "ime": "D. Petelin, Dileme 2020 (upravna ureditev Ljubljane)",
+            "url": "https://doi.org/10.55692/d.18564.2020.6"
+          },
+          {
+            "ime": "J. Piškurić, Upravna ureditev Ljubljane in njenih občin v času socializma (2018)",
+            "url": "https://doi.org/10.55692/d.18564.18.9"
+          }
+        ],
+        "stanje": "preverjeno",
+        "opomba": "Številka 11/64 iz primarnega vira (Glasnik 1964). Besedila zakona nismo odprli.",
+        "vnos": ""
+      },
+      {
+        "id": "r1974",
+        "leto": "1974",
+        "akt": "Ustava SFRJ in Ustava SRS 1974: KS, delegatski sistem, zbor KS",
+        "objava": "Ur. l. SFRJ, št. 9/74; Ur. l. SRS, št. 6/74",
+        "predpisi": [
+          "zls",
+          "statut",
+          "poslovnik"
+        ],
+        "obdobje": "SFRJ",
+        "ureja": "KS je pravna oseba s statutom; občinska skupščina ima tri zbore, med njimi zbor krajevnih skupnosti. Občine na območju mesta se povežejo v mestno skupnost.",
+        "preslo": "Zbor KS je bil uradni glas sosesk v občinski skupščini; tega danes ni. Ostali sta zamisel o samostojnih nalogah ožjih delov in njihovo financiranje iz proračuna.",
+        "viri": [
+          {
+            "ime": "PISRS: Ustava SFRJ 1974",
+            "url": "https://pisrs.si/pregledPredpisa?id=USTA2"
+          },
+          {
+            "ime": "PISRS: Ustava SRS 1974",
+            "url": "https://pisrs.si/pregledPredpisa?id=USTA3"
+          }
+        ],
+        "stanje": "preverjeno",
+        "opomba": "Posebnega zakona o krajevnih skupnostih v SRS nismo našli; KS so urejale ustava in statuti občin.",
+        "vnos": "zgodovina-070"
+      },
+      {
+        "id": "r1982",
+        "leto": "1982",
+        "akt": "Poslovnik Skupščine mesta Ljubljane",
+        "objava": "Ur. l. SRS, št. 26/82, 31/82 in 41/86",
+        "predpisi": [
+          "poslovnik"
+        ],
+        "obdobje": "SFRJ",
+        "ureja": "Postopek dela skupščine mesta. Prenehal veljati s Poslovnikom MS MOL 84/02.",
+        "preslo": "Neposredni predhodnik Poslovnika MS MOL. Starejših poslovnikov mestne skupščine (1964–1982) nismo našli.",
+        "viri": [
+          {
+            "ime": "PISRS: Poslovnik MS MOL",
+            "url": "https://pisrs.si/pregledPredpisa?id=MP_POSL1687"
+          }
+        ],
+        "stanje": "delno",
+        "opomba": "Besedila nismo odprli.",
+        "vnos": "zgodovina-072"
+      },
+      {
+        "id": "r1986",
+        "leto": "1986",
+        "akt": "Statut Mesta Ljubljane",
+        "objava": "Ur. l. SRS, št. 13/86; spremembe Ur. l. RS, št. 21/91",
+        "predpisi": [
+          "statut"
+        ],
+        "obdobje": "SFRJ",
+        "ureja": "Statut mestne skupnosti petih ljubljanskih občin.",
+        "preslo": "Neposredni mestni predhodnik Statuta MOL. Statuta mesta iz 1974 nismo našli.",
+        "viri": [
+          {
+            "ime": "Tax-Fin-Lex: Statut Mesta Ljubljane",
+            "url": "https://www.tax-fin-lex.si/dokument/podrobnosti/3a3af034-dfb4-4d7a-99c5-409fa8f5d10e"
+          }
+        ],
+        "stanje": "delno",
+        "opomba": "Besedila nismo odprli.",
+        "vnos": "zgodovina-073"
+      },
+      {
+        "id": "r1989",
+        "leto": "1989",
+        "akt": "Ustavni amandmaji k ustavi SRS (XXXV, XXXIX, XLI)",
+        "objava": "Ur. l. SRS, št. 32/89",
+        "predpisi": [
+          "zls",
+          "statut"
+        ],
+        "obdobje": "SFRJ",
+        "ureja": "Amandma XXXV: financiranje KS iz občinskega proračuna, samoprispevkov in prispevkov. Amandma XLI: mestna skupnost v mestu z več občinami.",
+        "preslo": "Financiranje ožjih delov iz proračuna in samoprispevek obstajata tudi po ZLS.",
+        "viri": [
+          {
+            "ime": "Ustavno sodišče RS, U-I-89/91",
+            "url": "https://www.us-rs.si/sl/zadeve-in-odlocitve/odlocitve/u-i-891"
+          }
+        ],
+        "stanje": "preverjeno",
+        "opomba": "",
+        "vnos": "zgodovina-074"
+      },
+      {
+        "id": "r1991b",
+        "leto": "1991",
+        "akt": "Statut in poslovnik občine Ljubljana Bežigrad (spremembe)",
+        "objava": "Ur. l. RS, št. 2/91 (statut, spremembe); 21/91 in 3/91-I (poslovnik)",
+        "predpisi": [
+          "statut",
+          "poslovnik"
+        ],
+        "obdobje": "prehod",
+        "ureja": "Občina Ljubljana Bežigrad je imela svoj statut in poslovnik skupščine. Pod njo so delovale krajevne skupnosti.",
+        "preslo": "Območje nekdanje občine Bežigrad je danes razdeljeno na več četrtnih skupnosti MOL (med njimi ČS Bežigrad).",
+        "viri": [
+          {
+            "ime": "Ustavno sodišče RS, U-I-89/91",
+            "url": "https://www.us-rs.si/sl/zadeve-in-odlocitve/odlocitve/u-i-891"
+          },
+          {
+            "ime": "Zbor občanov, glasilo SZDL Ljubljana-Bežigrad 1961–1990 (dLib)",
+            "url": "https://www.dlib.si/details/URN:NBN:SI:spr-UP6FODJ4"
+          }
+        ],
+        "stanje": "ni_vira",
+        "opomba": "Osnovnega statuta občine Ljubljana-Bežigrad (pred 1991) in njegovih določb o KS nismo našli. Glasilo »Zbor občanov« 1961–1990 je na dLib in bi ga bilo treba pregledati.",
+        "vnos": "zgodovina-075"
+      },
+      {
+        "id": "r1991",
+        "leto": "1991",
+        "akt": "Ustava Republike Slovenije",
+        "objava": "Ur. l. RS, št. 33/91-I",
+        "predpisi": [
+          "zls",
+          "statut",
+          "poslovnik"
+        ],
+        "obdobje": "RS",
+        "ureja": "Lokalna samouprava v občinah (138. do 145. člen).",
+        "preslo": "Ustavna podlaga za ZLS, Statut MOL in Poslovnik MS MOL.",
+        "viri": [
+          {
+            "ime": "PISRS: Ustava RS",
+            "url": "https://pisrs.si/pregledPredpisa?id=USTA1"
+          }
+        ],
+        "stanje": "preverjeno",
+        "opomba": "",
+        "vnos": "zgodovina-077"
+      },
+      {
+        "id": "r1993",
+        "leto": "1993",
+        "akt": "Zakon o lokalni samoupravi (ZLS)",
+        "objava": "Ur. l. RS, št. 72/93",
+        "predpisi": [
+          "zls"
+        ],
+        "obdobje": "RS",
+        "ureja": "Občina, mestna občina, ožji deli občine (krajevne, vaške, četrtne skupnosti) z imenom in območjem v statutu.",
+        "preslo": "Temeljni zakon do danes (s spremembami).",
+        "viri": [
+          {
+            "ime": "PISRS: ZLS",
+            "url": "https://pisrs.si/pregledPredpisa?id=ZAKO307"
+          }
+        ],
+        "stanje": "preverjeno",
+        "opomba": "",
+        "vnos": "zls-029"
+      },
+      {
+        "id": "r1994",
+        "leto": "1994",
+        "akt": "ZUODNO: ustanovitev občin; konec petih ljubljanskih občin",
+        "objava": "Ur. l. RS, št. 60/94",
+        "predpisi": [
+          "statut"
+        ],
+        "obdobje": "RS",
+        "ureja": "Nastane Mestna občina Ljubljana; občina Ljubljana-Bežigrad preneha 31. 12. 1994.",
+        "preslo": "Iz petih občin nastane ena mestna občina z ožjimi deli.",
+        "viri": [
+          {
+            "ime": "PISRS: ZUODNO",
+            "url": "https://pisrs.si/pregledPredpisa?id=ZAKO357"
+          }
+        ],
+        "stanje": "preverjeno",
+        "opomba": "",
+        "vnos": "zgodovina-079"
+      },
+      {
+        "id": "r1995",
+        "leto": "1995",
+        "akt": "Statutarni sklepi in prvi Statut MOL; začasni poslovnik MS MOL",
+        "objava": "Ur. l. RS, št. 8/95, 28/95, 32/95; začasni poslovnik 1995 (ni objave v UL)",
+        "predpisi": [
+          "statut",
+          "poslovnik"
+        ],
+        "obdobje": "RS",
+        "ureja": "Prvi statut mestne občine.",
+        "preslo": "Neposredni začetek današnjega Statuta MOL in Poslovnika MS MOL.",
+        "viri": [
+          {
+            "ime": "PISRS: Statut MOL",
+            "url": "https://pisrs.si/pregledPredpisa?id=MP_STAT623"
+          },
+          {
+            "ime": "PISRS: Poslovnik MS MOL",
+            "url": "https://pisrs.si/pregledPredpisa?id=MP_POSL1687"
+          }
+        ],
+        "stanje": "preverjeno",
+        "opomba": "",
+        "vnos": "statut-001"
+      },
+      {
+        "id": "r2001",
+        "leto": "2001",
+        "akt": "Statut MOL 2001: četrtne skupnosti",
+        "objava": "Ur. l. RS, št. 6/01",
+        "predpisi": [
+          "statut"
+        ],
+        "obdobje": "RS",
+        "ureja": "Uvedba četrtnih skupnosti (tudi ČS Bežigrad) namesto krajevnih skupnosti.",
+        "preslo": "Velja v posodobljeni obliki (UPB 31/21).",
+        "viri": [
+          {
+            "ime": "PISRS: Statut MOL 6/01",
+            "url": "https://pisrs.si/pregledPredpisa?sop=2001-01-0381"
+          }
+        ],
+        "stanje": "preverjeno",
+        "opomba": "",
+        "vnos": "zgodovina-080"
+      },
+      {
+        "id": "r2002",
+        "leto": "2002",
+        "akt": "Poslovnik Mestnega sveta MOL",
+        "objava": "Ur. l. RS, št. 84/02",
+        "predpisi": [
+          "poslovnik"
+        ],
+        "obdobje": "RS",
+        "ureja": "Prvi v Uradnem listu objavljeni poslovnik MS MOL; nadomesti poslovnik skupščine mesta.",
+        "preslo": "Osnova današnjega poslovnika (UPB 84/25).",
+        "viri": [
+          {
+            "ime": "PISRS: Poslovnik MS MOL",
+            "url": "https://pisrs.si/pregledPredpisa?id=MP_POSL1687"
+          }
+        ],
+        "stanje": "preverjeno",
+        "opomba": "",
+        "vnos": "poslovnik-017"
+      },
+      {
+        "id": "r2007",
+        "leto": "2007",
+        "akt": "Spremembe Poslovnika MS MOL (vrzel)",
+        "objava": "Ur. l. RS, št. 46/07",
+        "predpisi": [
+          "poslovnik"
+        ],
+        "obdobje": "RS",
+        "ureja": "Verjetno izvor 100., 101. in 102.a člena (sodelovanje ČS pri delu mestnega sveta), ker jih kasnejše spremembe (21/14, 105/15, 173/20, 50/25) ne uvajajo.",
+        "preslo": "Ni preverjeno.",
+        "viri": [
+          {
+            "ime": "PISRS: Poslovnik MS MOL",
+            "url": "https://pisrs.si/pregledPredpisa?id=MP_POSL1687"
+          }
+        ],
+        "stanje": "ni_vira",
+        "opomba": "Besedila 46/07 nismo odprli. Datoteka tfl-zgodovina.md s Tax-Fin-Lex ob pripravi ni obstajala.",
+        "vnos": ""
+      }
+    ],
+    "vrzeli": [
+      "Poslovnik MS MOL 46/07: izvor 100., 101. in 102.a člena (besedila nismo odprli; datoteke tfl-zgodovina.md ni bilo).",
+      "Osnovni statut občine Ljubljana-Bežigrad (1955–1991) in njegove določbe o KS.",
+      "Statut mesta Ljubljane iz 1974 in poslovniki mestne skupščine pred 1982.",
+      "Posebnega zakona o krajevnih skupnostih v SRS nismo našli (KS so urejale ustave in statuti občin).",
+      "Člene Ustave SRS 1963 o KS (številka UL 10/63 je potrjena, besedilo ne).",
+      "Številka Službenega lista za zakon o občinah 1933 in vsebina zakona.",
+      "Izvirna besedila ljubljanskih statutov 1850 in 1887 v LGB (povzeto po Drnovšku)."
+    ],
+    "tfl": "Datoteka tfl-zgodovina.md obstaja; primerjava je opisana v poročilu."
   }
 }
