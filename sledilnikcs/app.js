@@ -56,7 +56,7 @@
       <p class="ai">AI povzetek, ni uradno besedilo</p>
       ${x.razlog?`<div class="razlog"><b>${esc(RAZ[x.razlog_tip]||'Razlog')}:</b> ${esc(x.razlog)}</div>`:''}
       ${x.vpliv?`<div class="vpliv"><b>Na kaj je to vplivalo:</b> ${esc(x.vpliv)}${oznake?`<div class="oznake">${oznake}</div>`:''}</div>`:''}
-      `${x.pomen_za_cs ${x.pomen_za_cs && x.pomen_za_cs!==x.vpliv?${x.pomen_za_cs && x.pomen_za_cs!==x.vpliv? !x.vpliv?`<div class="pomen"><b>Pomen za četrtne skupnosti in prebivalce:</b> ${esc(x.pomen_za_cs)}</div>`:''}
+      ${x.pomen_za_cs && !x.vpliv?`<div class="pomen"><b>Pomen za četrtne skupnosti in prebivalce:</b> ${esc(x.pomen_za_cs)}</div>`:''}
       ${prim}
       ${x.opomba?`<p class="prever"><b>Opomba:</b> ${esc(x.opomba)}</p>`:''}
       <p class="prever"><b>Preverjeno:</b> ${esc(x.preverjeno)}</p>
@@ -88,7 +88,7 @@
     pregled();
     const hsh=location.hash.slice(1); if(hsh&&document.getElementById(hsh)){const el=document.getElementById(hsh);el.open=true;el.scrollIntoView({block:'start'});}
   }
-  fetch('podatki.json?v=3').then(r=>r.json()).then(d=>{D=d;
+  fetch('podatki.json?v=4').then(r=>r.json()).then(d=>{D=d;
     const st={};d.spremembe.forEach(x=>st[x.predpis]=(st[x.predpis]||0)+1);
     const obd=k=>{const l=d.spremembe.filter(x=>x.predpis===k).map(leto).filter(x=>x!=='?').sort();return l.length?`${l[0]}–${l[l.length-1]}`:''};
     $('#stevci').innerHTML=Object.keys(IME).map(k=>`<div class="stevec"><b>${st[k]||0}</b>${IME[k]} · ${obd(k)}</div>`).join('');
