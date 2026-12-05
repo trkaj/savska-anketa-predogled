@@ -35,7 +35,7 @@
         <div class="diff-telo"><span class="diff-legenda">POTEM (kar imamo)</span>${esc(p.potem)}${p.opis_potem?`<small style="display:block;color:var(--dim);margin-top:6px">${esc(p.opis_potem)}</small>`:''}</div>`;
     } else {
       telo=`<p class="diff-legenda"><del class="diff-old">staro prečrtano</del> · <ins class="diff-new">novo poudarjeno</ins></p>
-        <div class="diff-telo">${nov?'<p><i>Tega člena prej ni bilo.</i></p>':''}${crtan?'':''}${lcsDiff(p.prej,p.potem)}</div>`;
+        <div class="diff-telo">${nov?'<p><i>Tega člena prej ni bilo.</i></p>':''}${crtan?'':''}${lcsDiff(nov?"":p.prej,p.potem)}</div>`;
       telo+=`<details class="pp-src"><summary>Celotno besedilo prej in potem</summary><div class="pp"><div class="prej"><span class="lbl">PREJ</span>${esc(p.prej)}${p.opis_prej?`<small>${esc(p.opis_prej)}</small>`:''}${p.vir_prej?`<small>Vir: ${link(p.vir_prej)}</small>`:''}</div>
         <div class="potem"><span class="lbl">POTEM</span>${esc(p.potem)}${p.opis_potem?`<small>${esc(p.opis_potem)}</small>`:''}${p.vir_potem?`<small>Vir: ${link(p.vir_potem)}</small>`:''}</div></div></details>`;
     }
@@ -109,7 +109,7 @@
     pregled();
     const hsh=location.hash.slice(1); if(hsh&&document.getElementById(hsh)){const el=document.getElementById(hsh);el.open=true;el.scrollIntoView({block:'start'});}
   }
-  fetch('podatki.json?v=5').then(r=>r.json()).then(d=>{D=d;
+  fetch('podatki.json?v=6').then(r=>r.json()).then(d=>{D=d;
     const st={};d.spremembe.forEach(x=>st[x.predpis]=(st[x.predpis]||0)+1);
     const obd=k=>{const l=d.spremembe.filter(x=>x.predpis===k).map(leto).filter(x=>x!=='?').sort();return l.length?`${l[0]}–${l[l.length-1]}`:''};
     $('#stevci').innerHTML=Object.keys(IME).map(k=>`<div class="stevec"><b>${st[k]||0}</b>${IME[k]} · ${obd(k)}</div>`).join('');
