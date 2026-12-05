@@ -149,3 +149,7 @@ h2,h3,h4,.foot b{color:#1f4d2b}
 
 .completeness h2{font:600 1.15rem/1.4 var(--sans);letter-spacing:normal;margin:0 0 .5rem}.completeness p{margin:.4rem 0}.completeness ul{margin:.3rem 0 .3rem 1.2rem}
 .older-link{margin:8px 0 0;font-size:14px}.older-link a{color:var(--dim);font-weight:650;text-decoration:none}.older-link a:hover{color:var(--green);text-decoration:underline}
+.mandate-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin:20px 0}
+.mandate-card{border:1px solid var(--line);border-radius:6px;background:#fff;padding:18px 20px}.mandate-card.current{background:var(--soft)}
+.mandate-card h2{margin:0 0 2px;font-size:1.45rem;color:var(--green)}.mandate-card dl{margin:12px 0}.mandate-card dt{font-size:.85rem;color:var(--dim);font-weight:650}.mandate-card dd{margin:1px 0 9px}
+.mandate-switch{margin:0 0 16px}.ocr-note{margin:14px 0}.decision-text{max-width:80ch;white-space:pre-line}

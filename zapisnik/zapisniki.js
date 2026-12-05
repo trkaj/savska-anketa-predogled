@@ -5,7 +5,7 @@ const pageIndex = new Map();
 
 function readCorpus() {
   if (!corpusRequest) {
-    corpusRequest = fetch('prepisi.json').then(response => {
+    corpusRequest = fetch('prepisi.json',{cache:'no-cache'}).then(response => {
       if (!response.ok) throw Error('Prepisov ni bilo mogoče prebrati.');
       return response.json();
     }).then(data => {

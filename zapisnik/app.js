@@ -116,4 +116,4 @@ function render(scroll, previousHash=''){
  }
 }
 setupNavigation();
-fetch('podatki.json').then(res=>{if(!res.ok)throw Error();return res.json()}).then(data=>{db=data;setupDecisionWatch();render(false);window.addEventListener('hashchange',event=>render(true,new URL(event.oldURL).hash))}).catch(()=>{app.innerHTML='<p>Podatkov ni bilo mogoče naložiti. Osvežite stran ali odprite '+link(archive,'uradni arhiv sej')+'.</p>'});
+fetch('podatki.json',{cache:'no-cache'}).then(res=>{if(!res.ok)throw Error();return res.json()}).then(data=>{db=data;setupDecisionWatch();render(false);window.addEventListener('hashchange',event=>render(true,new URL(event.oldURL).hash))}).catch(()=>{app.innerHTML='<p>Podatkov ni bilo mogoče naložiti. Osvežite stran ali odprite '+link(archive,'uradni arhiv sej')+'.</p>'});

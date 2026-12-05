@@ -1,0 +1,62 @@
+{
+ "generated": "2026-12-05",
+ "source": "https://www.ljubljana.si/sl/seje-mestnega-sveta-odborov-in-komisij-mestnega-sveta-svetov-cetrtnih-skupnosti?c=3&d=15",
+ "note": "Arhiv MOL za ČS Bežigrad sega do 1. seje 10. 11. 2010 (mandat 2010–2014). Zapisnikov mandata 2006–2010 in starejših v arhivu MOL ni.",
+ "method": "Podatki so samodejno izluščeni iz skeniranih zapisnikov s prepoznavo besedila (OCR). Številke sklepov, glasovanja in poimenska prisotnost lahko vsebujejo napake; za verodostojen podatek vedno odprite izvirni zapisnik. Imena občanov, ki niso bili izvoljeni svetniki ali uradne osebe, in hišne številke so odstranjeni.",
+ "mandates": [
+  {
+   "key": "2018-2022",
+   "label": "Mandat 2018–2022",
+   "first": "2019-01-09",
+   "last": "2022-11-25",
+   "counts": {
+    "redna": 25,
+    "izredna": 16,
+    "korespondenčna": 9,
+    "preklic": 3
+   },
+   "held": 50,
+   "withMinutes": 49,
+   "decisions": 136,
+   "savsko": 122,
+   "finance": 60,
+   "meetings": 53
+  },
+  {
+   "key": "2014-2018",
+   "label": "Mandat 2014–2018",
+   "first": "2014-11-17",
+   "last": "2018-11-23",
+   "counts": {
+    "redna": 27,
+    "izredna": 13,
+    "korespondenčna": 7,
+    "preklic": 0
+   },
+   "held": 47,
+   "withMinutes": 42,
+   "decisions": 144,
+   "savsko": 91,
+   "finance": 42,
+   "meetings": 47
+  },
+  {
+   "key": "2010-2014",
+   "label": "Mandat 2010–2014",
+   "first": "2010-11-10",
+   "last": "2014-10-24",
+   "counts": {
+    "redna": 19,
+    "izredna": 3,
+    "korespondenčna": 19,
+    "preklic": 0
+   },
+   "held": 41,
+   "withMinutes": 38,
+   "decisions": 119,
+   "savsko": 44,
+   "finance": 54,
+   "meetings": 41
+  }
+ ]
+}
