@@ -109,7 +109,7 @@
     pregled();
     const hsh=location.hash.slice(1); if(hsh&&document.getElementById(hsh)){const el=document.getElementById(hsh);el.open=true;el.scrollIntoView({block:'start'});}
   }
-  fetch('podatki.json?v=6').then(r=>r.json()).then(d=>{D=d;
+  fetch('podatki.json?v=8').then(r=>r.json()).then(d=>{D=d;
     const st={};d.spremembe.forEach(x=>st[x.predpis]=(st[x.predpis]||0)+1);
     const obd=k=>{const l=d.spremembe.filter(x=>x.predpis===k).map(leto).filter(x=>x!=='?').sort();return l.length?`${l[0]}–${l[l.length-1]}`:''};
     $('#stevci').innerHTML=Object.keys(IME).map(k=>`<div class="stevec"><b>${st[k]||0}</b>${IME[k]} · ${obd(k)}</div>`).join('');
