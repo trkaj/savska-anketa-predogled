@@ -54,7 +54,7 @@ function membersTable(ms,q){let a={};for(const m of ms.filter(m=>m.pdf))for(cons
 function showMeet(){if(focusId==='aktualno'){showCurrentMeetings();return}
  const selected=focusId&&db.meetings.find(m=>m.date===focusId);
  if(selected){app.innerHTML=head(selected.title,day(selected.date)+' · Mandat 2022–2026')+'<article class="meeting-detail">'+meetingBody(selected)+'</article>';return}
- let v=f.seje;let people=v.view==='osebe';app.innerHTML=head(people?'Prisotnost po svetnikih':'Seje in prisotnost',people?'Poglejte, kolikokrat se je posamezni svetnik v mandatu 2022–2026 udeležil seje ali glasoval dopisno.':'Arhiv mandata 2022–2026. Pri vsaki seji najdete teme, odločitve in podatek, kdo je sodeloval.')+(!people?currentMeetingBanner():'')+'<div class="subtabs"><a href="#seje" '+(!people?'aria-current="page"':'')+'>Časovnica sej</a><a href="#seje/osebe" '+(people?'aria-current="page"':'')+'>Prisotnost po svetnikih</a></div>'+searchForm('seje',people?[['year','Leto',yOpts],['order','Razvrstitev',[['count','Največ udeležb v živo'],['share','Najvišji delež udeležbe']]]]:[['year','Leto',yOpts],['mode','Vrsta seje',[['redna','Redna'],['izredna','Izredna'],['dopisna','Korespondenčna'],['sklic','Samo sklic']]]],people?'Priimek svetnika ali svetnice':'Npr. sklep 5/19, pošta, ime svetnika');
+ let v=f.seje;let people=v.view==='osebe';app.innerHTML=head(people?'Prisotnost po svetnikih':'Seje in prisotnost',people?'Poglejte, kolikokrat se je posamezni svetnik v mandatu 2022–2026 udeležil seje ali glasoval dopisno.':'Arhiv mandata 2022–2026. Pri vsaki seji najdete teme, odločitve in podatek, kdo je sodeloval.')+(!people?currentMeetingBanner():'')+'<div class="subtabs"><a href="#seje" '+(!people?'aria-current="page"':'')+'>Časovnica sej</a><a href="#seje/osebe" '+(people?'aria-current="page"':'')+'>Prisotnost po svetnikih</a><a href="#starejsi">Starejši mandati</a></div>'+searchForm('seje',people?[['year','Leto',yOpts],['order','Razvrstitev',[['count','Največ udeležb v živo'],['share','Najvišji delež udeležbe']]]]:[['year','Leto',yOpts],['mode','Vrsta seje',[['redna','Redna'],['izredna','Izredna'],['dopisna','Korespondenčna'],['sklic','Samo sklic']]]],people?'Priimek svetnika ali svetnice':'Npr. sklep 5/19, pošta, ime svetnika');
  const update=()=>{
   const ms=db.meetings.filter(m=>!v.year||m.date.startsWith(v.year)),dest=document.querySelector('#results');
   if(people){dest.innerHTML=membersTable(ms,v.q);return}
@@ -105,7 +105,7 @@ function render(scroll, previousHash=''){
    const view=sub==='osebe'?'osebe':'seje';
    if(view!==f.seje.view||sub||params.has('q'))f.seje={q:params.get('q')||'',year:'',mode:'',view,order:'count'};
  }
- ({domov:showHome,iskanje:showSiteSearch,vodnik:showGuide,seje:showMeet,metoda:showMethod,prakse:showPractices,zapisniki:showTranscripts,sled:showTrail,sklepi:showDecisions,savsko:showSavsko,finance:showFinance,'sklepi-po-sejah':showMeetingDecisions})[tab]();
+ ({domov:showHome,iskanje:showSiteSearch,vodnik:showGuide,seje:showMeet,metoda:showMethod,prakse:showPractices,zapisniki:showTranscripts,sled:showTrail,sklepi:showDecisions,savsko:showSavsko,finance:showFinance,starejsi:showOlder,'sklepi-po-sejah':showMeetingDecisions})[tab]();
  simplifyFilters();
  const heading=app.querySelector('h1,h2')?.textContent||sectionNames[tab]||'Začetna stran';
  document.title=heading+' · Savski zapisnik';

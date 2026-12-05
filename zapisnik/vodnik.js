@@ -1,7 +1,7 @@
 'use strict';
 
 const sectionNames = {
-  seje:'Seje in prisotnost', 'sklepi-po-sejah':'Sklepi', savsko:'Savsko naselje',
+  seje:'Seje in prisotnost', starejsi:'Starejši mandati', 'sklepi-po-sejah':'Sklepi', savsko:'Savsko naselje',
   sklepi:'Sklepi', sled:'Sklepi',
   zapisniki:'Zapisniki', finance:'Finance in delovanje',
   prakse:'Tuje prakse', metoda:'Kako smo šteli', vodnik:'Kako berem ta pregled?', iskanje:'Iskanje'
