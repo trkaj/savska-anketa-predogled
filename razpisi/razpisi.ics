@@ -4,7 +4,7 @@ PRODID:-//Savsko naselje//Razpisi//SL
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Razpisi za Savsko naselje
-X-WR-CALDESC:Roki razpisov za projekte v Savskem naselju (promet, garaže, zrak, zelenje, skupnost, šolstvo). Preverjeno 5. 12. 2026. Volilno nevtralno.
+X-WR-CALDESC:Roki razpisov za projekte v Savskem naselju (promet, garaže, zrak, zelenje, skupnost, šolstvo). Preverjeno 6. 12. 2026. Volilno nevtralno.
 X-WR-TIMEZONE:Europe/Ljubljana
 BEGIN:VTIMEZONE
 TZID:Europe/Ljubljana
@@ -42,89 +42,6 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:mol-mladina-2027@anketa.savska.org
-DTSTAMP:20261117T110000Z
-DTSTART;TZID=Europe/Ljubljana:20261201T235900
-DTEND;TZID=Europe/Ljubljana:20261202T001400
-SUMMARY:MOL: Sofinanciranje projektov za leto 2027 in programov 2027–2029
-  s področja mladinskega sektorja
-DESCRIPTION:MOL mladina 2027\nRok: Natisnjena vloga mora biti oddana s prip
- oročeno pošto najkasneje 1. 12. 2026.\nZnesek: Okvirno 590.000 € za le
- to 2027. Projekti (sklop A): največ 6.000 € na vlogo in hkrati največ 
- 50 % vrednosti\; možnih dodatnih 1.000 € za vključevanje. Triletni pro
- grami mreženja (sklop B): največ 70 %\, do 35.000 €.\nSofinanciranje: 
- projekti do 50 % (največ 6.000 €)\; programi do 70 % (največ 35.000 
- €)\nMed prednostnimi usmeritvami je tudi prometna kultura mladih: hoja\,
-  kolesarjenje\, JPP\, varna mikromobilnost in sodelovanje s četrtnimi sku
- pnostmi. Ustreza tudi prometni vzgoji in programom za mlade ob šoli\; pri
- javitelj je mladinska organizacija\, šola ali vrtec je lahko partner (sto
- lpec partnerjev dopolnimo pozneje).\nPreverjeno na uradni strani MOL in v 
- razpisni dokumentaciji (poglavje V\, pogoji za sklopa A in B).
-URL:https://www.ljubljana.si/sl/mestni-servis/razpisi-razgrnitve-in-javne-o
- bjave/javni-razpis-za-sofinanciranje-projektov-za-leto-2027-in-programov-z
- a-obdobje-od-2027-do-2029-s-podrocja-mladinskega-sektorja-v-mol
-LOCATION:Savsko naselje / razpis
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Rok razpisa: MOL mladina 2027
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:eit-um-sme-me-2027@anketa.savska.org
-DTSTAMP:20261117T110000Z
-DTSTART;TZID=Europe/Ljubljana:20261201T170000
-DTEND;TZID=Europe/Ljubljana:20261201T171500
-SUMMARY:EIT Urban Mobility: SME Market Expansion Open Call 2027
-DESCRIPTION:EIT UM SME Market Expansion\nRok: Rok 1. 12. 2026 ob 17.00 CET.
- \nZnesek: Okvirno 600.000 € skupaj\; približno 10 projektov. Pavšal 60
- .000 € na izbrano MSP.\nSofinanciranje: pavšal 60.000 € (lump sum)\; 
- lastna udeležba v razpisnem priročniku\nSmiselno le\, če imamo podjetni
- škega partnerja z rešitvijo (npr. senzorji zraka\, souporaba\, podatki o
-  mobilnosti) in MOL ali drugega končnega uporabnika kot end-client. Teme 
- vključujejo tudi zdravje in mobilnost.\nPreverjeno na uradni strani EIT U
- rban Mobility.
-URL:https://www.eiturbanmobility.eu/call-for-proposals/sme-market-expansion
- -open-call-2027/
-LOCATION:Savsko naselje / razpis
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Rok razpisa: EIT UM SME Market Expansion
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:unhabitat-acros-2026@anketa.savska.org
-DTSTAMP:20261117T110000Z
-DTSTART:20261204T205900Z
-DTEND:20261204T211400Z
-SUMMARY:UN-Habitat / ACROS: Road Safety Cities Challenge (2. krog)
-DESCRIPTION:UN-Habitat Road Safety Cities Challenge\nRok: Rok 4. 12. 2026 o
- b 23.59 vzhodnoafriškega časa (EAT\, UTC+3). Poudarek razpisa je na mest
- ih v Braziliji\, Etiopiji\, Gani\, Jordaniji\, Keniji\, Liberiji\, Mozambi
- ku\, Južni Afriki in Zimbabveju.\nZnesek: Do 40.000 USD na pilot\, do 6 p
- redlogov\, trajanje 6 mesecev.\nSofinanciranje: ni uradno navedena stopnja
- \; gre za nepovratna sredstva do 40.000 USD\nVsebinsko bi lahko sodil k va
- rnosti pešcev in šolskih poti\, a je upravičenost zožena na članice A
- CROS\; Ljubljana v razpisnem besedilu ni med prednostnimi državami. Brez 
- potrjenega članstva MOL v ACROS prijave ni.\nPreverjeno na uradni strani 
- UN-Habitat. Članstva MOL v ACROS nismo potrdili.
-URL:https://unhabitat.org/join-us/calls/road-safety-cities-challenge-call-f
- or-cities-private-sector-partner
-LOCATION:Savsko naselje / razpis
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Rok razpisa: UN-Habitat Road Safety Cities Challenge
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
 BEGIN:VEVENT
 UID:jr-ekp-utm-2025@anketa.savska.org
 DTSTAMP:20261117T110000Z
@@ -903,33 +820,6 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:mope-jr-nipp-2026-r2@anketa.savska.org
-DTSTAMP:20261118T054500Z
-DTSTART;TZID=Europe/Ljubljana:20261130T120000
-DTEND;TZID=Europe/Ljubljana:20261130T121500
-SUMMARY:MOPE: Javni razpis za sofinanciranje priprave Načrtov izvajanja pa
- rkirne politike (JR NIPP 2026) – drugi rok
-DESCRIPTION:JR NIPP 2026 (2. rok)\nRok: Drugi rok 30. 11. 2026 do 12.00 vel
- ja le\, če v prvem roku (16. 6. 2026) sredstva niso bila v celoti dodelje
- na\; vloga na gp.mope@gov.si. Stran razpisa na GOV.SI ima oznako »Rok za 
- prijavo je potekel« (1. rok) – preveriti pri ministrstvu.\nZnesek: Skup
- aj do 1.000.000 € (Podnebni sklad)\; do 80 % upravičenih stroškov\; na
- jvišji znesek za MOL 265.125 € (Priloga A).\nKdo: Samo občine\, ki še
-  nimajo izdelanega Načrta izvajanja parkirne politike.\nKorist za Savsko:
-  Parkirni načrt z evidenco mest lahko upraviči garažo za stanovalce in 
- sprosti prostor med bloki za zelenje in igro.
-URL:https://www.gov.si/zbirke/javne-objave/javni-razpis-za-sofinanciranje-p
- riprave-nacrtov-izvajanja-parkirne-politike/
-LOCATION:Savsko naselje / razpis
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Rok: JR NIPP 2026 (2. rok)
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:mol-publikacije-posveti-2027@anketa.savska.org
 DTSTAMP:20261118T054500Z
 DTSTART;TZID=Europe/Ljubljana:20270111T235900
@@ -953,86 +843,6 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Rok: MOL publikacije in posveti 2027
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:mol-mladi-raziskovalci-2027@anketa.savska.org
-DTSTAMP:20261118T054500Z
-DTSTART;TZID=Europe/Ljubljana:20261130T235900
-DTEND;TZID=Europe/Ljubljana:20261201T001400
-SUMMARY:MOL: vabilo za prijavo raziskovalnih aktivnosti na 40. srečanje ml
- adih raziskovalcev Ljubljane »Zaupajmo v lastno ustvarjalnost«
-DESCRIPTION:MOL mladi raziskovalci (predprijava)\nRok: Predprijava do 30. 1
- 1. 2026\, prijava naloge do 29. 1. 2027.\nZnesek: Ni denarja\; predstavite
- v raziskovalnih nalog učencev in dijakov.\nKdo: Učenci osnovnih in dijak
- i srednjih šol z območja MOL ter njihovi mentorji.\nKorist za Savsko: Ot
- roci sami izmerijo zrak in promet ob šoli in te podatke predstavijo mestu
- .
-URL:https://www.ljubljana.si/sl/mestni-servis/razpisi-razgrnitve-in-javne-o
- bjave/vabilo-za-prijavo-raziskovalnih-aktivnosti-ki-bodo-predstavljene-na-
- 40-srecanju-mladih-raziskovalcev-in-njihovih-mentorjev-ljubljane-zaupajmo-
- v-lastno-ustvarjalnost
-LOCATION:Savsko naselje / razpis
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Rok: MOL mladi raziskovalci (predprijava)
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:bw-perspektive-donau-2026@anketa.savska.org
-DTSTAMP:20261118T054500Z
-DTSTART;TZID=Europe/Ljubljana:20261130T235900
-DTEND;TZID=Europe/Ljubljana:20261201T001400
-SUMMARY:Baden-Württemberg Stiftung: Perspektive Donau – izobraževanje\,
-  kultura in civilna družba v Podonavju
-DESCRIPTION:Perspektive Donau (BW Stiftung)\nRok: Komponenta B: roka 30. 4.
-  in 30. 11. vsako leto. Komponenta A (mali projekti): sprotno\, najmanj 8 
- tednov pred začetkom projekta. Prijava v nemščini.\nZnesek: A: 2.000–
- 10.000 €\; B: do 50.000 €\; do 85 % stroškov\, najmanj 15 % lastnih s
- redstev\; trajanje do 3 let.\nKdo: Prijavitelj mora biti neprofitna organi
- zacija s sedežem v Baden-Württembergu\; partner iz druge države Podonav
- ja (tudi Slovenije)\, ki mora biti prav tako neprofiten.\nKorist za Savsko
- : Izmenjava sosedskih\, kulturnih in izobraževalnih praks z nemškim part
- nerjem iz Podonavja.
-URL:https://www.bwstiftung.de/de/programme/perspektive-donau
-LOCATION:Savsko naselje / razpis
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Rok: Perspektive Donau (BW Stiftung)
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:mz-dober-tek-2026-2036@anketa.savska.org
-DTSTAMP:20261130T054000Z
-DTSTART;TZID=Europe/Ljubljana:20261204T235900
-DTEND;TZID=Europe/Ljubljana:20261205T001400
-SUMMARY:MZ: javna razprava o predlogu Nacionalnega programa o prehrani in t
- elesni dejavnosti za zdravje – Dober tek\, Slovenija 2026–2036
-DESCRIPTION:Dober tek Slovenija 2026–2036\nRok: Pripombe do 4. 12. 2026 (prej 12. 12.) 
- na gp.mz@gov.si (sklic 0070-220/2026-2711) ali po pošti na Ministrstvo za
-  zdravje\, Štefanova ulica 5\, 1000 Ljubljana.\nZnesek: Ni denarja. Javna
-  razprava o nacionalnem programu (prehrana\, gibanje\, aktivno staranje\, 
- okolja za zdrav življenjski slog).\nKdo: Kdorkoli: prebivalci\, NVO\, šo
- le\, četrtne skupnosti\, občine in strokovna javnost.\nKorist za Savsko:
-  V program lahko predlagamo varne pešpoti\, senco in gibalne kotičke med
-  bloki ter ukrepe za aktivno staranje v soseskah z veliko enočlanskih gos
- podinjstev.
-URL:https://www.gov.si/zbirke/javne-objave/predlog-nacionalnega-programa-o-
- prehrani-in-telesni-dejavnosti-za-zdravje-dober-tek-slovenija-20262036-v-j
- avni-razpravi/
-LOCATION:Savsko naselje / razpis
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Rok razpisa: Dober tek Slovenija 2026–2036
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
@@ -1219,64 +1029,6 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Rok: Erasmus+ Mladina 2027
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:nzc-ect2-2026@anketa.savska.org
-DTSTAMP:20261120T054500Z
-DTSTART;TZID=Europe/Brussels:20261203T120000
-DTEND;TZID=Europe/Brussels:20261203T121500
-SUMMARY:NetZeroCities: Enabling City Transformation 2 (ECT2) – podpora mi
- sijskim mestom pri odpravi sistemskih ovir za podnebno nevtralnost
-DESCRIPTION:NetZeroCities ECT2 (misijska mesta)\nRok: Rok za oddajo predlog
- ov 3. 12. 2026 ob 12.00 (CET). Odločitev 5. 2. 2027\, izvedba 1. 4. 2027
- –31. 1. 2029 (22 mesecev).\nZnesek: Skupaj 8 mio €\; pavšalne ovojnic
- e 500.000 € (1 misijsko mesto + vsaj 1 partner)\, 1.000.000 € (2 misij
- ski mesti) ali 1.500.000 € (3 misijska mesta). Infrastruktura ni upravi
- čena\, le oprema za testiranje/merjenje (amortizacija).\nKdo: Samo lokaln
- e oblasti mest\, izbranih v misiji EU »100 podnebno nevtralnih in pametni
- h mest do 2030« (Ljubljana je misijsko mesto od 2022)\; konzorcij vsaj 2 
- organizaciji\, vodi mesto.\nKorist za Savsko: Če MOL Savsko vključi kot 
- testno sosesko\, bi naselje dobilo preizkušen model upravljanja parkiranj
- a in prometa ter merjenja zraka\, ki zmanjša promet in izpuste med bloki.
-URL:https://netzerocities.eu/enabling-city-transformation/
-LOCATION:Savsko naselje / razpis
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Rok: NetZeroCities ECT2 (misijska mesta)
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:openair-community-grants-fall-2026@anketa.savska.org
-DTSTAMP:20261121T055000Z
-DTSTART;TZID=Europe/Ljubljana:20261130T235900
-DTEND;TZID=Europe/Ljubljana:20261201T001400
-SUMMARY:Open Air Foundation: Community Grants\, jesenski krog 2026 – brez
- plačni zunanji merilniki PM2\,5 za skupnosti
-DESCRIPTION:Open Air Foundation – merilniki zraka za skupnosti\nRok: Prij
- ave 1.–30. 11. 2026 (ura zaprtja na strani ni navedena\; oddati prej kot
-  30. 11.). Prijava prek portala fundacije\, potreben je tudi približno dv
- ominutni video predstavitve.\nZnesek: Pretežno v naravi: zunanji merilnik
- i PM2\,5 (AirGradient)\, mednarodna dostava in carina\; omejena dodatna sr
- edstva v USD za lokalni prevoz in namestitev. Tipični projekti 20–60 me
- rilnikov\, brez fiksne zgornje meje.\nKdo: Skupnostne skupine\, šole in i
- zobraževalne ustanove\, občanski znanstveniki\, raziskovalne ustanove\; 
- tudi posamezniki z lokalno mrežo. Država ni izrecno izključena\, fundac
- ija pa daje prednost projektom na globalnem jugu.\nKorist za Savsko: Savsk
- o bi dobilo mrežo merilnikov PM2\,5 ob cestah in šoli z javnimi podatki\
- , ki pokažejo\, kje je zrak najslabši in ali ukrepi (živa meja\, umirja
- nje prometa) delujejo.
-URL:https://openair.foundation/community-grants
-LOCATION:Savsko naselje / razpis
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Rok: Open Air Foundation – merilniki zraka za skupnosti
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
@@ -1484,37 +1236,6 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Rok: Culture Moves Europe – individualna mobilnost
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:horizon-neb-2026-01@anketa.savska.org
-DTSTAMP:20261121T142000Z
-DTSTART;TZID=Europe/Brussels:20261201T170000
-DTEND;TZID=Europe/Brussels:20261201T171500
-SUMMARY:Obzorje Evropa: Novi evropski Bauhaus (HORIZON-NEB-2026-01) – pre
- obrazba sosesk v lepša\, trajnostna in vključujoča okolja
-DESCRIPTION:Novi evropski Bauhaus 2026 – soseske\nRok: Odprtje 5. 5. 2026
- \, rok 1. 12. 2026 ob 17.00 po bruseljskem času. Devet tem v treh sklopih
-  (sodelovanje\, krožno grajenje\, poslovni modeli). Prijava prek portala 
- Funding & Tenders\, oznaka HORIZON-NEB-2026-01.\nZnesek: Skupni proračun 
- sklopa 101\,1 mio €. Pričakovani prispevek EU na projekt približno 5
- –6\,3 mio € (odvisno od teme\; npr. prostorsko načrtovanje sosesk oko
- li 5 mio €\, izkušnje prebivalcev in dobro počutje okoli 5 mio €).\n
- Kdo: Pravne osebe iz držav članic EU (tudi Slovenija) in držav\, pridru
- ženih Obzorju Evropa. Projekti v mednarodnih konzorcijih po pravilih Obzo
- rja Evropa (običajno vsaj tri neodvisne osebe iz treh držav\, od tega vs
- aj ena iz EU).\nKorist za Savsko: Savsko kot preizkusna soseska za vključ
- ujočo in zeleno prenovo javnega prostora\, z merjenjem izkušenj prebival
- cev in sodelovanjem MOL.
-URL:https://cinea.ec.europa.eu/funding-opportunities/calls-proposals/horizo
- n-europe-eur-1011-million-under-new-european-bauhaus-facility_en
-LOCATION:Savsko naselje / razpis
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Rok: Novi evropski Bauhaus 2026 – soseske
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
