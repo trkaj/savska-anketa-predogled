@@ -4,7 +4,7 @@ PRODID:-//Savsko naselje//Razpisi//SL
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Razpisi za Savsko naselje
-X-WR-CALDESC:Roki razpisov za projekte v Savskem naselju (promet, garaže, zrak, zelenje, skupnost, šolstvo). Preverjeno 9. 12. 2026. Volilno nevtralno.
+X-WR-CALDESC:Roki razpisov za projekte v Savskem naselju (promet, garaže, zrak, zelenje, skupnost, šolstvo). Preverjeno 10. 12. 2026. Volilno nevtralno.
 X-WR-TIMEZONE:Europe/Ljubljana
 BEGIN:VTIMEZONE
 TZID:Europe/Ljubljana
@@ -1518,6 +1518,31 @@ URL:https://www.ljubljana.si/sl/mestni-servis/razpisi-razgrnitve-in-javne-o
  bjave/javni-razpis-za-sofinanciranje-projektov-nevladnih-organizacij-in-ne
  profitnih-organizacij-v-mestni-obcini-ljubljana-za-leto-2027-s-podrocja-va
  rstva-okolja
+END:VEVENT
+BEGIN:VEVENT
+UID:mizm-mreza-inkluzivnih-sol-2027@anketa.savska.org
+DTSTAMP:20261210T054000Z
+DTSTART;TZID=Europe/Ljubljana:20270126T150000
+DTEND;TZID=Europe/Ljubljana:20270126T151500
+SUMMARY:MIZM: Mreža inkluzivnih šol (ESS+)
+DESCRIPTION:MIZM – Mreža inkluzivnih šol (ESS+)\nRok: 26. 1. 2027 ob 15
+ .00.\nZnesek: do 2.500.000 € na konzorcij (skupaj 5 mio €\; izbrana 2 
+ konzorcija).\nKdo: OŠ s prilagojenim programom kot prijavitelj + najmanj 
+ 11 OŠ in glasbena šola.\nKorist za Savsko: OŠ Savsko naselje kot partne
+ rska šola za inkluzijo in sodelovanje s starši.\nRazpis: https://www.gov
+ .si/zbirke/javne-objave/javni-razpis-vzpostavitev-mreze-inkluzivnih-sol-sp
+ odbujanje-sodelovanja-sole-z-druzino-in-prilagajanje-gradiv/
+URL:https://www.gov.si/zbirke/javne-objave/javni-razpis-vzpostavitev-mreze-
+ inkluzivnih-sol-spodbujanje-sodelovanja-sole-z-druzino-in-prilagajanje-gra
+ div/
+LOCATION:Savsko naselje / razpis
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rok: MIZM Mreža inkluzivnih šol
+TRIGGER:-P14D
+END:VALARM
 END:VEVENT
 END:VCALENDAR
 
